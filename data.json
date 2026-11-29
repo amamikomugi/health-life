@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-11-28T15:00:44.595Z",
+  "updated_at": "2026-11-29T04:36:35.979Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -5837,6 +5837,56 @@
       "updated_at": "2026-11-28T15:00:44.463Z",
       "recorded_at": "2026-11-28T15:00:44.463Z",
       "day_coverage": "breakfast_lunch_dinner_recorded"
+    },
+    {
+      "record_id": "meal-752371bf-81dd-4960-8d2b-a564b8fd3ef5",
+      "date": "2026-11-29",
+      "kind": "meal",
+      "meal": "breakfast",
+      "description": "ミスタードーナツ ゴールデンチョコレート1個（1個として仮計上）",
+      "kcal": 281,
+      "protein_g": 3,
+      "fat_g": 15.1,
+      "carbohydrate_g": 33.2,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "個数未指定のため1個として仮計上。現行公式栄養成分情報2026/11/25版2ページの値を採用。",
+      "updated_at": "2026-11-29T04:36:34.969Z",
+      "recorded_at": "2026-11-29T04:36:34.969Z",
+      "food_items": [
+        {
+          "food": "ミスタードーナツ ゴールデンチョコレート1個",
+          "portion_g": null,
+          "kcal": 281,
+          "protein_g": 3,
+          "fat_g": 15.1,
+          "carbohydrate_g": 33.2
+        }
+      ]
+    },
+    {
+      "record_id": "meal-c13ba910-85ce-43bc-bd04-01dd908394c6",
+      "date": "2026-11-29",
+      "kind": "meal",
+      "meal": "lunch",
+      "description": "コメダ珈琲店 グラクロ～和牛ボロネーゼ～1個（PFCは一般レシピから推定）",
+      "kcal": 894,
+      "protein_g": 23.9,
+      "fat_g": 37.4,
+      "carbohydrate_g": 124.9,
+      "status": "imported_estimate",
+      "notes": "本人のコメダ グラコロ ボロネーゼを正式商品名グラクロ～和牛ボロネーゼ～と解釈。個数は1個と仮定。公式894kcalを保持し、不足するPFCだけ一般レシピ516kcalの値を894/516倍して小数1桁に換算。セットの飲食物は未報告のため計上しない。 参考レシピと実商品は具材・配合が異なるためPFC・累計・残量は概算。",
+      "updated_at": "2026-11-29T04:36:34.969Z",
+      "recorded_at": "2026-11-29T04:36:34.969Z",
+      "food_items": [
+        {
+          "food": "コメダ珈琲店 グラクロ～和牛ボロネーゼ～1個（PFCは一般レシピから推定）",
+          "portion_g": null,
+          "kcal": 894,
+          "protein_g": 23.9,
+          "fat_g": 37.4,
+          "carbohydrate_g": 124.9
+        }
+      ]
     }
   ],
   "settings": {
