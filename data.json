@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-11-29T04:36:35.979Z",
+  "updated_at": "2026-11-29T09:52:27.797Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -5885,6 +5885,63 @@
           "protein_g": 23.9,
           "fat_g": 37.4,
           "carbohydrate_g": 124.9
+        }
+      ]
+    },
+    {
+      "record_id": "meal-f45c0ee5-2c13-4604-9dd3-34ac4fdb10e4",
+      "date": "2026-11-29",
+      "kind": "meal",
+      "meal": "dinner",
+      "description": "黒毛和牛5等級肩肉110gの焼肉・エリンギ1パック・ピーマン3個・卵2個・ご飯200g（概算、追加油・たれ未計上）",
+      "kcal": 781.876,
+      "protein_g": 39.842,
+      "fat_g": 35.847,
+      "carbohydrate_g": 84.558,
+      "status": "imported_estimate",
+      "notes": "報告された食材のみを計上。和牛110gは調理前の肩肉脂身つき標準成分による概算で5等級固有値ではない。エリンギは総重量90g・可食84.6g、ピーマンは3個合計105g・可食89.25g、卵はM2個・可食100gと仮定。ご飯は炊飯後白飯200g。追加の油・たれは使用有無を確認中で、使っていないと確定した扱いではなく現時点では未計上。返答時は同じrecord_idを更新する。昼のPFC推定を含む日累計・残量も概算。",
+      "updated_at": "2026-11-29T09:52:27.530Z",
+      "recorded_at": "2026-11-29T09:52:27.530Z",
+      "food_items": [
+        {
+          "food": "黒毛和牛5等級 肩肉110g（和牛・肩・脂身つきの成分値で概算）",
+          "portion_g": 110,
+          "kcal": 283.8,
+          "protein_g": 19.47,
+          "fat_g": 24.53,
+          "carbohydrate_g": 0.33
+        },
+        {
+          "food": "エリンギ1パック（可食部84.6gとして概算）",
+          "portion_g": 84.6,
+          "kcal": 26.226,
+          "protein_g": 2.3688,
+          "fat_g": 0.3384,
+          "carbohydrate_g": 5.076
+        },
+        {
+          "food": "ピーマン3個（可食部89.25gとして概算）",
+          "portion_g": 89.25,
+          "kcal": 17.85,
+          "protein_g": 0.80325,
+          "fat_g": 0.1785,
+          "carbohydrate_g": 4.55175
+        },
+        {
+          "food": "卵2個（Mサイズ・可食部合計100gとして概算）",
+          "portion_g": 100,
+          "kcal": 142,
+          "protein_g": 12.2,
+          "fat_g": 10.2,
+          "carbohydrate_g": 0.4
+        },
+        {
+          "food": "ご飯200g（炊飯後の白飯）",
+          "portion_g": 200,
+          "kcal": 312,
+          "protein_g": 5,
+          "fat_g": 0.6,
+          "carbohydrate_g": 74.2
         }
       ]
     }
