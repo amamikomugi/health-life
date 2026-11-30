@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-11-29T15:01:47.821Z",
+  "updated_at": "2026-11-30T07:11:15.415Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -5985,6 +5985,89 @@
       "updated_at": "2026-11-29T15:01:47.723Z",
       "recorded_at": "2026-11-29T15:01:47.723Z",
       "day_coverage": "breakfast_lunch_dinner_recorded"
+    },
+    {
+      "record_id": "meal-8cea1d01-8c85-4f2c-ad63-103974d3304a",
+      "date": "2026-11-30",
+      "kind": "meal",
+      "meal": "breakfast",
+      "description": "アンビーク ソイプロテイン バナナ風味22g＋無脂肪牛乳200ml（牛乳の銘柄・量は仮計上）",
+      "kcal": 153,
+      "protein_g": 23.1,
+      "fat_g": 1,
+      "carbohydrate_g": 13,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "プロテインの商品・味・粉量は本人回答で確認。牛乳は以前と同じみなさまのお墨付き200mlを仮定。",
+      "updated_at": "2026-11-30T07:11:14.091Z",
+      "recorded_at": "2026-11-30T07:11:14.091Z",
+      "food_items": [
+        {
+          "food": "アンビーク ソイプロテイン バナナ風味22g",
+          "portion_g": 22,
+          "kcal": 82,
+          "protein_g": 16.4,
+          "fat_g": 0.9,
+          "carbohydrate_g": 2.3
+        },
+        {
+          "food": "みなさまのお墨付き 無脂肪牛乳200ml（量は仮計上）",
+          "portion_g": null,
+          "kcal": 71,
+          "protein_g": 6.7,
+          "fat_g": 0.1,
+          "carbohydrate_g": 10.7
+        }
+      ]
+    },
+    {
+      "record_id": "meal-d1abd4c3-be94-41c6-ad4c-c1b463d3525e",
+      "date": "2026-11-30",
+      "kind": "meal",
+      "meal": "lunch",
+      "description": "BASE BREAD ミルク1袋（2個入り・袋数は仮計上）",
+      "kcal": 250,
+      "protein_g": 13.5,
+      "fat_g": 8.5,
+      "carbohydrate_g": 33.1,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "ミルク味は本人報告。袋数は標準1袋（2個入り）を仮定。",
+      "updated_at": "2026-11-30T07:11:14.091Z",
+      "recorded_at": "2026-11-30T07:11:14.091Z",
+      "food_items": [
+        {
+          "food": "BASE BREAD ミルク1袋（2個入り・袋数は仮計上）",
+          "portion_g": null,
+          "kcal": 250,
+          "protein_g": 13.5,
+          "fat_g": 8.5,
+          "carbohydrate_g": 33.1
+        }
+      ]
+    },
+    {
+      "record_id": "meal-98a3838c-1432-4cb3-93b2-82546d16c1d7",
+      "date": "2026-11-30",
+      "kind": "meal",
+      "meal": "snack",
+      "description": "くめ納豆 秘伝金印ミニ3 1パック（たれ・からし込みとして仮計上）",
+      "kcal": 77,
+      "protein_g": 6.5,
+      "fat_g": 3.7,
+      "carbohydrate_g": 5.9,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "以前と同じ秘伝金印ミニ3の1パック（納豆40g＋たれ・からし、計46.4g）を仮定。",
+      "updated_at": "2026-11-30T07:11:14.091Z",
+      "recorded_at": "2026-11-30T07:11:14.091Z",
+      "food_items": [
+        {
+          "food": "くめ納豆 秘伝金印ミニ3 1パック（たれ・からし込みとして仮計上）",
+          "portion_g": 46.4,
+          "kcal": 77,
+          "protein_g": 6.5,
+          "fat_g": 3.7,
+          "carbohydrate_g": 5.9
+        }
+      ]
     }
   ],
   "settings": {
