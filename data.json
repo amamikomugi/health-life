@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-11-30T15:02:32.272Z",
+  "updated_at": "2026-12-01T02:55:15.593Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -6190,6 +6190,64 @@
       "updated_at": "2026-11-30T15:02:32.209Z",
       "recorded_at": "2026-11-30T15:02:32.209Z",
       "day_coverage": "breakfast_lunch_dinner_recorded"
+    },
+    {
+      "record_id": "meal-f5d76109-6e02-419f-aa3e-ba934126c76f",
+      "date": "2026-12-01",
+      "kind": "meal",
+      "meal": "breakfast",
+      "description": "BE-KIND ダークチョコレート アーモンド＆シーソルト1本（30g）",
+      "kcal": 165,
+      "protein_g": 5,
+      "fat_g": 11.8,
+      "carbohydrate_g": 11.4,
+      "status": "user_reported",
+      "notes": "写真の1本30gの表示を採用。165kcal・P5.0g・F11.8g・C11.4g。食塩範囲0.1〜0.5gは中間値0.3gを概算として保存。",
+      "updated_at": "2026-12-01T02:55:14.580Z",
+      "recorded_at": "2026-12-01T02:55:14.580Z",
+      "food_items": [
+        {
+          "food": "BE-KIND ダークチョコレート アーモンド＆シーソルト1本（30g）",
+          "portion_g": 30,
+          "kcal": 165,
+          "protein_g": 5,
+          "fat_g": 11.8,
+          "carbohydrate_g": 11.4
+        }
+      ]
+    },
+    {
+      "record_id": "meal-7358023f-889c-4234-a587-ce016934dca5",
+      "date": "2026-12-01",
+      "kind": "meal",
+      "meal": "lunch",
+      "description": "BASE BREAD こしあん1袋＋ストロベリー1袋（袋数は仮計上）",
+      "kcal": 521,
+      "protein_g": 27.2,
+      "fat_g": 15.4,
+      "carbohydrate_g": 74.3,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "味は本人報告。各1袋と仮定。確認済み同一商品の公式表示を再利用。",
+      "updated_at": "2026-12-01T02:55:14.580Z",
+      "recorded_at": "2026-12-01T02:55:14.580Z",
+      "food_items": [
+        {
+          "food": "BASE BREAD こしあん1袋（袋数は仮計上）",
+          "portion_g": null,
+          "kcal": 273,
+          "protein_g": 13.7,
+          "fat_g": 6.9,
+          "carbohydrate_g": 41.8
+        },
+        {
+          "food": "BASE BREAD ストロベリー1袋（仮計上）",
+          "portion_g": null,
+          "kcal": 248,
+          "protein_g": 13.5,
+          "fat_g": 8.5,
+          "carbohydrate_g": 32.5
+        }
+      ]
     }
   ],
   "settings": {
