@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-01T02:55:15.593Z",
+  "updated_at": "2026-12-01T11:12:49.862Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -6246,6 +6246,47 @@
           "protein_g": 13.5,
           "fat_g": 8.5,
           "carbohydrate_g": 32.5
+        }
+      ]
+    },
+    {
+      "record_id": "meal-72e29d19-023e-471d-9df3-9494dd0f3cba",
+      "date": "2026-12-01",
+      "kind": "meal",
+      "meal": "dinner",
+      "description": "ホルモンスンドゥブR 1包装（320g）＋ジャンボチキンカツ1包装＋ご飯200g",
+      "kcal": 1102,
+      "protein_g": 51,
+      "fat_g": 50.3,
+      "carbohydrate_g": 115.8,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "スンドゥブは写真1で商品・320gを確認、写真2の1包装表示143kcal・P9.6g・F8.0g・C9.9g・食塩4.2gを採用。ジャンボチキンカツは写真3の1包装647kcal・P36.4g・F41.7g・C31.7g・食塩0.7gを採用。両品とも写真の1包装を全量摂取と仮定。ご飯は炊飯後白飯200g。汁残し・食べ残し・追加調味料は報告なし。",
+      "updated_at": "2026-12-01T11:12:48.776Z",
+      "recorded_at": "2026-12-01T11:12:48.776Z",
+      "food_items": [
+        {
+          "food": "トライアル ホルモンスンドゥブR 1包装（320g）",
+          "portion_g": 320,
+          "kcal": 143,
+          "protein_g": 9.6,
+          "fat_g": 8,
+          "carbohydrate_g": 9.9
+        },
+        {
+          "food": "西友 ジャンボチキンカツ1包装",
+          "portion_g": null,
+          "kcal": 647,
+          "protein_g": 36.4,
+          "fat_g": 41.7,
+          "carbohydrate_g": 31.7
+        },
+        {
+          "food": "ご飯200g（炊飯後）",
+          "portion_g": 200,
+          "kcal": 312,
+          "protein_g": 5,
+          "fat_g": 0.6,
+          "carbohydrate_g": 74.2
         }
       ]
     }
