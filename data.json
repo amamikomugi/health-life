@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-02T15:00:39.082Z",
+  "updated_at": "2026-12-02T15:12:35.555Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -6477,15 +6477,40 @@
       "record_id": "daily-20261202",
       "date": "2026-12-02",
       "kind": "daily_summary",
-      "kcal": 808.75,
-      "protein_g": 114.826,
-      "fat_g": 16.453,
-      "carbohydrate_g": 62.984,
+      "kcal": 921.375,
+      "protein_g": 115.039,
+      "fat_g": 16.878,
+      "carbohydrate_g": 95.922,
       "status": "calculated_from_recorded_meals",
       "notes": "記録済みの食事だけを合計しています。未報告の食事の有無は未確認です。",
-      "updated_at": "2026-12-02T15:00:39.018Z",
+      "updated_at": "2026-12-02T15:12:35.484Z",
       "recorded_at": "2026-12-02T15:00:39.018Z",
       "day_coverage": "breakfast_lunch_dinner_recorded"
+    },
+    {
+      "record_id": "meal-06bdc0ce-7e96-4715-a2c8-c0f08bdebe6b",
+      "date": "2026-12-02",
+      "kind": "meal",
+      "meal": "snack",
+      "description": "りんご1個（皮なし・可食部212.5gとして概算）",
+      "kcal": 112.625,
+      "protein_g": 0.213,
+      "fat_g": 0.425,
+      "carbohydrate_g": 32.938,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "本人指定の2026年12月2日に追加。りんごは以前と同じ標準量・皮なしの可食部212.5gとして概算。既存の日合計に同じ食事を1回だけ反映し、本日12月3日の食事には追加しない。",
+      "updated_at": "2026-12-02T15:12:34.705Z",
+      "recorded_at": "2026-12-02T15:12:34.705Z",
+      "food_items": [
+        {
+          "food": "りんご1個（皮なし・可食部212.5gとして概算）",
+          "portion_g": 212.5,
+          "kcal": 112.625,
+          "protein_g": 0.213,
+          "fat_g": 0.425,
+          "carbohydrate_g": 32.938
+        }
+      ]
     }
   ],
   "settings": {
