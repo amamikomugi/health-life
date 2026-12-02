@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-01T15:00:42.688Z",
+  "updated_at": "2026-12-02T01:39:02.337Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -6330,6 +6330,64 @@
       "updated_at": "2026-12-01T15:00:42.631Z",
       "recorded_at": "2026-12-01T15:00:42.631Z",
       "day_coverage": "breakfast_lunch_dinner_recorded"
+    },
+    {
+      "record_id": "meal-c83ef660-645b-46ee-afc5-8191a20b06b6",
+      "date": "2026-12-02",
+      "kind": "meal",
+      "meal": "breakfast",
+      "description": "プロテイン無脂肪牛乳割り（アンビーク・バナナ22g＋みなさまのお墨付き無脂肪牛乳200mlとして仮計上）",
+      "kcal": 153,
+      "protein_g": 23.1,
+      "fat_g": 1,
+      "carbohydrate_g": 13,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "直近の本人確認済み商品を参考に仮計上。今回のプロテインの商品・味・粉量と牛乳の銘柄・量は未確認。確認済み同一商品の栄養表示を再利用。",
+      "updated_at": "2026-12-02T01:39:01.228Z",
+      "recorded_at": "2026-12-02T01:39:01.228Z",
+      "food_items": [
+        {
+          "food": "アンビーク ソイプロテイン バナナ風味22g（商品・味・量は仮計上）",
+          "portion_g": 22,
+          "kcal": 82,
+          "protein_g": 16.4,
+          "fat_g": 0.9,
+          "carbohydrate_g": 2.3
+        },
+        {
+          "food": "みなさまのお墨付き 無脂肪牛乳200ml（量は仮計上）",
+          "portion_g": null,
+          "kcal": 71,
+          "protein_g": 6.7,
+          "fat_g": 0.1,
+          "carbohydrate_g": 10.7
+        }
+      ]
+    },
+    {
+      "record_id": "meal-ecbeed6d-ba2a-47bd-a0e0-0fa058b05ede",
+      "date": "2026-12-02",
+      "kind": "meal",
+      "meal": "lunch",
+      "description": "BASE BREAD ミルク1袋（2個入り・袋数は仮計上）",
+      "kcal": 250,
+      "protein_g": 13.5,
+      "fat_g": 8.5,
+      "carbohydrate_g": 33.1,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "ミルク味は本人報告。袋数は標準1袋（2個入り）を仮定。確認済み同一商品の公式栄養表示を再利用。",
+      "updated_at": "2026-12-02T01:39:01.228Z",
+      "recorded_at": "2026-12-02T01:39:01.228Z",
+      "food_items": [
+        {
+          "food": "BASE BREAD ミルク1袋（2個入り・袋数は仮計上）",
+          "portion_g": null,
+          "kcal": 250,
+          "protein_g": 13.5,
+          "fat_g": 8.5,
+          "carbohydrate_g": 33.1
+        }
+      ]
     }
   ],
   "settings": {
