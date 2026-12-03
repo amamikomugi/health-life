@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-03T05:18:14.547Z",
+  "updated_at": "2026-12-03T07:35:14.306Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -6581,6 +6581,31 @@
           "protein_g": 0,
           "fat_g": 4,
           "carbohydrate_g": 0
+        }
+      ]
+    },
+    {
+      "record_id": "meal-32e2047b-c62d-460d-9fbe-f98daba639e8",
+      "date": "2026-12-03",
+      "kind": "meal",
+      "meal": "snack",
+      "description": "inバープロテイン ウェファーカフェオレ1本（標準37gとして仮計上）",
+      "kcal": 200,
+      "protein_g": 10.5,
+      "fat_g": 12.3,
+      "carbohydrate_g": 13.1,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "森永公式のカフェオレ（ウェファータイプ）1本標準37gを採用。本数未指定のため1本として仮計上。主要PFCは公式の単一表示値を使用し、栄養表示に範囲がある食物繊維・食塩・ビタミン類等は中間値を概算代表値として保存。",
+      "updated_at": "2026-12-03T07:35:13.192Z",
+      "recorded_at": "2026-12-03T07:35:13.192Z",
+      "food_items": [
+        {
+          "food": "森永 inバープロテイン カフェオレ（ウェファータイプ）1本37g",
+          "portion_g": 37,
+          "kcal": 200,
+          "protein_g": 10.5,
+          "fat_g": 12.3,
+          "carbohydrate_g": 13.1
         }
       ]
     }
