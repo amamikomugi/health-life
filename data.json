@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-03T12:48:26.396Z",
+  "updated_at": "2026-12-03T12:51:19.751Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -6614,23 +6614,23 @@
       "date": "2026-12-03",
       "kind": "meal",
       "meal": "dinner",
-      "description": "サラダチキン300g（銘柄・味を確認中、栄養値未確定）",
-      "kcal": null,
-      "protein_g": null,
-      "fat_g": null,
-      "carbohydrate_g": null,
-      "status": "nutrition_unconfirmed",
-      "notes": "サラダチキン300gは本人報告。商品・味は未特定で確認中。比較可能な一般レシピの完成重量当たり成分値も未確認のため、原料の生むね肉や別商品の値では代用せずカロリー・PFCをnullとして保持する。商品が分かり次第、同じrecord_idを訂正する。",
-      "updated_at": "2026-12-03T12:48:26.097Z",
+      "description": "自家製サラダチキン・鶏むね肉300g（皮なし・調理前重量として概算）",
+      "kcal": 315,
+      "protein_g": 69.9,
+      "fat_g": 5.7,
+      "carbohydrate_g": 0.3,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "本人が「自家製なので、鶏胸肉300gでいいです」と回答。鶏むね肉300gの原料換算を採用し、皮なし・調理前可食部重量と仮定。皮の有無と計量時点は未確認。未報告の調味料・追加油は含めていない。",
+      "updated_at": "2026-12-03T12:51:19.417Z",
       "recorded_at": "2026-12-03T12:48:26.097Z",
       "food_items": [
         {
-          "food": "サラダチキン300g",
+          "food": "自家製サラダチキンの鶏むね肉300g（皮なし・調理前重量として仮計上）",
           "portion_g": 300,
-          "kcal": null,
-          "protein_g": null,
-          "fat_g": null,
-          "carbohydrate_g": null
+          "kcal": 315,
+          "protein_g": 69.9,
+          "fat_g": 5.7,
+          "carbohydrate_g": 0.3
         }
       ]
     }
