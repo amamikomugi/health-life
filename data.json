@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-03T07:35:14.306Z",
+  "updated_at": "2026-12-03T12:48:26.396Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -6606,6 +6606,31 @@
           "protein_g": 10.5,
           "fat_g": 12.3,
           "carbohydrate_g": 13.1
+        }
+      ]
+    },
+    {
+      "record_id": "meal-495706c6-aaf5-4082-bbc6-1b429a3a3d28",
+      "date": "2026-12-03",
+      "kind": "meal",
+      "meal": "dinner",
+      "description": "サラダチキン300g（銘柄・味を確認中、栄養値未確定）",
+      "kcal": null,
+      "protein_g": null,
+      "fat_g": null,
+      "carbohydrate_g": null,
+      "status": "nutrition_unconfirmed",
+      "notes": "サラダチキン300gは本人報告。商品・味は未特定で確認中。比較可能な一般レシピの完成重量当たり成分値も未確認のため、原料の生むね肉や別商品の値では代用せずカロリー・PFCをnullとして保持する。商品が分かり次第、同じrecord_idを訂正する。",
+      "updated_at": "2026-12-03T12:48:26.097Z",
+      "recorded_at": "2026-12-03T12:48:26.097Z",
+      "food_items": [
+        {
+          "food": "サラダチキン300g",
+          "portion_g": 300,
+          "kcal": null,
+          "protein_g": null,
+          "fat_g": null,
+          "carbohydrate_g": null
         }
       ]
     }
