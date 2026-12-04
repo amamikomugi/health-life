@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-04T03:06:13.645Z",
+  "updated_at": "2026-12-04T06:39:06.085Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -6763,6 +6763,31 @@
           "protein_g": 0,
           "fat_g": 4,
           "carbohydrate_g": 0
+        }
+      ]
+    },
+    {
+      "record_id": "meal-25e4a397-3ee2-4604-b771-81f3e9344c45",
+      "date": "2026-12-04",
+      "kind": "meal",
+      "meal": "snack",
+      "description": "鶏むね肉300g（皮なし・調理前重量として概算）",
+      "kcal": 315,
+      "protein_g": 69.9,
+      "fat_g": 5.7,
+      "carbohydrate_g": 0.3,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "本人報告の鶏むね肉300g。前回と同じ皮なし・調理前可食部重量として仮計上。今回の皮の有無・計量時点・調理法は未確認。未報告の調味料・追加油は含めていない。",
+      "updated_at": "2026-12-04T06:39:04.674Z",
+      "recorded_at": "2026-12-04T06:39:04.674Z",
+      "food_items": [
+        {
+          "food": "鶏むね肉300g（皮なし・調理前重量として概算）",
+          "portion_g": 300,
+          "kcal": 315,
+          "protein_g": 69.9,
+          "fat_g": 5.7,
+          "carbohydrate_g": 0.3
         }
       ]
     }
