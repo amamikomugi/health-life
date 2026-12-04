@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-03T15:00:45.349Z",
+  "updated_at": "2026-12-04T03:06:13.645Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -6675,6 +6675,96 @@
       "updated_at": "2026-12-03T15:00:45.275Z",
       "recorded_at": "2026-12-03T15:00:45.275Z",
       "day_coverage": "breakfast_lunch_dinner_recorded"
+    },
+    {
+      "record_id": "meal-ee9b33c1-dc11-4acd-89b6-eef39b4b0ebb",
+      "date": "2026-12-04",
+      "kind": "meal",
+      "meal": "breakfast",
+      "description": "プロテイン無脂肪牛乳割り（アンビーク・バナナ22g＋無脂肪牛乳200mlとして仮計上）",
+      "kcal": 153,
+      "protein_g": 23.1,
+      "fat_g": 1,
+      "carbohydrate_g": 13,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "商品・味・粉量・牛乳量は前回と同じとして仮計上。",
+      "updated_at": "2026-12-04T03:06:11.573Z",
+      "recorded_at": "2026-12-04T03:06:11.573Z",
+      "food_items": [
+        {
+          "food": "アンビーク ソイプロテイン バナナ風味22g（商品・味・量は仮計上）",
+          "portion_g": 22,
+          "kcal": 82,
+          "protein_g": 16.4,
+          "fat_g": 0.9,
+          "carbohydrate_g": 2.3
+        },
+        {
+          "food": "みなさまのお墨付き 無脂肪牛乳200ml（量は仮計上）",
+          "portion_g": null,
+          "kcal": 71,
+          "protein_g": 6.7,
+          "fat_g": 0.1,
+          "carbohydrate_g": 10.7
+        }
+      ]
+    },
+    {
+      "record_id": "meal-c6f0194e-a5c3-4e83-91cf-5f04c60b125b",
+      "date": "2026-12-04",
+      "kind": "meal",
+      "meal": "lunch",
+      "description": "BASE BREADストロベリー1袋・もやし1袋・なとりチーズかまぼこ2本・しいたけ3個・ごま油小さじ1（分量・商品対応の一部は概算）",
+      "kcal": 399.35,
+      "protein_g": 24.826,
+      "fat_g": 14.653,
+      "carbohydrate_g": 48.484,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "ベースブレッド1袋、チーかまは1本29gを2本、緑豆もやし1袋250g入りの可食部245g、しいたけ3個は総重量45g・可食部36g、ごま油小さじ1は4gとして仮計上。未報告の調味料は加えていない。",
+      "updated_at": "2026-12-04T03:06:11.573Z",
+      "recorded_at": "2026-12-04T03:06:11.573Z",
+      "food_items": [
+        {
+          "food": "BASE BREAD ストロベリー1袋（仮計上）",
+          "portion_g": null,
+          "kcal": 248,
+          "protein_g": 13.5,
+          "fat_g": 8.5,
+          "carbohydrate_g": 32.5
+        },
+        {
+          "food": "もやし1袋（250g入り・可食部245gとして概算）",
+          "portion_g": 245,
+          "kcal": 36.75,
+          "protein_g": 4.41,
+          "fat_g": 0.245,
+          "carbohydrate_g": 5.88
+        },
+        {
+          "food": "なとり チーズinかまぼこ2本（1本29gとして仮計上）",
+          "portion_g": 58,
+          "kcal": 70,
+          "protein_g": 5.8,
+          "fat_g": 1.8,
+          "carbohydrate_g": 7.8
+        },
+        {
+          "food": "生しいたけ3個（可食部36gとして概算）",
+          "portion_g": 36,
+          "kcal": 9,
+          "protein_g": 1.116,
+          "fat_g": 0.108,
+          "carbohydrate_g": 2.304
+        },
+        {
+          "food": "ごま油小さじ1（4g換算）",
+          "portion_g": 4,
+          "kcal": 35.6,
+          "protein_g": 0,
+          "fat_g": 4,
+          "carbohydrate_g": 0
+        }
+      ]
     }
   ],
   "settings": {
