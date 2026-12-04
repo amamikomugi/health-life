@@ -1,6 +1,6 @@
 import {dailyRows,dateAdd,japanDate,weekStart,weightRows,sumKnown,NUTRIENTS,weeklyCalorieBudget} from './model.mjs?v=e9f4cc3c3def';
 import {characterFeedback,positiveFoodFeedback,comfortFoodFeedback,habitFeedback,weightFeedback,reviewFeedback} from './feedback.mjs?v=12216f75c1fa';
-import {inventoryMarkup} from './inventory-view.mjs?v=71ff6b4f5ee4';
+import {inventoryMarkup} from './inventory-view.mjs?v=d6ad3c2a0559';
 const $=s=>document.querySelector(s), esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const number=(v,d=0)=>typeof v==='number'&&Number.isFinite(v)?v.toLocaleString('ja-JP',{minimumFractionDigits:d,maximumFractionDigits:d}):'—';
 const signed=(v,d=1)=>v===null||v===undefined?'—':(v>0?'+':v<0?'−':'±')+number(Math.abs(v),d);

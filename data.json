@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-04T15:28:38.693Z",
+  "updated_at": "2026-12-04T17:23:55.016Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -6872,6 +6872,16 @@
       "updated_at": "2026-12-04T15:00:41.731Z",
       "recorded_at": "2026-12-04T15:00:41.731Z",
       "day_coverage": "breakfast_lunch_dinner_recorded"
+    },
+    {
+      "record_id": "weight-day-20261205",
+      "date": "2026-12-05",
+      "kind": "daily_weight",
+      "status": "user_reported",
+      "weight_kg": 83,
+      "notes": "12/5（日本時間）の体重として本人が報告。測定時刻は不明。体重のみの登録のため既存の定期公開または次の食事即時公開時に反映。",
+      "updated_at": "2026-12-04T15:34:28.696Z",
+      "recorded_at": "2026-12-04T15:34:28.696Z"
     }
   ],
   "settings": {
@@ -7002,8 +7012,177 @@
   "repository": "https://github.com/amamikomugi/health-life",
   "inventory": {
     "started_on": "2026-12-05",
-    "updated_at": null,
-    "items": []
+    "updated_at": "2026-12-04T17:23:54.247Z",
+    "items": [
+      {
+        "name": "inバープロテイン カフェオレ",
+        "location": "fridge",
+        "quantity": null,
+        "unit": "本",
+        "status": "needs_confirmation",
+        "updated_at": "2026-12-04T17:23:54.247Z"
+      },
+      {
+        "name": "オリーブオイル",
+        "location": "seasonings",
+        "quantity": null,
+        "unit": "ml",
+        "status": "needs_confirmation",
+        "updated_at": "2026-12-04T17:23:54.247Z"
+      },
+      {
+        "name": "くめ納豆",
+        "location": "fridge",
+        "quantity": 1,
+        "unit": "個",
+        "status": "available",
+        "updated_at": "2026-12-04T17:23:54.247Z"
+      },
+      {
+        "name": "ごま油",
+        "location": "seasonings",
+        "quantity": null,
+        "unit": "ml",
+        "status": "needs_confirmation",
+        "updated_at": "2026-12-04T17:23:54.247Z"
+      },
+      {
+        "name": "さつまいも",
+        "location": "fridge",
+        "quantity": 1,
+        "unit": "個",
+        "status": "available",
+        "updated_at": "2026-12-04T17:23:54.247Z"
+      },
+      {
+        "name": "しょうゆ",
+        "location": "seasonings",
+        "quantity": null,
+        "unit": "ml",
+        "status": "needs_confirmation",
+        "updated_at": "2026-12-04T17:23:54.247Z"
+      },
+      {
+        "name": "にんじん",
+        "location": "fridge",
+        "quantity": 2,
+        "unit": "本",
+        "status": "available",
+        "updated_at": "2026-12-04T17:23:54.247Z"
+      },
+      {
+        "name": "ハーブ塩",
+        "location": "seasonings",
+        "quantity": null,
+        "unit": "g",
+        "status": "needs_confirmation",
+        "updated_at": "2026-12-04T17:23:54.247Z"
+      },
+      {
+        "name": "バター",
+        "location": "seasonings",
+        "quantity": null,
+        "unit": "g",
+        "status": "needs_confirmation",
+        "updated_at": "2026-12-04T17:23:54.247Z"
+      },
+      {
+        "name": "ブロッコリー",
+        "location": "freezer",
+        "quantity": null,
+        "unit": "g",
+        "status": "needs_confirmation",
+        "updated_at": "2026-12-04T17:23:54.247Z"
+      },
+      {
+        "name": "プロテインから揚げ",
+        "location": "freezer",
+        "quantity": null,
+        "unit": "g",
+        "status": "needs_confirmation",
+        "updated_at": "2026-12-04T17:23:54.247Z"
+      },
+      {
+        "name": "みりん",
+        "location": "seasonings",
+        "quantity": null,
+        "unit": "ml",
+        "status": "needs_confirmation",
+        "updated_at": "2026-12-04T17:23:54.247Z"
+      },
+      {
+        "name": "りんご",
+        "location": "fridge",
+        "quantity": 1,
+        "unit": "個",
+        "status": "available",
+        "updated_at": "2026-12-04T17:23:54.247Z"
+      },
+      {
+        "name": "塩コショウ",
+        "location": "seasonings",
+        "quantity": null,
+        "unit": "g",
+        "status": "needs_confirmation",
+        "updated_at": "2026-12-04T17:23:54.247Z"
+      },
+      {
+        "name": "鶏ガラスープ",
+        "location": "seasonings",
+        "quantity": null,
+        "unit": "g",
+        "status": "needs_confirmation",
+        "updated_at": "2026-12-04T17:23:54.247Z"
+      },
+      {
+        "name": "紅鮭",
+        "location": "freezer",
+        "quantity": 10,
+        "unit": "切れ",
+        "status": "available",
+        "updated_at": "2026-12-04T17:23:54.247Z"
+      },
+      {
+        "name": "酒",
+        "location": "seasonings",
+        "quantity": null,
+        "unit": "ml",
+        "status": "needs_confirmation",
+        "updated_at": "2026-12-04T17:23:54.247Z"
+      },
+      {
+        "name": "甜麺醤",
+        "location": "seasonings",
+        "quantity": null,
+        "unit": "g",
+        "status": "needs_confirmation",
+        "updated_at": "2026-12-04T17:23:54.247Z"
+      },
+      {
+        "name": "鍋キューブ",
+        "location": "seasonings",
+        "quantity": null,
+        "unit": "個",
+        "status": "needs_confirmation",
+        "updated_at": "2026-12-04T17:23:54.247Z"
+      },
+      {
+        "name": "白だし",
+        "location": "seasonings",
+        "quantity": null,
+        "unit": "ml",
+        "status": "needs_confirmation",
+        "updated_at": "2026-12-04T17:23:54.247Z"
+      },
+      {
+        "name": "本だし",
+        "location": "seasonings",
+        "quantity": null,
+        "unit": "g",
+        "status": "needs_confirmation",
+        "updated_at": "2026-12-04T17:23:54.247Z"
+      }
+    ]
   },
   "update_schedule": {
     "healthcare_local_times": [

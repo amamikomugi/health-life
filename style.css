@@ -459,6 +459,9 @@ dialog::backdrop { background: #48332166; }
 .visitor-details p { line-height:1.9; margin-top:8px; overflow-wrap:anywhere; }
 .visitor-details a { text-underline-offset:3px; }
 .inventory-panel { margin-top:24px; }
+.inventory-group { margin-top:24px; }
+.inventory-group h3 { padding:0 28px; color:#704725; font-size:1.125rem; }
+.inventory-group .table-scroll { margin-top:12px; }
 .inventory-summary { display:flex; flex-wrap:wrap; gap:12px 24px; padding:24px 28px 0; color:var(--muted); }
 .inventory-summary b { margin:0 4px; color:#704725; font-size:1.25rem; }
 .inventory-table { min-width:540px; }
