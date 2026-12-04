@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-04T15:00:41.815Z",
+  "updated_at": "2026-12-04T15:28:38.693Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -7000,6 +7000,11 @@
     "last_source_sync_at": "2026-12-04T14:48:48.249Z"
   },
   "repository": "https://github.com/amamikomugi/health-life",
+  "inventory": {
+    "started_on": "2026-12-05",
+    "updated_at": null,
+    "items": []
+  },
   "update_schedule": {
     "healthcare_local_times": [
       "12:00",
