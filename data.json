@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-04T06:39:06.085Z",
+  "updated_at": "2026-12-04T10:25:32.559Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -6788,6 +6788,47 @@
           "protein_g": 69.9,
           "fat_g": 5.7,
           "carbohydrate_g": 0.3
+        }
+      ]
+    },
+    {
+      "record_id": "meal-46d7eb74-01e2-449c-bcf5-5e38f6fc2b56",
+      "date": "2026-12-04",
+      "kind": "meal",
+      "meal": "dinner",
+      "description": "てりやきマックバーガー1個・ザクザクジューシーマック1個・マックフライポテトM（各1食として計上）",
+      "kcal": 1347,
+      "protein_g": 37.2,
+      "fat_g": 73.4,
+      "carbohydrate_g": 136.2,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "本人回答により「ジューシーチキンバーガー」はザクザクジューシーマックと確認。バーガーは各1個、ポテトはMサイズ1食。全品の公式栄養表示を本日確認。未報告のドリンク・追加ソース等は含めていない。",
+      "updated_at": "2026-12-04T10:25:31.237Z",
+      "recorded_at": "2026-12-04T10:25:31.237Z",
+      "food_items": [
+        {
+          "food": "てりやきマックバーガー1個",
+          "portion_g": null,
+          "kcal": 485,
+          "protein_g": 14.2,
+          "fat_g": 31.3,
+          "carbohydrate_g": 37.4
+        },
+        {
+          "food": "ザクザクジューシーマック1個",
+          "portion_g": null,
+          "kcal": 452,
+          "protein_g": 17.5,
+          "fat_g": 22.1,
+          "carbohydrate_g": 46.4
+        },
+        {
+          "food": "マックフライポテトM 1個",
+          "portion_g": null,
+          "kcal": 410,
+          "protein_g": 5.5,
+          "fat_g": 20,
+          "carbohydrate_g": 52.4
         }
       ]
     }
