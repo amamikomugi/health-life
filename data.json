@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-04T17:23:55.016Z",
+  "updated_at": "2026-12-05T05:18:27.847Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -6882,6 +6882,64 @@
       "notes": "12/5（日本時間）の体重として本人が報告。測定時刻は不明。体重のみの登録のため既存の定期公開または次の食事即時公開時に反映。",
       "updated_at": "2026-12-04T15:34:28.696Z",
       "recorded_at": "2026-12-04T15:34:28.696Z"
+    },
+    {
+      "record_id": "meal-e4f63fde-ecdc-4692-a5eb-ab87f26f40d1",
+      "date": "2026-12-05",
+      "kind": "meal",
+      "meal": "breakfast",
+      "description": "プロテイン無脂肪牛乳割り（アンビーク・バナナ22g＋無脂肪牛乳200mlとして仮計上）",
+      "kcal": 153,
+      "protein_g": 23.1,
+      "fat_g": 1,
+      "carbohydrate_g": 13,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "前回と同じアンビーク・バナナ22g＋みなさまのお墨付き無脂肪牛乳200mlとして仮計上。今回の銘柄・味・量は未確認。確認済みの商品表示を再利用。",
+      "updated_at": "2026-12-05T05:18:23.592Z",
+      "recorded_at": "2026-12-05T05:18:23.592Z",
+      "food_items": [
+        {
+          "food": "アンビーク ソイプロテイン バナナ風味22g（商品・味・量は仮計上）",
+          "portion_g": 22,
+          "kcal": 82,
+          "protein_g": 16.4,
+          "fat_g": 0.9,
+          "carbohydrate_g": 2.3
+        },
+        {
+          "food": "みなさまのお墨付き 無脂肪牛乳200ml（量は仮計上）",
+          "portion_g": null,
+          "kcal": 71,
+          "protein_g": 6.7,
+          "fat_g": 0.1,
+          "carbohydrate_g": 10.7
+        }
+      ]
+    },
+    {
+      "record_id": "meal-cf82dd60-721b-4cb4-9578-8d29a93dd097",
+      "date": "2026-12-05",
+      "kind": "meal",
+      "meal": "lunch",
+      "description": "高幡そば 明大前店・冷し特製鶏天田舎そば1人前（一般レシピによる推定・概算）",
+      "kcal": 563,
+      "protein_g": 26.24,
+      "fat_g": 15.49,
+      "carbohydrate_g": 76.8,
+      "status": "estimated_from_generic_dish",
+      "notes": "食券に「（冷）特製鶏天田舎そば」「高幡そば 明大前店」、1枚と表示。大盛の表示がないため通常1人前を仮定。店舗公式の栄養表示を確認できず、同じ料理名・揚げた鶏肉とそばを組み合わせた一般レシピ1人前を参考に全PFC・熱量を推定。参考は温そばで、実際の冷そばの麺量・鶏天量・衣・つゆ摂取量は未確認のため店舗固有の公式値ではない。つゆ込みの参考値を採用し、未報告の残した量は差し引かない。",
+      "updated_at": "2026-12-05T05:18:23.592Z",
+      "recorded_at": "2026-12-05T05:18:23.592Z",
+      "food_items": [
+        {
+          "food": "高幡そば 冷し特製鶏天田舎そば1人前（一般的なとり天そばを参考に推定・概算）",
+          "portion_g": null,
+          "kcal": 563,
+          "protein_g": 26.24,
+          "fat_g": 15.49,
+          "carbohydrate_g": 76.8
+        }
+      ]
     }
   ],
   "settings": {
