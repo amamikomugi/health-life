@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-05T12:03:01.662Z",
+  "updated_at": "2026-12-05T14:28:33.091Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -6996,6 +6996,39 @@
           "protein_g": 4.4,
           "fat_g": 6.4,
           "carbohydrate_g": 37.2
+        }
+      ]
+    },
+    {
+      "record_id": "meal-7394396a-d05b-4a91-8cb4-97bf7623265d",
+      "date": "2026-12-05",
+      "kind": "meal",
+      "meal": "dinner",
+      "description": "チョコケーキ1カット＋カスタードコロネ1個（一般レシピで推定・概算、夕食追加）",
+      "kcal": 726,
+      "protein_g": 11.4,
+      "fat_g": 42.6,
+      "carbohydrate_g": 77.4,
+      "status": "estimated_from_generic_dish",
+      "notes": "仙川のお店の商品との本人回答。店名・商品名・重量・個数は未確認のため、チョコケーキ1カット、カスタードコロネ1個として一般レシピから推定・概算で仮計上。先に報告された白身魚フライドッグ＋カヌレの夕食への追加として保存。",
+      "updated_at": "2026-12-05T14:28:32.792Z",
+      "recorded_at": "2026-12-05T14:28:32.792Z",
+      "food_items": [
+        {
+          "food": "チョコケーキ1カット（仙川の店、商品・サイズ未確認、一般レシピによる推定・概算）",
+          "portion_g": null,
+          "kcal": 436,
+          "protein_g": 6.3,
+          "fat_g": 33,
+          "carbohydrate_g": 31.9
+        },
+        {
+          "food": "カスタードコロネ1個（仙川の店、商品・サイズ未確認、一般レシピによる推定・概算）",
+          "portion_g": null,
+          "kcal": 290,
+          "protein_g": 5.1,
+          "fat_g": 9.6,
+          "carbohydrate_g": 45.5
         }
       ]
     }
