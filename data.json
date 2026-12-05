@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-05T05:18:27.847Z",
+  "updated_at": "2026-12-05T07:49:03.402Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -6938,6 +6938,31 @@
           "protein_g": 26.24,
           "fat_g": 15.49,
           "carbohydrate_g": 76.8
+        }
+      ]
+    },
+    {
+      "record_id": "meal-db03bbdc-c92b-49d3-ae80-a85ce2509b63",
+      "date": "2026-12-05",
+      "kind": "meal",
+      "meal": "snack",
+      "description": "黒トリュフポテトチップス1パック60g（写真の栄養表示・全量として仮計上）",
+      "kcal": 304,
+      "protein_g": 2.9,
+      "fat_g": 15.5,
+      "carbohydrate_g": 38.2,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "写真のラベルで内容量60g、1パック60g当たり304kcal・P2.9g・F15.5g・C38.2g・食塩1.1gを確認。実食量の指定がないため1パック全量として仮計上。表示自体に推定値と記載。",
+      "updated_at": "2026-12-05T07:49:01.712Z",
+      "recorded_at": "2026-12-05T07:49:01.712Z",
+      "food_items": [
+        {
+          "food": "黒トリュフポテトチップス1パック60g（全量として仮計上）",
+          "portion_g": 60,
+          "kcal": 304,
+          "protein_g": 2.9,
+          "fat_g": 15.5,
+          "carbohydrate_g": 38.2
         }
       ]
     }
