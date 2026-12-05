@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-05T15:02:17.669Z",
+  "updated_at": "2026-12-05T23:55:25.430Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -7072,6 +7072,64 @@
       "updated_at": "2026-12-05T15:02:17.607Z",
       "recorded_at": "2026-12-05T15:02:17.607Z",
       "day_coverage": "breakfast_lunch_dinner_recorded"
+    },
+    {
+      "record_id": "meal-6fd5a8cb-ea5b-4d3f-b263-8a0db47f2878",
+      "date": "2026-12-06",
+      "kind": "meal",
+      "meal": "breakfast",
+      "description": "マックグリドル ベーコンエッグ1個＋ハッシュポテト1個",
+      "kcal": 539,
+      "protein_g": 17,
+      "fat_g": 26.9,
+      "carbohydrate_g": 56.1,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "各商品1個として計上。栄養値は2026年12月6日確認のマクドナルド公式表示。",
+      "updated_at": "2026-12-05T23:55:24.103Z",
+      "recorded_at": "2026-12-05T23:55:24.103Z",
+      "food_items": [
+        {
+          "food": "マックグリドル ベーコンエッグ1個",
+          "portion_g": null,
+          "kcal": 382,
+          "protein_g": 15.6,
+          "fat_g": 16.7,
+          "carbohydrate_g": 41.3
+        },
+        {
+          "food": "ハッシュポテト1個",
+          "portion_g": null,
+          "kcal": 157,
+          "protein_g": 1.4,
+          "fat_g": 10.2,
+          "carbohydrate_g": 14.8
+        }
+      ]
+    },
+    {
+      "record_id": "meal-0f85d297-7051-4ed1-a35d-e77deb3f1d44",
+      "date": "2026-12-06",
+      "kind": "meal",
+      "meal": "lunch",
+      "description": "ソーセージエッグマフィン1個",
+      "kcal": 477,
+      "protein_g": 22,
+      "fat_g": 30.6,
+      "carbohydrate_g": 27.3,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "各商品1個として計上。栄養値は2026年12月6日確認のマクドナルド公式表示。",
+      "updated_at": "2026-12-05T23:55:24.103Z",
+      "recorded_at": "2026-12-05T23:55:24.103Z",
+      "food_items": [
+        {
+          "food": "ソーセージエッグマフィン1個",
+          "portion_g": null,
+          "kcal": 477,
+          "protein_g": 22,
+          "fat_g": 30.6,
+          "carbohydrate_g": 27.3
+        }
+      ]
     }
   ],
   "settings": {
