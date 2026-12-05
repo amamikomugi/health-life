@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-05T07:49:03.402Z",
+  "updated_at": "2026-12-05T12:01:42.360Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -6963,6 +6963,39 @@
           "protein_g": 2.9,
           "fat_g": 15.5,
           "carbohydrate_g": 38.2
+        }
+      ]
+    },
+    {
+      "record_id": "meal-c8a1ae15-dfc7-4813-bb2e-37d54f017d55",
+      "date": "2026-12-05",
+      "kind": "meal",
+      "meal": "dinner",
+      "description": "白身魚フライドッグ1個＋カヌレ1個（カヌレは商品未確認・一般レシピで推定）",
+      "kcal": 503,
+      "protein_g": 15.2,
+      "fat_g": 16.9,
+      "carbohydrate_g": 68.3,
+      "status": "partially_estimated_from_generic_recipe",
+      "notes": "ドッグは写真の包装表示、カヌレは一般レシピによる推定・概算。各1個として計上。カヌレの商品・味・サイズが分かれば同じrecord_idを訂正。",
+      "updated_at": "2026-12-05T12:01:42.066Z",
+      "recorded_at": "2026-12-05T12:01:42.066Z",
+      "food_items": [
+        {
+          "food": "白身魚フライドッグ1個（包装表示）",
+          "portion_g": null,
+          "kcal": 266,
+          "protein_g": 10.8,
+          "fat_g": 10.5,
+          "carbohydrate_g": 31.1
+        },
+        {
+          "food": "カヌレ1個（商品・サイズ未確認、一般レシピによる推定・概算）",
+          "portion_g": null,
+          "kcal": 237,
+          "protein_g": 4.4,
+          "fat_g": 6.4,
+          "carbohydrate_g": 37.2
         }
       ]
     }
