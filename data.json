@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-05T23:55:25.430Z",
+  "updated_at": "2026-12-06T05:57:38.890Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -7128,6 +7128,31 @@
           "protein_g": 22,
           "fat_g": 30.6,
           "carbohydrate_g": 27.3
+        }
+      ]
+    },
+    {
+      "record_id": "meal-6836f9d0-7c91-48dd-8753-cdace4af6d80",
+      "date": "2026-12-06",
+      "kind": "meal",
+      "meal": "snack",
+      "description": "ごぼうチキンパン1個（一般レシピによる推定・概算）",
+      "kcal": 310,
+      "protein_g": 15.1,
+      "fat_g": 16.3,
+      "carbohydrate_g": 24.4,
+      "status": "estimated_from_generic_dish",
+      "notes": "本人はごぼうチキンパン、京王線のパン屋さんと報告。具体的な店名・正式商品名・重量・個数は未確認。数量は標準1個と仮定。鶏肉・ごぼうサラダをパンと組み合わせた一般レシピ1個分で熱量とPFCを推定。実際の商品のパン生地・鶏肉量・ソースによって異なり、店舗固有の公式栄養値ではない。",
+      "updated_at": "2026-12-06T05:57:38.612Z",
+      "recorded_at": "2026-12-06T05:57:38.612Z",
+      "food_items": [
+        {
+          "food": "ごぼうチキンパン1個（京王線のパン屋、一般レシピによる推定・概算）",
+          "portion_g": null,
+          "kcal": 310,
+          "protein_g": 15.1,
+          "fat_g": 16.3,
+          "carbohydrate_g": 24.4
         }
       ]
     }
