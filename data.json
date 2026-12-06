@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-06T15:05:42.634Z",
+  "updated_at": "2026-12-06T16:34:12.243Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -7187,15 +7187,56 @@
       "record_id": "daily-20261206",
       "date": "2026-12-06",
       "kind": "daily_summary",
-      "kcal": 1326,
-      "protein_g": 54.1,
-      "fat_g": 73.8,
-      "carbohydrate_g": 107.8,
+      "kcal": 3013.5,
+      "protein_g": 154.8,
+      "fat_g": 170.4,
+      "carbohydrate_g": 205.95,
       "status": "calculated_from_recorded_meals",
       "notes": "記録済みの食事だけを合計しています。未報告の食事の有無は未確認です。",
-      "updated_at": "2026-12-06T15:05:42.566Z",
+      "updated_at": "2026-12-06T16:34:12.175Z",
       "recorded_at": "2026-12-06T15:05:42.566Z",
-      "day_coverage": "partial_recorded"
+      "day_coverage": "breakfast_lunch_dinner_recorded"
+    },
+    {
+      "record_id": "meal-f08b5fa3-73a3-4681-a3d4-ddcdcc755e85",
+      "date": "2026-12-06",
+      "kind": "meal",
+      "meal": "dinner",
+      "description": "世界の山ちゃん：手羽先10個・台湾もつ鍋1人前・〆ラーメン0.5人前（一般レシピ等による推定・概算）",
+      "kcal": 1687.5,
+      "protein_g": 100.7,
+      "fat_g": 96.6,
+      "carbohydrate_g": 98.15,
+      "status": "estimated_from_generic_dish",
+      "notes": "本人の指定に従い12月6日の夕食へ追加。台湾もつ鍋とラーメンは本人確認。店舗公式の栄養値が確認できず全品を一般レシピ・食品成分表により推定・概算。参考鍋レシピのマロニーは除外し、〆ラーメンはゆでめん100gと仮定して1回だけ加算。既存の朝・昼・間食は変更しない。",
+      "updated_at": "2026-12-06T16:34:11.925Z",
+      "recorded_at": "2026-12-06T16:34:11.925Z",
+      "food_items": [
+        {
+          "food": "世界の山ちゃん・手羽先10個（名古屋風手羽先の一般レシピから推定・概算）",
+          "portion_g": null,
+          "kcal": 804,
+          "protein_g": 56.8,
+          "fat_g": 43,
+          "carbohydrate_g": 45.6
+        },
+        {
+          "food": "世界の山ちゃん・台湾もつ鍋1人前（麺を含めず、一般レシピから推定・概算）",
+          "portion_g": null,
+          "kcal": 750.5,
+          "protein_g": 39,
+          "fat_g": 53,
+          "carbohydrate_g": 23.35
+        },
+        {
+          "food": "〆のラーメン0.5人前（ゆで中華めん100gとして仮計上）",
+          "portion_g": 100,
+          "kcal": 133,
+          "protein_g": 4.9,
+          "fat_g": 0.6,
+          "carbohydrate_g": 29.2
+        }
+      ]
     }
   ],
   "settings": {
