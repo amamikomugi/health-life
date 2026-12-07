@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-07T01:59:43.520Z",
+  "updated_at": "2026-12-07T05:41:48.537Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -7262,6 +7262,63 @@
           "carbohydrate_g": 33.1
         }
       ]
+    },
+    {
+      "record_id": "meal-01fe9498-81d6-4004-acba-34e9a35135c9",
+      "date": "2026-12-07",
+      "kind": "meal",
+      "meal": "lunch",
+      "description": "ご飯200g・紅鮭100g・白菜150g・くめ納豆1パック・バター10g（調理前重量等は仮計上）",
+      "kcal": 605.5,
+      "protein_g": 35.26,
+      "fat_g": 17.05,
+      "carbohydrate_g": 85.02,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "ご飯は炊飯後白飯200g、鮭と白菜は調理前の可食部重量、納豆は秘伝金印ミニ3たれ・からし込み、バターは有塩と仮定。鮭の在庫使用1切れは本人確認。在庫のくめ納豆1つは1パックを表す個数として消費1個を紐付け。未報告の追加油・調味料を加算しない。",
+      "updated_at": "2026-12-07T05:41:48.217Z",
+      "recorded_at": "2026-12-07T05:41:48.217Z",
+      "food_items": [
+        {
+          "food": "ご飯200g（炊飯後）",
+          "portion_g": 200,
+          "kcal": 312,
+          "protein_g": 5,
+          "fat_g": 0.6,
+          "carbohydrate_g": 74.2
+        },
+        {
+          "food": "紅鮭100g・1切れ（調理前の可食部重量として仮計上）",
+          "portion_g": 100,
+          "kcal": 127,
+          "protein_g": 22.5,
+          "fat_g": 4.5,
+          "carbohydrate_g": 0.1
+        },
+        {
+          "food": "白菜150g（生の可食部として仮計上）",
+          "portion_g": 150,
+          "kcal": 19.5,
+          "protein_g": 1.2,
+          "fat_g": 0.15,
+          "carbohydrate_g": 4.8
+        },
+        {
+          "food": "くめ納豆 秘伝金印ミニ3 1パック（たれ・からし込みとして仮計上）",
+          "portion_g": 46.4,
+          "kcal": 77,
+          "protein_g": 6.5,
+          "fat_g": 3.7,
+          "carbohydrate_g": 5.9
+        },
+        {
+          "food": "バター10g（有塩バターとして仮計上）",
+          "portion_g": 10,
+          "kcal": 70,
+          "protein_g": 0.06,
+          "fat_g": 8.1,
+          "carbohydrate_g": 0.02
+        }
+      ]
     }
   ],
   "settings": {
@@ -7392,7 +7449,7 @@
   "repository": "https://github.com/amamikomugi/health-life",
   "inventory": {
     "started_on": "2026-12-05",
-    "updated_at": "2026-12-04T17:23:54.247Z",
+    "updated_at": "2026-12-07T05:41:48.217Z",
     "items": [
       {
         "name": "inバープロテイン カフェオレ",
@@ -7413,10 +7470,10 @@
       {
         "name": "くめ納豆",
         "location": "fridge",
-        "quantity": 1,
+        "quantity": 0,
         "unit": "個",
-        "status": "available",
-        "updated_at": "2026-12-04T17:23:54.247Z"
+        "status": "empty",
+        "updated_at": "2026-12-07T05:41:48.217Z"
       },
       {
         "name": "ごま油",
@@ -7464,7 +7521,7 @@
         "quantity": null,
         "unit": "g",
         "status": "needs_confirmation",
-        "updated_at": "2026-12-04T17:23:54.247Z"
+        "updated_at": "2026-12-07T05:41:48.217Z"
       },
       {
         "name": "ブロッコリー",
@@ -7517,10 +7574,10 @@
       {
         "name": "紅鮭",
         "location": "freezer",
-        "quantity": 10,
+        "quantity": 9,
         "unit": "切れ",
         "status": "available",
-        "updated_at": "2026-12-04T17:23:54.247Z"
+        "updated_at": "2026-12-07T05:41:48.217Z"
       },
       {
         "name": "酒",
