@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-06T16:34:12.243Z",
+  "updated_at": "2026-12-07T01:59:43.520Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -7235,6 +7235,31 @@
           "protein_g": 4.9,
           "fat_g": 0.6,
           "carbohydrate_g": 29.2
+        }
+      ]
+    },
+    {
+      "record_id": "meal-f752e7d6-de0f-4571-a6a0-10758458b0ca",
+      "date": "2026-12-07",
+      "kind": "meal",
+      "meal": "breakfast",
+      "description": "BASE BREAD ミルク1袋（2個入りとして仮計上）",
+      "kcal": 250,
+      "protein_g": 13.5,
+      "fat_g": 8.5,
+      "carbohydrate_g": 33.1,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "本人がミルク味を報告。数量未指定のため通常の1袋（2個入り）として仮計上。2026年12月7日に公式ページの1袋当たり表示を確認。",
+      "updated_at": "2026-12-07T01:59:41.771Z",
+      "recorded_at": "2026-12-07T01:59:41.771Z",
+      "food_items": [
+        {
+          "food": "BASE BREAD ミルク1袋（2個入り）",
+          "portion_g": null,
+          "kcal": 250,
+          "protein_g": 13.5,
+          "fat_g": 8.5,
+          "carbohydrate_g": 33.1
         }
       ]
     }
