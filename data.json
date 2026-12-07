@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-07T05:41:48.537Z",
+  "updated_at": "2026-12-07T10:24:20.322Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -7317,6 +7317,39 @@
           "protein_g": 0.06,
           "fat_g": 8.1,
           "carbohydrate_g": 0.02
+        }
+      ]
+    },
+    {
+      "record_id": "meal-276bb1e5-96eb-4f24-9935-0a8a8d1cf156",
+      "date": "2026-12-07",
+      "kind": "meal",
+      "meal": "dinner",
+      "description": "皿台湾 大盛り汁なし台湾ラーメン400g・チキンバー88g（各1袋として仮計上）",
+      "kcal": 620,
+      "protein_g": 44.6,
+      "fat_g": 9.8,
+      "carbohydrate_g": 92.4,
+      "status": "user_reported_photo_with_assumed_portions",
+      "notes": "写真の商品を各1袋全量として仮計上。ラーメンの522kcalは包装と公式表示が一致。チキンバーは包装98kcalと公式表示を照合し、脂質は公式の代表値1.8gを採用。別商品のスモークペッパー100kcalの旧記録は流用しない。",
+      "updated_at": "2026-12-07T10:23:59.673Z",
+      "recorded_at": "2026-12-07T10:23:59.673Z",
+      "food_items": [
+        {
+          "food": "7P 人生餃子監修 皿台湾 大盛り汁なし台湾ラーメン 1食400g",
+          "portion_g": 400,
+          "kcal": 522,
+          "protein_g": 24.4,
+          "fat_g": 8,
+          "carbohydrate_g": 92
+        },
+        {
+          "food": "7P たんぱく質20g チキンバー 1袋88g",
+          "portion_g": 88,
+          "kcal": 98,
+          "protein_g": 20.2,
+          "fat_g": 1.8,
+          "carbohydrate_g": 0.4
         }
       ]
     }
