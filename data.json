@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-08T07:31:13.515Z",
+  "updated_at": "2026-12-08T12:09:05.834Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -7482,6 +7482,55 @@
           "protein_g": 5,
           "fat_g": 14.6,
           "carbohydrate_g": 39.4
+        }
+      ]
+    },
+    {
+      "record_id": "meal-2f4ca41c-a3fa-4a9f-86cf-6e53c7659342",
+      "date": "2026-12-08",
+      "kind": "meal",
+      "meal": "dinner",
+      "description": "ムネ唐揚155g・焼鳥3種1パック・カキフライ3個・ご飯200g（惣菜は各1パック全量として仮計上）",
+      "kcal": 1009.15,
+      "protein_g": 55.96,
+      "fat_g": 41.215,
+      "carbohydrate_g": 112.285,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "惣菜3品は写真の各1パック全部。 ご飯200gは炊飯後の白飯。 別添・追加のソースや調味料は未報告のため追加計上しない。",
+      "updated_at": "2026-12-08T12:09:04.060Z",
+      "recorded_at": "2026-12-08T12:09:04.060Z",
+      "food_items": [
+        {
+          "food": "中華屋さんのムネ唐揚155g（1パック全部として仮計上）",
+          "portion_g": 155,
+          "kcal": 299.15,
+          "protein_g": 26.66,
+          "fat_g": 14.415,
+          "carbohydrate_g": 16.585
+        },
+        {
+          "food": "焼鳥3種（はつ・ハラミ・もも）1パック（全量として仮計上）",
+          "portion_g": null,
+          "kcal": 204,
+          "protein_g": 19.9,
+          "fat_g": 13.7,
+          "carbohydrate_g": 5.6
+        },
+        {
+          "food": "濃厚な海の旨味！カキフライ3コ（1パック全量として仮計上）",
+          "portion_g": null,
+          "kcal": 194,
+          "protein_g": 4.4,
+          "fat_g": 12.5,
+          "carbohydrate_g": 15.9
+        },
+        {
+          "food": "ご飯200g（炊飯後）",
+          "portion_g": 200,
+          "kcal": 312,
+          "protein_g": 5,
+          "fat_g": 0.6,
+          "carbohydrate_g": 74.2
         }
       ]
     }
