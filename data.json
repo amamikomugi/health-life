@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-08T03:55:00.658Z",
+  "updated_at": "2026-12-08T06:49:30.033Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -7457,6 +7457,31 @@
           "protein_g": 13.5,
           "fat_g": 8.5,
           "carbohydrate_g": 33.1
+        }
+      ]
+    },
+    {
+      "record_id": "meal-b519256b-0a41-46b0-b5dc-9eea3ca8b178",
+      "date": "2026-12-08",
+      "kind": "meal",
+      "meal": "snack",
+      "description": "ベビースターラーメン丸 しおラーメン味（商品詳細・量・栄養値は確認待ち）",
+      "kcal": null,
+      "protein_g": null,
+      "fat_g": null,
+      "carbohydrate_g": null,
+      "status": "user_reported_nutrition_pending",
+      "notes": "食べた実績を先に保存。商品詳細と量を質問中。比較できる量も不明のため参考食品による仮計算をしない。栄養値はnullで保持し、日累計・残量は未確定とする。",
+      "updated_at": "2026-12-08T06:49:29.187Z",
+      "recorded_at": "2026-12-08T06:49:29.187Z",
+      "food_items": [
+        {
+          "food": "ベビースターラーメン丸 しおラーメン味",
+          "portion_g": null,
+          "kcal": null,
+          "protein_g": null,
+          "fat_g": null,
+          "carbohydrate_g": null
         }
       ]
     }
