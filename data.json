@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-09T15:35:28.453Z",
+  "updated_at": "2026-12-09T15:58:00.816Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -7918,7 +7918,7 @@
   "repository": "https://github.com/amamikomugi/health-life",
   "inventory": {
     "started_on": "2026-12-05",
-    "updated_at": "2026-12-09T15:35:28.101Z",
+    "updated_at": "2026-12-09T15:58:00.529Z",
     "items": [
       {
         "name": "inバープロテイン カフェオレ",
@@ -7935,6 +7935,14 @@
         "unit": "ml",
         "status": "needs_confirmation",
         "updated_at": "2026-12-04T17:23:54.247Z"
+      },
+      {
+        "name": "キャベツ",
+        "location": "fridge",
+        "quantity": 0.25,
+        "unit": "玉",
+        "status": "available",
+        "updated_at": "2026-12-09T15:58:00.529Z"
       },
       {
         "name": "くめ納豆",
@@ -8007,6 +8015,14 @@
         "unit": "g",
         "status": "needs_confirmation",
         "updated_at": "2026-12-04T17:23:54.247Z"
+      },
+      {
+        "name": "まいたけ",
+        "location": "fridge",
+        "quantity": 2,
+        "unit": "パック",
+        "status": "available",
+        "updated_at": "2026-12-09T15:58:00.529Z"
       },
       {
         "name": "みりん",
@@ -8087,6 +8103,14 @@
         "unit": "g",
         "status": "needs_confirmation",
         "updated_at": "2026-12-04T17:23:54.247Z"
+      },
+      {
+        "name": "卵",
+        "location": "fridge",
+        "quantity": 10,
+        "unit": "個",
+        "status": "available",
+        "updated_at": "2026-12-09T15:58:00.529Z"
       }
     ]
   },
