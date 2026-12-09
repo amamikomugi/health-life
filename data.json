@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-09T15:00:54.069Z",
+  "updated_at": "2026-12-09T15:35:28.453Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -7754,15 +7754,40 @@
       "record_id": "daily-20261209",
       "date": "2026-12-09",
       "kind": "daily_summary",
-      "kcal": 1174.95,
-      "protein_g": 131.842,
-      "fat_g": 37.855,
-      "carbohydrate_g": 92.188,
+      "kcal": 1287.575,
+      "protein_g": 132.054,
+      "fat_g": 38.28,
+      "carbohydrate_g": 125.126,
       "status": "calculated_from_recorded_meals",
       "notes": "記録済みの食事だけを合計しています。未報告の食事の有無は未確認です。",
-      "updated_at": "2026-12-09T15:00:53.995Z",
+      "updated_at": "2026-12-09T15:35:28.377Z",
       "recorded_at": "2026-12-09T15:00:53.995Z",
       "day_coverage": "breakfast_lunch_dinner_recorded"
+    },
+    {
+      "record_id": "meal-1c988aaf-ba9c-4a83-a5cd-024c8601ff36",
+      "date": "2026-12-09",
+      "kind": "meal",
+      "meal": "snack",
+      "description": "りんご1個（皮なし・可食部212.5gとして概算）",
+      "kcal": 112.625,
+      "protein_g": 0.2125,
+      "fat_g": 0.425,
+      "carbohydrate_g": 32.9375,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "本人指定の12月9日のおやつ、りんご1個。重量・皮の有無は未指定のため、以前と同じ1個250g、皮・芯15%を除く可食部212.5gとして概算。確認済みの同一食材成分値を再利用。",
+      "updated_at": "2026-12-09T15:35:28.101Z",
+      "recorded_at": "2026-12-09T15:35:28.101Z",
+      "food_items": [
+        {
+          "food": "りんご1個（皮なし・可食部212.5gとして概算）",
+          "portion_g": 212.5,
+          "kcal": 112.625,
+          "protein_g": 0.2125,
+          "fat_g": 0.425,
+          "carbohydrate_g": 32.9375
+        }
+      ]
     }
   ],
   "settings": {
@@ -7893,7 +7918,7 @@
   "repository": "https://github.com/amamikomugi/health-life",
   "inventory": {
     "started_on": "2026-12-05",
-    "updated_at": "2026-12-09T10:03:43.968Z",
+    "updated_at": "2026-12-09T15:35:28.101Z",
     "items": [
       {
         "name": "inバープロテイン カフェオレ",
@@ -7994,10 +8019,10 @@
       {
         "name": "りんご",
         "location": "fridge",
-        "quantity": 1,
+        "quantity": 0,
         "unit": "個",
-        "status": "available",
-        "updated_at": "2026-12-04T17:23:54.247Z"
+        "status": "empty",
+        "updated_at": "2026-12-09T15:35:28.101Z"
       },
       {
         "name": "塩コショウ",
