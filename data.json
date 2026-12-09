@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-09T08:28:21.394Z",
+  "updated_at": "2026-12-09T10:03:44.258Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -7665,6 +7665,63 @@
           "carbohydrate_g": 15.218181818181817
         }
       ]
+    },
+    {
+      "record_id": "meal-9f615b5e-1f5d-465a-94b5-38d5a3883b66",
+      "date": "2026-12-09",
+      "kind": "meal",
+      "meal": "dinner",
+      "description": "鶏むね300g・木綿豆腐150g・キャベツ1/4玉・まいたけ1パック・鍋キューブ醤油1個（量・商品対応の一部は仮計上）",
+      "kcal": 528.95,
+      "protein_g": 86.76,
+      "fat_g": 14.755,
+      "carbohydrate_g": 22.67,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "鶏むね肉は皮なし・調理前300g、豆腐150g、キャベツ1/4玉は可食部255g、まいたけ1パック100g入りは可食部90g、濃厚醤油は鍋キューブ鶏だしコク醤油1個として仮計上。未報告の追加油・調味料は計上していない。",
+      "updated_at": "2026-12-09T10:03:43.968Z",
+      "recorded_at": "2026-12-09T10:03:43.968Z",
+      "food_items": [
+        {
+          "food": "鶏むね肉300g（皮なし・調理前重量として仮計上）",
+          "portion_g": 300,
+          "kcal": 315,
+          "protein_g": 69.9,
+          "fat_g": 5.7,
+          "carbohydrate_g": 0.3
+        },
+        {
+          "food": "木綿豆腐150g（前回と同量として仮計上）",
+          "portion_g": 150,
+          "kcal": 109.5,
+          "protein_g": 10.5,
+          "fat_g": 7.35,
+          "carbohydrate_g": 2.25
+        },
+        {
+          "food": "キャベツ1/4玉（可食部255g・概算）",
+          "portion_g": 255,
+          "kcal": 58.65,
+          "protein_g": 3.06,
+          "fat_g": 0.255,
+          "carbohydrate_g": 13.26
+        },
+        {
+          "food": "まいたけ1パック（100g入り・可食部90gとして概算）",
+          "portion_g": 90,
+          "kcal": 19.8,
+          "protein_g": 1.8,
+          "fat_g": 0.45,
+          "carbohydrate_g": 3.96
+        },
+        {
+          "food": "鍋キューブ 鶏だしコク醤油1個（商品対応・個数は仮計上）",
+          "portion_g": 8.9,
+          "kcal": 26,
+          "protein_g": 1.5,
+          "fat_g": 1,
+          "carbohydrate_g": 2.9
+        }
+      ]
     }
   ],
   "settings": {
@@ -7795,7 +7852,7 @@
   "repository": "https://github.com/amamikomugi/health-life",
   "inventory": {
     "started_on": "2026-12-05",
-    "updated_at": "2026-12-09T08:28:16.670Z",
+    "updated_at": "2026-12-09T10:03:43.968Z",
     "items": [
       {
         "name": "inバープロテイン カフェオレ",
@@ -7947,7 +8004,7 @@
         "quantity": null,
         "unit": "個",
         "status": "needs_confirmation",
-        "updated_at": "2026-12-04T17:23:54.247Z"
+        "updated_at": "2026-12-09T10:03:43.968Z"
       },
       {
         "name": "白だし",
