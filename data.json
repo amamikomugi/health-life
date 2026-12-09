@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-08T15:04:43.711Z",
+  "updated_at": "2026-12-09T08:28:21.394Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -7574,6 +7574,97 @@
       "updated_at": "2026-12-08T15:04:43.642Z",
       "recorded_at": "2026-12-08T15:04:43.642Z",
       "day_coverage": "breakfast_lunch_dinner_recorded"
+    },
+    {
+      "record_id": "meal-e6a2aa34-820e-4f26-93d4-f9560954f74f",
+      "date": "2026-12-09",
+      "kind": "meal",
+      "meal": "breakfast",
+      "description": "プロテイン無脂肪牛乳割り（アンビーク・バナナ22g＋無脂肪牛乳200mlとして仮計上）",
+      "kcal": 153,
+      "protein_g": 23.1,
+      "fat_g": 1,
+      "carbohydrate_g": 13,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "朝は直近と同じアンビーク・バナナ22g＋みなさまのお墨付き無脂肪牛乳200ml。今回の銘柄・量は未確認。",
+      "updated_at": "2026-12-09T08:28:16.670Z",
+      "recorded_at": "2026-12-09T04:26:50.884Z",
+      "food_items": [
+        {
+          "food": "アンビーク ソイプロテイン バナナ風味22g",
+          "portion_g": null,
+          "kcal": 82,
+          "protein_g": 16.4,
+          "fat_g": 0.9,
+          "carbohydrate_g": 2.3
+        },
+        {
+          "food": "みなさまのお墨付き 無脂肪牛乳200ml",
+          "portion_g": null,
+          "kcal": 71,
+          "protein_g": 6.7,
+          "fat_g": 0.1,
+          "carbohydrate_g": 10.7
+        }
+      ]
+    },
+    {
+      "record_id": "meal-3e3052c9-a8b1-4057-811e-f4853a642884",
+      "date": "2026-12-09",
+      "kind": "meal",
+      "meal": "lunch",
+      "description": "BASE BREAD チョコレート1袋（1個入りとして仮計上）",
+      "kcal": 266,
+      "protein_g": 13.6,
+      "fat_g": 9.1,
+      "carbohydrate_g": 35.4,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "昼はBASE BREAD チョコレート1袋（1個入り）として仮計上。",
+      "updated_at": "2026-12-09T08:28:16.670Z",
+      "recorded_at": "2026-12-09T04:26:50.884Z",
+      "food_items": [
+        {
+          "food": "BASE BREAD チョコレート1袋",
+          "portion_g": null,
+          "kcal": 266,
+          "protein_g": 13.6,
+          "fat_g": 9.1,
+          "carbohydrate_g": 35.4
+        }
+      ]
+    },
+    {
+      "record_id": "meal-0a349d28-2e64-49ba-83a7-5639bb602f86",
+      "date": "2026-12-09",
+      "kind": "meal",
+      "meal": "snack",
+      "description": "くめ納豆1パック・チョコ3粒（1粒約50kcal、PFCは概算）",
+      "kcal": 227,
+      "protein_g": 8.381818,
+      "fat_g": 13,
+      "carbohydrate_g": 21.118182,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "納豆はいつものくめ納豆1パック、たれ・からし込みを仮定。チョコは本人訂正の1粒約50kcal×3粒で約150kcal。PFCのみ文科省のミルクチョコレートを150÷550倍で推定。銘柄・実重量は未確認。",
+      "updated_at": "2026-12-09T08:28:16.670Z",
+      "recorded_at": "2026-12-09T08:24:34.187Z",
+      "food_items": [
+        {
+          "food": "くめ納豆 秘伝金印1パック（納豆40g、たれ・からし込み46.4gとして仮計上）",
+          "portion_g": 46.4,
+          "kcal": 77,
+          "protein_g": 6.5,
+          "fat_g": 3.7,
+          "carbohydrate_g": 5.9
+        },
+        {
+          "food": "チョコ3粒（1粒約50kcal、合計約150kcal）",
+          "portion_g": null,
+          "kcal": 150,
+          "protein_g": 1.8818181818181818,
+          "fat_g": 9.299999999999999,
+          "carbohydrate_g": 15.218181818181817
+        }
+      ]
     }
   ],
   "settings": {
@@ -7704,7 +7795,7 @@
   "repository": "https://github.com/amamikomugi/health-life",
   "inventory": {
     "started_on": "2026-12-05",
-    "updated_at": "2026-12-07T05:41:48.217Z",
+    "updated_at": "2026-12-09T08:28:16.670Z",
     "items": [
       {
         "name": "inバープロテイン カフェオレ",
@@ -7725,10 +7816,10 @@
       {
         "name": "くめ納豆",
         "location": "fridge",
-        "quantity": 0,
+        "quantity": null,
         "unit": "個",
-        "status": "empty",
-        "updated_at": "2026-12-07T05:41:48.217Z"
+        "status": "needs_confirmation",
+        "updated_at": "2026-12-09T08:28:16.670Z"
       },
       {
         "name": "ごま油",
