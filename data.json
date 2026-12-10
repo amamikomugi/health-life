@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-10T10:06:26.334Z",
+  "updated_at": "2026-12-10T15:02:18.922Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -7039,7 +7039,7 @@
       "steps": 16718,
       "status": "synced",
       "source_metric": "steps_total",
-      "fetched_at": "2026-12-09T15:00:19.630Z"
+      "fetched_at": "2026-12-10T15:01:39.702Z"
     },
     {
       "record_id": "apple-health-20261205-active-energy",
@@ -7048,7 +7048,7 @@
       "active_kcal": 539.276,
       "status": "synced",
       "source_metric": "active_energy_total",
-      "fetched_at": "2026-12-09T15:00:19.630Z"
+      "fetched_at": "2026-12-10T15:01:39.702Z"
     },
     {
       "record_id": "apple-health-20261205-basal-energy",
@@ -7057,7 +7057,7 @@
       "basal_kcal": 1863.4767413732263,
       "status": "synced",
       "source_metric": "basal_energy_total",
-      "fetched_at": "2026-12-09T15:00:19.630Z"
+      "fetched_at": "2026-12-10T15:01:39.702Z"
     },
     {
       "record_id": "daily-20261205",
@@ -7163,7 +7163,7 @@
       "steps": 7697,
       "status": "synced",
       "source_metric": "steps_total",
-      "fetched_at": "2026-12-09T15:00:19.630Z"
+      "fetched_at": "2026-12-10T15:01:39.702Z"
     },
     {
       "record_id": "apple-health-20261206-active-energy",
@@ -7172,7 +7172,7 @@
       "active_kcal": 292.165,
       "status": "synced",
       "source_metric": "active_energy_total",
-      "fetched_at": "2026-12-09T15:00:19.630Z"
+      "fetched_at": "2026-12-10T15:01:39.702Z"
     },
     {
       "record_id": "apple-health-20261206-basal-energy",
@@ -7181,7 +7181,7 @@
       "basal_kcal": 1823.802559528481,
       "status": "synced",
       "source_metric": "basal_energy_total",
-      "fetched_at": "2026-12-09T15:00:19.630Z"
+      "fetched_at": "2026-12-10T15:01:39.702Z"
     },
     {
       "record_id": "daily-20261206",
@@ -7360,7 +7360,7 @@
       "steps": 1499,
       "status": "synced",
       "source_metric": "steps_total",
-      "fetched_at": "2026-12-09T15:00:19.630Z"
+      "fetched_at": "2026-12-10T15:01:39.702Z"
     },
     {
       "record_id": "apple-health-20261207-active-energy",
@@ -7369,7 +7369,7 @@
       "active_kcal": 54.028000000000006,
       "status": "synced",
       "source_metric": "active_energy_total",
-      "fetched_at": "2026-12-09T15:00:19.630Z"
+      "fetched_at": "2026-12-10T15:01:39.702Z"
     },
     {
       "record_id": "apple-health-20261207-basal-energy",
@@ -7378,7 +7378,7 @@
       "basal_kcal": 1792.0577857274482,
       "status": "synced",
       "source_metric": "basal_energy_total",
-      "fetched_at": "2026-12-09T15:00:19.630Z"
+      "fetched_at": "2026-12-10T15:01:39.702Z"
     },
     {
       "record_id": "daily-20261207",
@@ -7541,7 +7541,7 @@
       "steps": 7151,
       "status": "synced",
       "source_metric": "steps_total",
-      "fetched_at": "2026-12-09T15:00:19.630Z"
+      "fetched_at": "2026-12-10T15:01:39.702Z"
     },
     {
       "record_id": "apple-health-20261208-active-energy",
@@ -7550,7 +7550,7 @@
       "active_kcal": 216.186,
       "status": "synced",
       "source_metric": "active_energy_total",
-      "fetched_at": "2026-12-09T15:00:19.630Z"
+      "fetched_at": "2026-12-10T15:01:39.702Z"
     },
     {
       "record_id": "apple-health-20261208-basal-energy",
@@ -7559,7 +7559,7 @@
       "basal_kcal": 1819.3175070820168,
       "status": "synced",
       "source_metric": "basal_energy_total",
-      "fetched_at": "2026-12-09T15:00:19.630Z"
+      "fetched_at": "2026-12-10T15:01:39.702Z"
     },
     {
       "record_id": "daily-20261208",
@@ -7728,27 +7728,27 @@
       "date": "2026-12-09",
       "kind": "daily_activity",
       "steps": 33,
-      "status": "possibly_incomplete",
+      "status": "synced",
       "source_metric": "steps_total",
-      "fetched_at": "2026-12-09T15:00:19.630Z"
+      "fetched_at": "2026-12-10T15:01:39.702Z"
     },
     {
       "record_id": "apple-health-20261209-active-energy",
       "date": "2026-12-09",
       "kind": "daily_activity",
       "active_kcal": 0.207,
-      "status": "possibly_incomplete",
+      "status": "synced",
       "source_metric": "active_energy_total",
-      "fetched_at": "2026-12-09T15:00:19.630Z"
+      "fetched_at": "2026-12-10T15:01:39.702Z"
     },
     {
       "record_id": "apple-health-20261209-basal-energy",
       "date": "2026-12-09",
       "kind": "daily_activity",
-      "basal_kcal": 1520.7244941016218,
-      "status": "possibly_incomplete",
+      "basal_kcal": 1786.0041760229344,
+      "status": "synced",
       "source_metric": "basal_energy_total",
-      "fetched_at": "2026-12-09T15:00:19.630Z"
+      "fetched_at": "2026-12-10T15:01:39.702Z"
     },
     {
       "record_id": "daily-20261209",
@@ -7919,6 +7919,47 @@
           "carbohydrate_g": 0.3
         }
       ]
+    },
+    {
+      "record_id": "apple-health-20261210-steps",
+      "date": "2026-12-10",
+      "kind": "daily_activity",
+      "steps": 105,
+      "status": "possibly_incomplete",
+      "source_metric": "steps_total",
+      "fetched_at": "2026-12-10T15:01:39.702Z"
+    },
+    {
+      "record_id": "apple-health-20261210-active-energy",
+      "date": "2026-12-10",
+      "kind": "daily_activity",
+      "active_kcal": 0.13,
+      "status": "possibly_incomplete",
+      "source_metric": "active_energy_total",
+      "fetched_at": "2026-12-10T15:01:39.702Z"
+    },
+    {
+      "record_id": "apple-health-20261210-basal-energy",
+      "date": "2026-12-10",
+      "kind": "daily_activity",
+      "basal_kcal": 903.9553180786879,
+      "status": "possibly_incomplete",
+      "source_metric": "basal_energy_total",
+      "fetched_at": "2026-12-10T15:01:39.702Z"
+    },
+    {
+      "record_id": "daily-20261210",
+      "date": "2026-12-10",
+      "kind": "daily_summary",
+      "kcal": 1771.485,
+      "protein_g": 145.511,
+      "fat_g": 40.663,
+      "carbohydrate_g": 220.704,
+      "status": "calculated_from_recorded_meals",
+      "notes": "記録済みの食事だけを合計しています。未報告の食事の有無は未確認です。",
+      "updated_at": "2026-12-10T15:02:18.856Z",
+      "recorded_at": "2026-12-10T15:02:18.856Z",
+      "day_coverage": "breakfast_lunch_dinner_recorded"
     }
   ],
   "settings": {
@@ -8043,8 +8084,8 @@
     }
   },
   "health_sync": {
-    "last_fetched_at": "2026-12-09T15:00:19.630Z",
-    "last_source_sync_at": "2026-12-09T14:53:16.645Z"
+    "last_fetched_at": "2026-12-10T15:01:39.702Z",
+    "last_source_sync_at": "2026-12-10T14:58:46.427Z"
   },
   "repository": "https://github.com/amamikomugi/health-life",
   "inventory": {
