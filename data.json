@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-09T15:58:00.816Z",
+  "updated_at": "2026-12-10T03:06:56.368Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -7786,6 +7786,72 @@
           "protein_g": 0.2125,
           "fat_g": 0.425,
           "carbohydrate_g": 32.9375
+        }
+      ]
+    },
+    {
+      "record_id": "meal-3e6a66b0-7bcd-4280-81fa-45956059a513",
+      "date": "2026-12-10",
+      "kind": "meal",
+      "meal": "breakfast",
+      "description": "プロテイン無脂肪牛乳割り（アンビーク・バナナ22g＋無脂肪牛乳200mlとして仮計上）",
+      "kcal": 153,
+      "protein_g": 23.1,
+      "fat_g": 1,
+      "carbohydrate_g": 13,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "直近と同じアンビーク・バナナ22g＋みなさまのお墨付き無脂肪牛乳200mlとして仮計上。今回の銘柄・量は未確認。確認済みの同一商品の表示値を再利用。",
+      "updated_at": "2026-12-10T03:06:45.018Z",
+      "recorded_at": "2026-12-10T03:06:45.018Z",
+      "food_items": [
+        {
+          "food": "アンビーク ソイプロテイン バナナ風味22g",
+          "portion_g": null,
+          "kcal": 82,
+          "protein_g": 16.4,
+          "fat_g": 0.9,
+          "carbohydrate_g": 2.3
+        },
+        {
+          "food": "みなさまのお墨付き 無脂肪牛乳200ml",
+          "portion_g": null,
+          "kcal": 71,
+          "protein_g": 6.7,
+          "fat_g": 0.1,
+          "carbohydrate_g": 10.7
+        }
+      ]
+    },
+    {
+      "record_id": "meal-2d7e6710-cb5f-4ee7-94ba-98f158c99c9b",
+      "date": "2026-12-10",
+      "kind": "meal",
+      "meal": "lunch",
+      "description": "ゆず鍋1包装（ちゃんぽん麺入り）＋ご飯200g",
+      "kcal": 750,
+      "protein_g": 33.5,
+      "fat_g": 18.8,
+      "carbohydrate_g": 115.6,
+      "status": "user_reported_with_label_and_assumed_portions",
+      "notes": "ゆず鍋は写真の1包装当たり表示（438kcal、P28.5g、F18.2g、C41.4g）。ご飯は炊飯後200gとして計算。鍋に含まれる麺は表示値に含む。",
+      "updated_at": "2026-12-10T03:06:45.018Z",
+      "recorded_at": "2026-12-10T03:06:45.018Z",
+      "food_items": [
+        {
+          "food": "ご飯200g（炊飯後）",
+          "portion_g": 200,
+          "kcal": 312,
+          "protein_g": 5,
+          "fat_g": 0.6,
+          "carbohydrate_g": 74.2
+        },
+        {
+          "food": "ゆず鍋（ちゃんぽん麺入り・写真の1包装）",
+          "portion_g": null,
+          "kcal": 438,
+          "protein_g": 28.5,
+          "fat_g": 18.2,
+          "carbohydrate_g": 41.4
         }
       ]
     }
