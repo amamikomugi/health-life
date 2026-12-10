@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-10T03:06:56.368Z",
+  "updated_at": "2026-12-10T10:06:26.334Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -7854,6 +7854,71 @@
           "carbohydrate_g": 41.4
         }
       ]
+    },
+    {
+      "record_id": "meal-ff8738e9-4864-4e88-958f-aa5b574f9f22",
+      "date": "2026-12-10",
+      "kind": "meal",
+      "meal": "dinner",
+      "description": "ご飯200g・卵2個・ごま油小さじ1・にんじん1本・なす1本・鶏むね肉300g",
+      "kcal": 868.485,
+      "protein_g": 88.91050000000001,
+      "fat_g": 20.863,
+      "carbohydrate_g": 92.10350000000001,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "概算：ご飯は炊飯後200g、鶏むね肉は皮なし・調理前300g、卵は可食部50g×2、にんじんは丸ごと150gから可食部145.5g、なすは丸ごと80gから可食部72g。ごま油は小さじ1を全量計上。未報告の調味料・油は計上していない。",
+      "updated_at": "2026-12-10T10:06:15.947Z",
+      "recorded_at": "2026-12-10T10:06:15.947Z",
+      "food_items": [
+        {
+          "food": "ご飯200g（炊飯後）",
+          "portion_g": 200,
+          "kcal": 312,
+          "protein_g": 5,
+          "fat_g": 0.6,
+          "carbohydrate_g": 74.2
+        },
+        {
+          "food": "卵2個（可食部合計100gとして概算）",
+          "portion_g": 100,
+          "kcal": 142,
+          "protein_g": 12.2,
+          "fat_g": 10.2,
+          "carbohydrate_g": 0.4
+        },
+        {
+          "food": "ごま油小さじ1（4g換算）",
+          "portion_g": 4,
+          "kcal": 35.6,
+          "protein_g": 0,
+          "fat_g": 4,
+          "carbohydrate_g": 0
+        },
+        {
+          "food": "にんじん1本（皮つき・可食部約145.5g・概算）",
+          "portion_g": 145.5,
+          "kcal": 50.925,
+          "protein_g": 1.0185,
+          "fat_g": 0.29100000000000004,
+          "carbohydrate_g": 13.531500000000001
+        },
+        {
+          "food": "なす1本（可食部72gとして概算）",
+          "portion_g": 72,
+          "kcal": 12.96,
+          "protein_g": 0.792,
+          "fat_g": 0.072,
+          "carbohydrate_g": 3.672
+        },
+        {
+          "food": "鶏むね肉300g（皮なし・調理前重量として仮計上）",
+          "portion_g": 300,
+          "kcal": 315,
+          "protein_g": 69.9,
+          "fat_g": 5.7,
+          "carbohydrate_g": 0.3
+        }
+      ]
     }
   ],
   "settings": {
@@ -7984,7 +8049,7 @@
   "repository": "https://github.com/amamikomugi/health-life",
   "inventory": {
     "started_on": "2026-12-05",
-    "updated_at": "2026-12-09T15:58:00.529Z",
+    "updated_at": "2026-12-10T10:06:15.947Z",
     "items": [
       {
         "name": "inバープロテイン カフェオレ",
@@ -8024,7 +8089,7 @@
         "quantity": null,
         "unit": "ml",
         "status": "needs_confirmation",
-        "updated_at": "2026-12-04T17:23:54.247Z"
+        "updated_at": "2026-12-10T10:06:15.947Z"
       },
       {
         "name": "さつまいも",
@@ -8045,10 +8110,10 @@
       {
         "name": "にんじん",
         "location": "fridge",
-        "quantity": 2,
+        "quantity": 1,
         "unit": "本",
         "status": "available",
-        "updated_at": "2026-12-04T17:23:54.247Z"
+        "updated_at": "2026-12-10T10:06:15.947Z"
       },
       {
         "name": "ハーブ塩",
@@ -8173,10 +8238,10 @@
       {
         "name": "卵",
         "location": "fridge",
-        "quantity": 10,
+        "quantity": 8,
         "unit": "個",
         "status": "available",
-        "updated_at": "2026-12-09T15:58:00.529Z"
+        "updated_at": "2026-12-10T10:06:15.947Z"
       }
     ]
   },
