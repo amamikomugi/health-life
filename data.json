@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-11T11:32:47.175Z",
+  "updated_at": "2026-12-11T14:28:08.765Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -8064,23 +8064,23 @@
       "date": "2026-12-11",
       "kind": "meal",
       "meal": "snack",
-      "description": "カルディ US産ターキードラム1本（内容量200g・栄養未確定）",
-      "kcal": null,
-      "protein_g": null,
-      "fat_g": null,
-      "carbohydrate_g": null,
-      "status": "user_reported_nutrition_pending",
-      "notes": "本人確認済み：US産ターキードラム1本、内容量200g。商品固有の栄養表示と骨を除いた摂取重量が未確認のためカロリー・PFCは未確定。骨付き内容量200gを可食部200gとして計算しない。数値不明は0にせず、当日の累計・残量も未確定とする。",
-      "updated_at": "2026-12-11T11:32:28.097Z",
+      "description": "カルディ US産ターキードラム1本（約220kcal、PFC推定）",
+      "kcal": 220,
+      "protein_g": 39.131147540983605,
+      "fat_g": 6.311475409836065,
+      "carbohydrate_g": 1.6229508196721312,
+      "status": "user_reported_kcal_with_estimated_pfc",
+      "notes": "1本・内容量200g、本人申告の約220kcalを採用。PFCは類似の骨付き燻製スモークターキーレッグ（100g当たり122kcal、P21.7g、F3.5g、C0.9g）の比率を220/122倍して推定。カルディ商品の公式PFCではない。骨付き内容量を可食部重量に置き換えない。",
+      "updated_at": "2026-12-11T14:27:48.725Z",
       "recorded_at": "2026-12-11T11:32:28.097Z",
       "food_items": [
         {
-          "food": "カルディ US産ターキードラム1本（内容量200g・栄養未確定）",
+          "food": "カルディ US産ターキードラム1本（内容量200g・約220kcal、PFC推定）",
           "portion_g": null,
-          "kcal": null,
-          "protein_g": null,
-          "fat_g": null,
-          "carbohydrate_g": null
+          "kcal": 220,
+          "protein_g": 39.131147540983605,
+          "fat_g": 6.311475409836065,
+          "carbohydrate_g": 1.6229508196721312
         }
       ]
     }
