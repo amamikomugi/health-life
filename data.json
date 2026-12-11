@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-11T10:17:30.681Z",
+  "updated_at": "2026-12-11T11:32:47.175Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -8056,6 +8056,31 @@
           "protein_g": 0,
           "fat_g": 12,
           "carbohydrate_g": 0
+        }
+      ]
+    },
+    {
+      "record_id": "meal-e03610be-26f1-4145-8c13-f9c32fe3ec01",
+      "date": "2026-12-11",
+      "kind": "meal",
+      "meal": "snack",
+      "description": "カルディ US産ターキードラム1本（内容量200g・栄養未確定）",
+      "kcal": null,
+      "protein_g": null,
+      "fat_g": null,
+      "carbohydrate_g": null,
+      "status": "user_reported_nutrition_pending",
+      "notes": "本人確認済み：US産ターキードラム1本、内容量200g。商品固有の栄養表示と骨を除いた摂取重量が未確認のためカロリー・PFCは未確定。骨付き内容量200gを可食部200gとして計算しない。数値不明は0にせず、当日の累計・残量も未確定とする。",
+      "updated_at": "2026-12-11T11:32:28.097Z",
+      "recorded_at": "2026-12-11T11:32:28.097Z",
+      "food_items": [
+        {
+          "food": "カルディ US産ターキードラム1本（内容量200g・栄養未確定）",
+          "portion_g": null,
+          "kcal": null,
+          "protein_g": null,
+          "fat_g": null,
+          "carbohydrate_g": null
         }
       ]
     }
