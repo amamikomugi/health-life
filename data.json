@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-11T03:10:55.849Z",
+  "updated_at": "2026-12-11T10:17:30.681Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -8009,6 +8009,55 @@
           "carbohydrate_g": 0
         }
       ]
+    },
+    {
+      "record_id": "meal-663351b8-9ff1-4f8f-88fc-bd95d5b5b4bb",
+      "date": "2026-12-11",
+      "kind": "meal",
+      "meal": "dinner",
+      "description": "卵2個・ご飯200g・鶏むね肉200g・ごま油大さじ1",
+      "kcal": 770.8,
+      "protein_g": 63.8,
+      "fat_g": 26.6,
+      "carbohydrate_g": 74.8,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "昼食と同じ卵2個・炊飯後ご飯200g・ごま油大さじ1に、鶏むね肉だけ200gへ変更。卵は可食部50g×2、鶏むねは皮なし・生200g、ごま油は12gとして概算。未報告の朝食・間食は補完しない。",
+      "updated_at": "2026-12-11T10:17:20.310Z",
+      "recorded_at": "2026-12-11T10:17:20.310Z",
+      "food_items": [
+        {
+          "food": "卵2個（可食部合計100gとして概算）",
+          "portion_g": 100,
+          "kcal": 142,
+          "protein_g": 12.2,
+          "fat_g": 10.2,
+          "carbohydrate_g": 0.4
+        },
+        {
+          "food": "ご飯200g（炊飯後）",
+          "portion_g": 200,
+          "kcal": 312,
+          "protein_g": 5,
+          "fat_g": 0.6,
+          "carbohydrate_g": 74.2
+        },
+        {
+          "food": "鶏むね肉200g（皮なし・調理前重量として仮計上）",
+          "portion_g": 200,
+          "kcal": 210,
+          "protein_g": 46.6,
+          "fat_g": 3.8,
+          "carbohydrate_g": 0.2
+        },
+        {
+          "food": "ごま油大さじ1（12g換算）",
+          "portion_g": 12,
+          "kcal": 106.8,
+          "protein_g": 0,
+          "fat_g": 12,
+          "carbohydrate_g": 0
+        }
+      ]
     }
   ],
   "settings": {
@@ -8139,7 +8188,7 @@
   "repository": "https://github.com/amamikomugi/health-life",
   "inventory": {
     "started_on": "2026-12-05",
-    "updated_at": "2026-12-11T03:10:46.300Z",
+    "updated_at": "2026-12-11T10:17:20.310Z",
     "items": [
       {
         "name": "inバープロテイン カフェオレ",
@@ -8179,7 +8228,7 @@
         "quantity": null,
         "unit": "ml",
         "status": "needs_confirmation",
-        "updated_at": "2026-12-11T03:10:46.300Z"
+        "updated_at": "2026-12-11T10:17:20.310Z"
       },
       {
         "name": "さつまいも",
@@ -8328,10 +8377,10 @@
       {
         "name": "卵",
         "location": "fridge",
-        "quantity": 6,
+        "quantity": 4,
         "unit": "個",
         "status": "available",
-        "updated_at": "2026-12-11T03:10:46.300Z"
+        "updated_at": "2026-12-11T10:17:20.310Z"
       }
     ]
   },
