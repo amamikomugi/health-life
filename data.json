@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-10T15:02:18.922Z",
+  "updated_at": "2026-12-11T03:10:55.849Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -7960,6 +7960,55 @@
       "updated_at": "2026-12-10T15:02:18.856Z",
       "recorded_at": "2026-12-10T15:02:18.856Z",
       "day_coverage": "breakfast_lunch_dinner_recorded"
+    },
+    {
+      "record_id": "meal-1373b72b-49cc-4d38-b4e3-a0126e39e650",
+      "date": "2026-12-11",
+      "kind": "meal",
+      "meal": "lunch",
+      "description": "卵2個・ご飯200g・鶏むね肉100g・ごま油大さじ1",
+      "kcal": 665.8,
+      "protein_g": 40.5,
+      "fat_g": 24.7,
+      "carbohydrate_g": 74.7,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "概算：ご飯は炊飯後200g、卵は1個可食部50g×2、鶏むねは皮なし・生100g。ごま油は大さじ1を12gに換算して全量計上。今回未報告の朝食・間食・夕食は補完しない。",
+      "updated_at": "2026-12-11T03:10:46.300Z",
+      "recorded_at": "2026-12-11T03:10:46.300Z",
+      "food_items": [
+        {
+          "food": "卵2個（可食部合計100gとして概算）",
+          "portion_g": 100,
+          "kcal": 142,
+          "protein_g": 12.2,
+          "fat_g": 10.2,
+          "carbohydrate_g": 0.4
+        },
+        {
+          "food": "ご飯200g（炊飯後）",
+          "portion_g": 200,
+          "kcal": 312,
+          "protein_g": 5,
+          "fat_g": 0.6,
+          "carbohydrate_g": 74.2
+        },
+        {
+          "food": "鶏むね肉100g（皮なし・調理前重量として仮計上）",
+          "portion_g": 100,
+          "kcal": 105,
+          "protein_g": 23.3,
+          "fat_g": 1.9,
+          "carbohydrate_g": 0.1
+        },
+        {
+          "food": "ごま油大さじ1（12g換算）",
+          "portion_g": 12,
+          "kcal": 106.8,
+          "protein_g": 0,
+          "fat_g": 12,
+          "carbohydrate_g": 0
+        }
+      ]
     }
   ],
   "settings": {
@@ -8090,7 +8139,7 @@
   "repository": "https://github.com/amamikomugi/health-life",
   "inventory": {
     "started_on": "2026-12-05",
-    "updated_at": "2026-12-10T10:06:15.947Z",
+    "updated_at": "2026-12-11T03:10:46.300Z",
     "items": [
       {
         "name": "inバープロテイン カフェオレ",
@@ -8130,7 +8179,7 @@
         "quantity": null,
         "unit": "ml",
         "status": "needs_confirmation",
-        "updated_at": "2026-12-10T10:06:15.947Z"
+        "updated_at": "2026-12-11T03:10:46.300Z"
       },
       {
         "name": "さつまいも",
@@ -8279,10 +8328,10 @@
       {
         "name": "卵",
         "location": "fridge",
-        "quantity": 8,
+        "quantity": 6,
         "unit": "個",
         "status": "available",
-        "updated_at": "2026-12-10T10:06:15.947Z"
+        "updated_at": "2026-12-11T03:10:46.300Z"
       }
     ]
   },
