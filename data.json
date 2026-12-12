@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-12T01:46:27.604Z",
+  "updated_at": "2026-12-12T06:54:54.878Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -8148,6 +8148,56 @@
           "protein_g": 17.7,
           "fat_g": 20.1,
           "carbohydrate_g": 41.3
+        }
+      ]
+    },
+    {
+      "record_id": "meal-3860548d-ab79-4880-8f53-18b5972c277d",
+      "date": "2026-12-12",
+      "kind": "meal",
+      "meal": "lunch",
+      "description": "カプリチョーザ監修 トマトとニンニク1パック318g",
+      "kcal": 481,
+      "protein_g": 16.2,
+      "fat_g": 18.8,
+      "carbohydrate_g": 63.9,
+      "status": "user_reported_with_official_product_nutrition",
+      "notes": "本人写真の1パック318g・481kcalに一致するセブン‐イレブン公式表示を使用。",
+      "updated_at": "2026-12-12T06:54:43.599Z",
+      "recorded_at": "2026-12-12T06:54:43.599Z",
+      "food_items": [
+        {
+          "food": "カプリチョーザ監修 トマトとニンニク1パック318g",
+          "portion_g": null,
+          "kcal": 481,
+          "protein_g": 16.2,
+          "fat_g": 18.8,
+          "carbohydrate_g": 63.9
+        }
+      ]
+    },
+    {
+      "record_id": "meal-55a49603-52b9-4d16-9c1d-a400326a66ce",
+      "date": "2026-12-12",
+      "kind": "meal",
+      "meal": "snack",
+      "description": "DOTS チョコレート・ドッツ2個",
+      "kcal": 536,
+      "protein_g": 8,
+      "fat_g": 36,
+      "carbohydrate_g": 44.4,
+      "status": "user_reported_with_official_product_nutrition",
+      "notes": "DOTSチョコレート・ドッツ2個。公式本文の1個当たり268kcal・P4g・F18g・C22.2gを2倍。",
+      "updated_at": "2026-12-12T06:54:43.599Z",
+      "recorded_at": "2026-12-12T06:54:43.599Z",
+      "food_items": [
+        {
+          "food": "DOTS チョコレート・ドッツ2個",
+          "portion_g": null,
+          "kcal": 536,
+          "protein_g": 8,
+          "fat_g": 36,
+          "carbohydrate_g": 44.4
         }
       ]
     }
