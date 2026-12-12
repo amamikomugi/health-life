@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-12T15:06:11.595Z",
+  "updated_at": "2026-12-12T23:52:13.313Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -8241,6 +8241,31 @@
       "updated_at": "2026-12-12T15:06:11.297Z",
       "recorded_at": "2026-12-12T15:06:11.297Z",
       "day_coverage": "partial_recorded"
+    },
+    {
+      "record_id": "meal-a88803f5-f9b1-45bc-b2b8-90ba2f9c143e",
+      "date": "2026-12-13",
+      "kind": "meal",
+      "meal": "breakfast",
+      "description": "チョコ1粒（約50kcalとして仮計上・PFC推定）",
+      "kcal": 50,
+      "protein_g": 0.6272727272727273,
+      "fat_g": 3.1,
+      "carbohydrate_g": 5.072727272727272,
+      "status": "user_reported_with_assumed_portions_and_estimated_pfc",
+      "notes": "個数1粒は本人報告。商品名・サイズ・重量は今回未指定。12月9日の本人申告「1つぶ50」と同じ大きさのチョコ1粒と仮定して約50kcalを仮計上。PFCは確認済みの文科省ミルクチョコレート100g当たり550kcal・P6.9g・F34.1g・C55.8gを50/550倍で換算。商品固有の公式PFCではない。",
+      "updated_at": "2026-12-12T23:52:06.377Z",
+      "recorded_at": "2026-12-12T23:52:06.377Z",
+      "food_items": [
+        {
+          "food": "チョコ1粒（前回と同じ約50kcalとして仮計上・PFC推定）",
+          "portion_g": null,
+          "kcal": 50,
+          "protein_g": 0.6272727272727273,
+          "fat_g": 3.1,
+          "carbohydrate_g": 5.072727272727272
+        }
+      ]
     }
   ],
   "settings": {
