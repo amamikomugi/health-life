@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-11T15:00:47.905Z",
+  "updated_at": "2026-12-12T01:46:27.604Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -8125,6 +8125,31 @@
       "updated_at": "2026-12-11T15:00:47.821Z",
       "recorded_at": "2026-12-11T15:00:47.821Z",
       "day_coverage": "partial_recorded"
+    },
+    {
+      "record_id": "meal-e070f677-7957-4cf4-b90e-57099e47ce3a",
+      "date": "2026-12-12",
+      "kind": "meal",
+      "meal": "breakfast",
+      "description": "サンドイッチ1包装（写真の栄養表示・商品名未確認）",
+      "kcal": 413,
+      "protein_g": 17.7,
+      "fat_g": 20.1,
+      "carbohydrate_g": 41.3,
+      "status": "user_reported_with_product_label",
+      "notes": "写真の1包装当たり表示から計上。413kcal、たんぱく質17.7g、脂質20.1g、炭水化物41.3g（糖質39.3g、食物繊維2.0g）、食塩相当量2.4g。商品名は写真で一部が隠れているため未確認。",
+      "updated_at": "2026-12-12T01:45:04.040Z",
+      "recorded_at": "2026-12-12T01:45:04.040Z",
+      "food_items": [
+        {
+          "food": "サンドイッチ1包装（写真・商品名未確認）",
+          "portion_g": null,
+          "kcal": 413,
+          "protein_g": 17.7,
+          "fat_g": 20.1,
+          "carbohydrate_g": 41.3
+        }
+      ]
     }
   ],
   "settings": {
