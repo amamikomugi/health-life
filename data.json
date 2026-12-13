@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-13T13:44:23.684Z",
+  "updated_at": "2026-12-13T13:58:46.057Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -8330,39 +8330,63 @@
       "date": "2026-12-13",
       "kind": "meal",
       "meal": "dinner",
-      "description": "イタリアンちばチャン：ポテト・唐揚げなど（量・内訳確認待ち）",
-      "kcal": null,
-      "protein_g": null,
-      "fat_g": null,
-      "carbohydrate_g": null,
-      "status": "user_reported_quantity_and_nutrition_pending",
-      "notes": "夕食を食べたこととポテト・唐揚げなどは本人報告。食べた量とその他の料理・飲料は確認待ち。店舗・支店は本人表記のまま保持。閲覧した公式店舗情報と参考メニューでは商品固有の栄養表示を確認できず、本人の摂取量も不明のためカロリー・PFCはnull。未取得の栄養を0とせず日累計・残量も未確定として表示。",
-      "updated_at": "2026-12-13T13:44:16.871Z",
+      "description": "イタリアンちばチャン：ポテト・唐揚げ・サラダ・ソーセージ・枝豆を各1人分、ハイボール2杯（分量を仮定した概算）",
+      "kcal": 1216.9,
+      "protein_g": 52.449999999999996,
+      "fat_g": 65.76,
+      "carbohydrate_g": 62.58,
+      "status": "user_reported_with_assumed_portions_and_estimated_pfc",
+      "notes": "本人指定により各料理を1人分、ハイボール2杯として概算。重量・サラダの種類・酒の濃さは未確認のため分量は仮定。店舗固有の公式栄養値ではない。既存の夕食record_idを訂正し二重に加算しない。アルコール由来のエネルギーがあるためカロリーはPFC換算だけとは一致しない。",
+      "updated_at": "2026-12-13T13:58:35.354Z",
       "recorded_at": "2026-12-13T13:44:16.871Z",
       "food_items": [
         {
-          "food": "ポテト（量未確認）",
+          "food": "ポテト（100g仮定）",
           "portion_g": null,
-          "kcal": null,
-          "protein_g": null,
-          "fat_g": null,
-          "carbohydrate_g": null
+          "kcal": 229,
+          "protein_g": 2.9,
+          "fat_g": 10.6,
+          "carbohydrate_g": 32.4
         },
         {
-          "food": "唐揚げ（量未確認）",
+          "food": "唐揚げ（150g仮定）",
           "portion_g": null,
-          "kcal": null,
-          "protein_g": null,
-          "fat_g": null,
-          "carbohydrate_g": null
+          "kcal": 460.5,
+          "protein_g": 36.3,
+          "fat_g": 27.150000000000002,
+          "carbohydrate_g": 19.950000000000003
         },
         {
-          "food": "その他の料理（内容・量未確認）",
+          "food": "サラダ（ドレッシング付き1人分を仮定）",
           "portion_g": null,
-          "kcal": null,
-          "protein_g": null,
-          "fat_g": null,
-          "carbohydrate_g": null
+          "kcal": 76,
+          "protein_g": 0.6,
+          "fat_g": 6.6,
+          "carbohydrate_g": 3.8
+        },
+        {
+          "food": "ソーセージ（60g仮定）",
+          "portion_g": null,
+          "kcal": 191.4,
+          "protein_g": 6.8999999999999995,
+          "fat_g": 18.36,
+          "carbohydrate_g": 1.9799999999999998
+        },
+        {
+          "food": "枝豆（さやを除いて50g仮定）",
+          "portion_g": null,
+          "kcal": 59,
+          "protein_g": 5.75,
+          "fat_g": 3.05,
+          "carbohydrate_g": 4.45
+        },
+        {
+          "food": "ハイボール2杯（各ウイスキー45ml・無糖を仮定）",
+          "portion_g": null,
+          "kcal": 201,
+          "protein_g": 0,
+          "fat_g": 0,
+          "carbohydrate_g": 0
         }
       ]
     }
