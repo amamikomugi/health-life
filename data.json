@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-13T00:53:20.343Z",
+  "updated_at": "2026-12-13T04:43:33.383Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -8289,6 +8289,39 @@
           "protein_g": 5.3,
           "fat_g": 1.6,
           "carbohydrate_g": 54.4
+        }
+      ]
+    },
+    {
+      "record_id": "meal-cafb0e3b-a692-42a0-97e9-7a6bd4957020",
+      "date": "2026-12-13",
+      "kind": "meal",
+      "meal": "lunch",
+      "description": "もっちりとしたパニーニ ハムチーズ1個・海老アボカドソース1包装",
+      "kcal": 557,
+      "protein_g": 14.9,
+      "fat_g": 24.5,
+      "carbohydrate_g": 70.9,
+      "status": "user_reported_with_product_labels",
+      "notes": "写真1・2は同じハムチーズパニーニ1個（248kcal、P6.7g、F7.4g、C39.3g）。写真3は海老アボカドソース1包装（309kcal、P8.2g、F17.1g、C31.6g）。写真枚数を個数として二重に加算しない。",
+      "updated_at": "2026-12-13T04:43:28.687Z",
+      "recorded_at": "2026-12-13T04:43:28.687Z",
+      "food_items": [
+        {
+          "food": "もっちりとしたパニーニ ハムチーズ1個",
+          "portion_g": null,
+          "kcal": 248,
+          "protein_g": 6.7,
+          "fat_g": 7.4,
+          "carbohydrate_g": 39.3
+        },
+        {
+          "food": "海老アボカドソース1包装",
+          "portion_g": null,
+          "kcal": 309,
+          "protein_g": 8.2,
+          "fat_g": 17.1,
+          "carbohydrate_g": 31.6
         }
       ]
     }
