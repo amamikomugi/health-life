@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-12T23:52:13.313Z",
+  "updated_at": "2026-12-13T00:53:20.343Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -8264,6 +8264,31 @@
           "protein_g": 0.6272727272727273,
           "fat_g": 3.1,
           "carbohydrate_g": 5.072727272727272
+        }
+      ]
+    },
+    {
+      "record_id": "meal-4192b821-ac59-4159-943e-4b11909b94d5",
+      "date": "2026-12-13",
+      "kind": "meal",
+      "meal": "breakfast",
+      "description": "もち麦入り3種のきのこご飯 おにぎり1包装",
+      "kcal": 244,
+      "protein_g": 5.3,
+      "fat_g": 1.6,
+      "carbohydrate_g": 54.4,
+      "status": "user_reported_with_product_label",
+      "notes": "朝食として本人指定。写真の1包装当たり表示：244kcal、P5.3g、F1.6g、C54.4g（糖質49.6g・食物繊維4.8g）、食塩相当量1.6g。既存の朝食チョコ1粒に追加し、重複計上しない。",
+      "updated_at": "2026-12-13T00:53:15.838Z",
+      "recorded_at": "2026-12-13T00:53:15.838Z",
+      "food_items": [
+        {
+          "food": "もち麦入り3種のきのこご飯 おにぎり1包装",
+          "portion_g": null,
+          "kcal": 244,
+          "protein_g": 5.3,
+          "fat_g": 1.6,
+          "carbohydrate_g": 54.4
         }
       ]
     }
