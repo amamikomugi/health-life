@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-13T04:43:33.383Z",
+  "updated_at": "2026-12-13T13:44:23.684Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -8322,6 +8322,47 @@
           "protein_g": 8.2,
           "fat_g": 17.1,
           "carbohydrate_g": 31.6
+        }
+      ]
+    },
+    {
+      "record_id": "meal-6ac4f289-fe7a-4d9d-8a8c-fb416b9be205",
+      "date": "2026-12-13",
+      "kind": "meal",
+      "meal": "dinner",
+      "description": "イタリアンちばチャン：ポテト・唐揚げなど（量・内訳確認待ち）",
+      "kcal": null,
+      "protein_g": null,
+      "fat_g": null,
+      "carbohydrate_g": null,
+      "status": "user_reported_quantity_and_nutrition_pending",
+      "notes": "夕食を食べたこととポテト・唐揚げなどは本人報告。食べた量とその他の料理・飲料は確認待ち。店舗・支店は本人表記のまま保持。閲覧した公式店舗情報と参考メニューでは商品固有の栄養表示を確認できず、本人の摂取量も不明のためカロリー・PFCはnull。未取得の栄養を0とせず日累計・残量も未確定として表示。",
+      "updated_at": "2026-12-13T13:44:16.871Z",
+      "recorded_at": "2026-12-13T13:44:16.871Z",
+      "food_items": [
+        {
+          "food": "ポテト（量未確認）",
+          "portion_g": null,
+          "kcal": null,
+          "protein_g": null,
+          "fat_g": null,
+          "carbohydrate_g": null
+        },
+        {
+          "food": "唐揚げ（量未確認）",
+          "portion_g": null,
+          "kcal": null,
+          "protein_g": null,
+          "fat_g": null,
+          "carbohydrate_g": null
+        },
+        {
+          "food": "その他の料理（内容・量未確認）",
+          "portion_g": null,
+          "kcal": null,
+          "protein_g": null,
+          "fat_g": null,
+          "carbohydrate_g": null
         }
       ]
     }
