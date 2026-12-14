@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-13T15:04:41.395Z",
+  "updated_at": "2026-12-14T03:35:58.953Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -8430,6 +8430,72 @@
       "updated_at": "2026-12-13T15:04:41.274Z",
       "recorded_at": "2026-12-13T15:04:41.274Z",
       "day_coverage": "breakfast_lunch_dinner_recorded"
+    },
+    {
+      "record_id": "meal-8cc910ea-a62d-4b76-a12e-a5bd94a70307",
+      "date": "2026-12-14",
+      "kind": "meal",
+      "meal": "breakfast",
+      "description": "チョコ1粒（約50kcalとして仮計上・PFC推定）",
+      "kcal": 50,
+      "protein_g": 0.6272727272727273,
+      "fat_g": 3.1,
+      "carbohydrate_g": 5.072727272727272,
+      "status": "user_reported_with_label_and_assumed_portions",
+      "notes": "前回と同じ約50kcalを仮定。PFCは一般食材からの推定。チョコは在庫台帳未登録。",
+      "updated_at": "2026-12-14T03:35:42.107Z",
+      "recorded_at": "2026-12-14T03:35:42.107Z",
+      "food_items": [
+        {
+          "food": "チョコ1粒（前回と同じ約50kcalとして仮計上・PFC推定）",
+          "portion_g": null,
+          "kcal": 50,
+          "protein_g": 0.6272727272727273,
+          "fat_g": 3.1,
+          "carbohydrate_g": 5.072727272727272
+        }
+      ]
+    },
+    {
+      "record_id": "meal-627c4123-5386-40db-b6eb-bebd9129bdb2",
+      "date": "2026-12-14",
+      "kind": "meal",
+      "meal": "lunch",
+      "description": "蒙古タンメン中本 辛旨味噌1個・くめ納豆1パック・熟成上ロースかつ1/2包装",
+      "kcal": 980.5,
+      "protein_g": 34.25,
+      "fat_g": 51.849999999999994,
+      "carbohydrate_g": 96.00000000000001,
+      "status": "user_reported_with_label_and_assumed_portions",
+      "notes": "辛旨味噌といつものくめ納豆1パックは本人確認。納豆の細かな仕様・たれ使用は従来の46.4gセットを仮定。カップ麺はスープ込み全量の表示を採用。かつは本人写真の栄養表示を半量に換算。在庫の納豆1個を使用履歴に保存するが、買い足しや残量を推測して入庫しない。購入したカップ麺・かつの原材料を自宅在庫から差し引かない。",
+      "updated_at": "2026-12-14T03:35:42.107Z",
+      "recorded_at": "2026-12-14T03:35:42.107Z",
+      "food_items": [
+        {
+          "food": "蒙古タンメン中本 辛旨味噌1個",
+          "portion_g": null,
+          "kcal": 542,
+          "protein_g": 12.6,
+          "fat_g": 23,
+          "carbohydrate_g": 73.4
+        },
+        {
+          "food": "くめ納豆 秘伝金印ミニ3 1パック（たれ・からし込みとして仮計上）",
+          "portion_g": 46.4,
+          "kcal": 77,
+          "protein_g": 6.5,
+          "fat_g": 3.7,
+          "carbohydrate_g": 5.9
+        },
+        {
+          "food": "さぼてん 熟成上ロースかつ1/2包装",
+          "portion_g": null,
+          "kcal": 361.5,
+          "protein_g": 15.15,
+          "fat_g": 25.15,
+          "carbohydrate_g": 16.7
+        }
+      ]
     }
   ],
   "settings": {
@@ -8560,7 +8626,7 @@
   "repository": "https://github.com/amamikomugi/health-life",
   "inventory": {
     "started_on": "2026-12-05",
-    "updated_at": "2026-12-11T10:17:20.310Z",
+    "updated_at": "2026-12-14T03:35:42.107Z",
     "items": [
       {
         "name": "inバープロテイン カフェオレ",
@@ -8592,7 +8658,7 @@
         "quantity": null,
         "unit": "個",
         "status": "needs_confirmation",
-        "updated_at": "2026-12-09T08:28:16.670Z"
+        "updated_at": "2026-12-14T03:35:42.107Z"
       },
       {
         "name": "ごま油",
