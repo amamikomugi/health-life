@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-14T03:35:58.953Z",
+  "updated_at": "2026-12-14T09:24:47.440Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -8494,6 +8494,31 @@
           "protein_g": 15.15,
           "fat_g": 25.15,
           "carbohydrate_g": 16.7
+        }
+      ]
+    },
+    {
+      "record_id": "meal-b3cd8d65-cd0f-4c0b-8c7a-8832e4fbde1f",
+      "date": "2026-12-14",
+      "kind": "meal",
+      "meal": "snack",
+      "description": "柿1個（甘がき、全体200g・可食部182gを仮定）",
+      "kcal": 114.66000000000001,
+      "protein_g": 0.7280000000000001,
+      "fat_g": 0.36400000000000005,
+      "carbohydrate_g": 28.938000000000002,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "1個は本人報告。重さ・品種・皮の摂取は未指定。標準的な甘がき1個の全体重量200gを仮定し、文科省の廃棄率9%を適用して可食部182gを計上。本人の実測重量ではない。",
+      "updated_at": "2026-12-14T09:24:36.223Z",
+      "recorded_at": "2026-12-14T09:24:36.223Z",
+      "food_items": [
+        {
+          "food": "柿1個（甘がき、全体200g・可食部182gを仮定）",
+          "portion_g": 182,
+          "kcal": 114.66000000000001,
+          "protein_g": 0.7280000000000001,
+          "fat_g": 0.36400000000000005,
+          "carbohydrate_g": 28.938000000000002
         }
       ]
     }
