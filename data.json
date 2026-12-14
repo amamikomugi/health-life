@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-14T09:24:47.440Z",
+  "updated_at": "2026-12-14T14:02:27.776Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -8521,6 +8521,55 @@
           "carbohydrate_g": 28.938000000000002
         }
       ]
+    },
+    {
+      "record_id": "meal-b72e4a0d-8446-4d8c-b239-46a11af982bf",
+      "date": "2026-12-14",
+      "kind": "meal",
+      "meal": "dinner",
+      "description": "卵2個・ご飯200g・ローソン若鶏の砂肝にんにく1包装（商品を仮定）・ごま油小さじ1",
+      "kcal": 649.6,
+      "protein_g": 38.599999999999994,
+      "fat_g": 19.7,
+      "carbohydrate_g": 83.60000000000001,
+      "status": "user_reported_with_assumed_product_and_portions",
+      "notes": "卵はサイズ不明のため1個可食部50g、合計100gの材料重量を仮定。ご飯は炊飯後200g。卵の具体的な調理法は未指定で材料ベースの栄養を計上。砂肝商品は正式名未確認のため若鶏の砂肝にんにく1包装を仮定。追加ごま油小さじ1を別計上し、未報告の調味料は追加しない。",
+      "updated_at": "2026-12-14T14:02:11.507Z",
+      "recorded_at": "2026-12-14T14:02:11.507Z",
+      "food_items": [
+        {
+          "food": "卵2個（可食部合計100gとして概算）",
+          "portion_g": 100,
+          "kcal": 142,
+          "protein_g": 12.2,
+          "fat_g": 10.2,
+          "carbohydrate_g": 0.4
+        },
+        {
+          "food": "ご飯200g（炊飯後）",
+          "portion_g": 200,
+          "kcal": 312,
+          "protein_g": 5,
+          "fat_g": 0.6,
+          "carbohydrate_g": 74.2
+        },
+        {
+          "food": "ローソン 若鶏の砂肝にんにく1包装として仮計上",
+          "portion_g": null,
+          "kcal": 160,
+          "protein_g": 21.4,
+          "fat_g": 4.9,
+          "carbohydrate_g": 9
+        },
+        {
+          "food": "ごま油小さじ1（4g換算）",
+          "portion_g": 4,
+          "kcal": 35.6,
+          "protein_g": 0,
+          "fat_g": 4,
+          "carbohydrate_g": 0
+        }
+      ]
     }
   ],
   "settings": {
@@ -8651,7 +8700,7 @@
   "repository": "https://github.com/amamikomugi/health-life",
   "inventory": {
     "started_on": "2026-12-05",
-    "updated_at": "2026-12-14T03:35:42.107Z",
+    "updated_at": "2026-12-14T14:02:11.507Z",
     "items": [
       {
         "name": "inバープロテイン カフェオレ",
@@ -8691,7 +8740,7 @@
         "quantity": null,
         "unit": "ml",
         "status": "needs_confirmation",
-        "updated_at": "2026-12-11T10:17:20.310Z"
+        "updated_at": "2026-12-14T14:02:11.507Z"
       },
       {
         "name": "さつまいも",
@@ -8840,10 +8889,10 @@
       {
         "name": "卵",
         "location": "fridge",
-        "quantity": 4,
+        "quantity": 2,
         "unit": "個",
         "status": "available",
-        "updated_at": "2026-12-11T10:17:20.310Z"
+        "updated_at": "2026-12-14T14:02:11.507Z"
       }
     ]
   },
