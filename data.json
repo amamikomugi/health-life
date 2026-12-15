@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-15T08:29:28.638Z",
+  "updated_at": "2026-12-15T11:55:14.923Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -8692,6 +8692,71 @@
           "protein_g": 3.6,
           "fat_g": 10.7,
           "carbohydrate_g": 19.1
+        }
+      ]
+    },
+    {
+      "record_id": "meal-a9f36806-b4bf-4092-befc-fbd3077852fe",
+      "date": "2026-12-15",
+      "kind": "meal",
+      "meal": "dinner",
+      "description": "刺身盛り合わせ1パック全量（約260gを仮定）・ご飯200g・アンビークバナナ22g＋無脂肪牛乳200ml（仮計上）",
+      "kcal": 743.6,
+      "protein_g": 85.74000000000001,
+      "fat_g": 8.28,
+      "carbohydrate_g": 87.31,
+      "status": "user_reported_with_photo_estimated_sashimi_and_assumed_shake",
+      "notes": "刺身1パック全量は本人回答「全部」で確認。魚種・重量は写真からの概算としてマグロ150g・白身魚50g・イカ60g、合計約260gを仮定。実測値や商品表示ではない。ご飯は炊飯後200g。プロテインと牛乳は直近と同じ種類・量を仮定。つま・海藻・しょうゆ・わさび等の摂取量は未報告のため計上せず。",
+      "updated_at": "2026-12-15T11:55:10.952Z",
+      "recorded_at": "2026-12-15T11:55:10.952Z",
+      "food_items": [
+        {
+          "food": "刺身：マグロ約150gと仮定（キハダ生を参照）",
+          "portion_g": 150,
+          "kcal": 153,
+          "protein_g": 36.45,
+          "fat_g": 1.5,
+          "carbohydrate_g": 0
+        },
+        {
+          "food": "刺身：白身魚約50gと仮定（養殖マダイ生を参照）",
+          "portion_g": 50,
+          "kcal": 80,
+          "protein_g": 10.45,
+          "fat_g": 4.7,
+          "carbohydrate_g": 0.05
+        },
+        {
+          "food": "刺身：イカ約60gと仮定（スルメイカ生を参照）",
+          "portion_g": 60,
+          "kcal": 45.6,
+          "protein_g": 10.74,
+          "fat_g": 0.48,
+          "carbohydrate_g": 0.06
+        },
+        {
+          "food": "ご飯200g（炊飯後）",
+          "portion_g": 200,
+          "kcal": 312,
+          "protein_g": 5,
+          "fat_g": 0.6,
+          "carbohydrate_g": 74.2
+        },
+        {
+          "food": "アンビーク ソイプロテイン バナナ風味22g",
+          "portion_g": null,
+          "kcal": 82,
+          "protein_g": 16.4,
+          "fat_g": 0.9,
+          "carbohydrate_g": 2.3
+        },
+        {
+          "food": "みなさまのお墨付き 無脂肪牛乳200ml",
+          "portion_g": null,
+          "kcal": 71,
+          "protein_g": 6.7,
+          "fat_g": 0.1,
+          "carbohydrate_g": 10.7
         }
       ]
     }
