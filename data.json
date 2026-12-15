@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-15T04:52:19.211Z",
+  "updated_at": "2026-12-15T08:29:28.638Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -8667,6 +8667,31 @@
           "protein_g": 13.5,
           "fat_g": 8.5,
           "carbohydrate_g": 32.5
+        }
+      ]
+    },
+    {
+      "record_id": "meal-9fe8400b-a8f4-441e-9eb2-d28ae6d0cba6",
+      "date": "2026-12-15",
+      "kind": "meal",
+      "meal": "snack",
+      "description": "BASE Pound Cake バナナ1袋",
+      "kcal": 184,
+      "protein_g": 3.6,
+      "fat_g": 10.7,
+      "carbohydrate_g": 19.1,
+      "status": "user_reported_with_product_label",
+      "notes": "写真の1袋当たり表示を使用。1袋1個入りで個数と袋数を重ねて加算しない。公式同一商品の栄養成分とも一致。",
+      "updated_at": "2026-12-15T08:29:24.462Z",
+      "recorded_at": "2026-12-15T08:29:24.462Z",
+      "food_items": [
+        {
+          "food": "BASE Pound Cake バナナ1袋",
+          "portion_g": null,
+          "kcal": 184,
+          "protein_g": 3.6,
+          "fat_g": 10.7,
+          "carbohydrate_g": 19.1
         }
       ]
     }
