@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-14T15:00:52.323Z",
+  "updated_at": "2026-12-15T04:52:19.211Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -8611,6 +8611,64 @@
       "updated_at": "2026-12-14T15:00:52.174Z",
       "recorded_at": "2026-12-14T15:00:52.174Z",
       "day_coverage": "breakfast_lunch_dinner_recorded"
+    },
+    {
+      "record_id": "meal-3ac0ea26-5f4b-483f-9ab7-5845a1389a1a",
+      "date": "2026-12-15",
+      "kind": "meal",
+      "meal": "breakfast",
+      "description": "元祖 因幡の白うさぎ2個",
+      "kcal": 244,
+      "protein_g": 5,
+      "fat_g": 4.4,
+      "carbohydrate_g": 46.4,
+      "status": "user_reported_with_official_product_nutrition",
+      "notes": "個数2個は本人報告。メーカー公式ショップの1個表示を2倍で計上。",
+      "updated_at": "2026-12-15T04:52:12.164Z",
+      "recorded_at": "2026-12-15T04:52:12.164Z",
+      "food_items": [
+        {
+          "food": "元祖 因幡の白うさぎ2個",
+          "portion_g": null,
+          "kcal": 244,
+          "protein_g": 5,
+          "fat_g": 4.4,
+          "carbohydrate_g": 46.4
+        }
+      ]
+    },
+    {
+      "record_id": "meal-5f88c44e-e137-44f9-8475-019a05dcaa75",
+      "date": "2026-12-15",
+      "kind": "meal",
+      "meal": "lunch",
+      "description": "BASE BREAD ピザ・ストロベリー各1袋（袋数仮計上）",
+      "kcal": 512,
+      "protein_g": 27.4,
+      "fat_g": 16.8,
+      "carbohydrate_g": 68.7,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "各味1袋1個として仮計上。公式1食2袋の値と混同せず、1袋表示をそれぞれ1回加算。",
+      "updated_at": "2026-12-15T04:52:12.164Z",
+      "recorded_at": "2026-12-15T04:52:12.164Z",
+      "food_items": [
+        {
+          "food": "BASE BREAD ピザ1袋（仮計上）",
+          "portion_g": null,
+          "kcal": 264,
+          "protein_g": 13.9,
+          "fat_g": 8.3,
+          "carbohydrate_g": 36.2
+        },
+        {
+          "food": "BASE BREAD ストロベリー1袋（仮計上）",
+          "portion_g": null,
+          "kcal": 248,
+          "protein_g": 13.5,
+          "fat_g": 8.5,
+          "carbohydrate_g": 32.5
+        }
+      ]
     }
   ],
   "settings": {
