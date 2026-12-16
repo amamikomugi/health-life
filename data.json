@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-16T11:33:37.602Z",
+  "updated_at": "2026-12-16T11:36:38.889Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -8905,6 +8905,31 @@
           "protein_g": 12.2,
           "fat_g": 10.2,
           "carbohydrate_g": 0.4
+        }
+      ]
+    },
+    {
+      "record_id": "meal-cf7e745e-6bab-4ea1-adde-83db08764400",
+      "date": "2026-12-16",
+      "kind": "meal",
+      "meal": "snack",
+      "description": "ジャイアントコーン 生キャラメル1個（標準140mlとして仮計上）",
+      "kcal": 256,
+      "protein_g": 3,
+      "fat_g": 13.6,
+      "carbohydrate_g": 30.3,
+      "status": "user_reported_with_assumed_standard_product_portion",
+      "notes": "本人のジャイアントコーン・キャラメルの報告を、通常の生キャラメル1個140mlとして仮計上。公式1個当たり256kcal・P3.0g・F13.6g・C30.3gを採用。個数・包装サイズの明示はない。",
+      "updated_at": "2026-12-16T11:36:35.241Z",
+      "recorded_at": "2026-12-16T11:36:35.241Z",
+      "food_items": [
+        {
+          "food": "ジャイアントコーン 生キャラメル1個（標準140mlとして仮計上）",
+          "portion_g": null,
+          "kcal": 256,
+          "protein_g": 3,
+          "fat_g": 13.6,
+          "carbohydrate_g": 30.3
         }
       ]
     }
