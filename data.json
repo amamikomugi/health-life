@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-16T02:43:42.939Z",
+  "updated_at": "2026-12-16T11:33:37.602Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -8858,6 +8858,55 @@
           "carbohydrate_g": 35.4
         }
       ]
+    },
+    {
+      "record_id": "meal-1840bb56-ac6e-46de-9c9b-f66ce7dbef3a",
+      "date": "2026-12-16",
+      "kind": "meal",
+      "meal": "dinner",
+      "description": "ご飯200g・ささみ150g・オリーブオイル大さじ1・卵2個（調理前重量・卵サイズを仮定）",
+      "kcal": 724.3720000000001,
+      "protein_g": 53.05,
+      "fat_g": 25.8,
+      "carbohydrate_g": 74.75000000000001,
+      "status": "user_reported_with_assumed_preparation_and_portions",
+      "notes": "ご飯は炊飯後200g、ささみは加熱前の可食部150g、卵は1個可食部50g・計100gとして仮計上。オリーブオイルは公式の容量・重量換算を使用し大さじ1全量を計上。未報告の調味料は追加しない。",
+      "updated_at": "2026-12-16T11:33:32.135Z",
+      "recorded_at": "2026-12-16T11:33:32.135Z",
+      "food_items": [
+        {
+          "food": "ご飯200g（炊飯後）",
+          "portion_g": 200,
+          "kcal": 312,
+          "protein_g": 5,
+          "fat_g": 0.6,
+          "carbohydrate_g": 74.2
+        },
+        {
+          "food": "ささみ150g（調理前の可食部重量として仮計上）",
+          "portion_g": 150,
+          "kcal": 147,
+          "protein_g": 35.85,
+          "fat_g": 1.2,
+          "carbohydrate_g": 0.15
+        },
+        {
+          "food": "オリーブオイル大さじ1（15ml・約13.8g換算）",
+          "portion_g": 13.8,
+          "kcal": 123.37200000000001,
+          "protein_g": 0,
+          "fat_g": 13.8,
+          "carbohydrate_g": 0
+        },
+        {
+          "food": "卵2個（可食部合計100gとして概算）",
+          "portion_g": 100,
+          "kcal": 142,
+          "protein_g": 12.2,
+          "fat_g": 10.2,
+          "carbohydrate_g": 0.4
+        }
+      ]
     }
   ],
   "settings": {
@@ -8988,7 +9037,7 @@
   "repository": "https://github.com/amamikomugi/health-life",
   "inventory": {
     "started_on": "2026-12-05",
-    "updated_at": "2026-12-14T14:02:11.507Z",
+    "updated_at": "2026-12-16T11:33:32.135Z",
     "items": [
       {
         "name": "inバープロテイン カフェオレ",
@@ -9004,7 +9053,7 @@
         "quantity": null,
         "unit": "ml",
         "status": "needs_confirmation",
-        "updated_at": "2026-12-04T17:23:54.247Z"
+        "updated_at": "2026-12-16T11:33:32.135Z"
       },
       {
         "name": "キャベツ",
@@ -9177,10 +9226,10 @@
       {
         "name": "卵",
         "location": "fridge",
-        "quantity": 2,
+        "quantity": 0,
         "unit": "個",
-        "status": "available",
-        "updated_at": "2026-12-14T14:02:11.507Z"
+        "status": "empty",
+        "updated_at": "2026-12-16T11:33:32.135Z"
       }
     ]
   },
