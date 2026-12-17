@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-16T15:00:51.599Z",
+  "updated_at": "2026-12-17T04:50:03.373Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -8975,6 +8975,56 @@
       "updated_at": "2026-12-16T15:00:51.482Z",
       "recorded_at": "2026-12-16T15:00:51.482Z",
       "day_coverage": "breakfast_lunch_dinner_recorded"
+    },
+    {
+      "record_id": "meal-662c284c-7898-4c27-bb96-333cd316ab7e",
+      "date": "2026-12-17",
+      "kind": "meal",
+      "meal": "breakfast",
+      "description": "チョコ1粒（約50kcalとして仮計上・PFC推定）",
+      "kcal": 50,
+      "protein_g": 0.6272727272727273,
+      "fat_g": 3.1,
+      "carbohydrate_g": 5.072727272727272,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "1粒は本人報告。今回の商品・サイズは未指定のため、以前の本人申告1粒約50kcalと同じものを仮定。確認済みミルクチョコレート100g当たり550kcalのPFCを50/550倍で推定。",
+      "updated_at": "2026-12-17T04:49:56.726Z",
+      "recorded_at": "2026-12-17T04:49:56.726Z",
+      "food_items": [
+        {
+          "food": "チョコ1粒（前回と同じ約50kcalとして仮計上・PFC推定）",
+          "portion_g": null,
+          "kcal": 50,
+          "protein_g": 0.6272727272727273,
+          "fat_g": 3.1,
+          "carbohydrate_g": 5.072727272727272
+        }
+      ]
+    },
+    {
+      "record_id": "meal-e95bd01f-1787-4e5f-a76e-ef7cb78b8a11",
+      "date": "2026-12-17",
+      "kind": "meal",
+      "meal": "lunch",
+      "description": "BASE BREAD チョコレート1袋（袋数仮計上）",
+      "kcal": 266,
+      "protein_g": 13.6,
+      "fat_g": 9.1,
+      "carbohydrate_g": 35.4,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "味は本人報告。袋数未指定のため1袋1個として仮計上。12月9日確認済みの同一商品の公式1袋当たり表示を再利用。",
+      "updated_at": "2026-12-17T04:49:56.726Z",
+      "recorded_at": "2026-12-17T04:49:56.726Z",
+      "food_items": [
+        {
+          "food": "BASE BREAD チョコレート1袋（仮計上）",
+          "portion_g": null,
+          "kcal": 266,
+          "protein_g": 13.6,
+          "fat_g": 9.1,
+          "carbohydrate_g": 35.4
+        }
+      ]
     }
   ],
   "settings": {
