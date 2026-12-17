@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-17T11:10:29.294Z",
+  "updated_at": "2026-12-17T11:14:34.299Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -9253,7 +9253,7 @@
   "repository": "https://github.com/amamikomugi/health-life",
   "inventory": {
     "started_on": "2026-12-05",
-    "updated_at": "2026-12-17T11:10:20.382Z",
+    "updated_at": "2026-12-17T11:14:27.939Z",
     "items": [
       {
         "name": "inバープロテイン カフェオレ",
@@ -9442,10 +9442,10 @@
       {
         "name": "卵",
         "location": "fridge",
-        "quantity": -2,
+        "quantity": 8,
         "unit": "個",
-        "status": "needs_confirmation",
-        "updated_at": "2026-12-17T11:10:20.382Z"
+        "status": "available",
+        "updated_at": "2026-12-17T11:14:27.939Z"
       }
     ]
   },
