@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-17T04:50:03.373Z",
+  "updated_at": "2026-12-17T10:32:24.735Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -9025,6 +9025,39 @@
           "carbohydrate_g": 35.4
         }
       ]
+    },
+    {
+      "record_id": "meal-b32b617f-43c9-4a63-a259-2c8ecf57208e",
+      "date": "2026-12-17",
+      "kind": "meal",
+      "meal": "snack",
+      "description": "くめ納豆1パック・チョコ1粒（約50kcalとして仮計上・PFC推定）",
+      "kcal": 127,
+      "protein_g": 7.127272727272727,
+      "fat_g": 6.800000000000001,
+      "carbohydrate_g": 10.972727272727273,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "納豆は本人がいつものくめ納豆1パックと確認。秘伝金印ミニ3、たれ・からし込み46.4gを仮定。チョコは前回と同じ1粒約50kcalを仮定し、PFCは文部科学省のミルクチョコレートから比例推定。",
+      "updated_at": "2026-12-17T10:32:15.305Z",
+      "recorded_at": "2026-12-17T10:32:15.305Z",
+      "food_items": [
+        {
+          "food": "くめ納豆 秘伝金印ミニ3 1パック（たれ・からし込みとして仮計上）",
+          "portion_g": 46.4,
+          "kcal": 77,
+          "protein_g": 6.5,
+          "fat_g": 3.7,
+          "carbohydrate_g": 5.9
+        },
+        {
+          "food": "チョコ1粒（前回と同じ約50kcalとして仮計上・PFC推定）",
+          "portion_g": null,
+          "kcal": 50,
+          "protein_g": 0.6272727272727273,
+          "fat_g": 3.1,
+          "carbohydrate_g": 5.072727272727272
+        }
+      ]
     }
   ],
   "settings": {
@@ -9155,7 +9188,7 @@
   "repository": "https://github.com/amamikomugi/health-life",
   "inventory": {
     "started_on": "2026-12-05",
-    "updated_at": "2026-12-16T11:33:32.135Z",
+    "updated_at": "2026-12-17T10:32:15.305Z",
     "items": [
       {
         "name": "inバープロテイン カフェオレ",
@@ -9187,7 +9220,7 @@
         "quantity": null,
         "unit": "個",
         "status": "needs_confirmation",
-        "updated_at": "2026-12-14T03:35:42.107Z"
+        "updated_at": "2026-12-17T10:32:15.305Z"
       },
       {
         "name": "ごま油",
