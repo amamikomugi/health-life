@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-18T15:04:25.986Z",
+  "updated_at": "2026-12-18T18:14:11.332Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -9287,15 +9287,48 @@
       "record_id": "daily-20261218",
       "date": "2026-12-18",
       "kind": "daily_summary",
-      "kcal": 839.6,
-      "protein_g": 67.05,
-      "fat_g": 16.75,
-      "carbohydrate_g": 110.95,
+      "kcal": 1713.6,
+      "protein_g": 92.65,
+      "fat_g": 64.85,
+      "carbohydrate_g": 197.05,
       "status": "calculated_from_recorded_meals",
       "notes": "記録済みの食事だけを合計しています。未報告の食事の有無は未確認です。",
-      "updated_at": "2026-12-18T15:04:25.733Z",
+      "updated_at": "2026-12-18T18:14:11.174Z",
       "recorded_at": "2026-12-18T15:04:25.733Z",
-      "day_coverage": "partial_recorded"
+      "day_coverage": "breakfast_lunch_dinner_recorded"
+    },
+    {
+      "record_id": "meal-4a5ea049-1f66-42bf-bf0a-ad5988ebca6b",
+      "date": "2026-12-18",
+      "kind": "meal",
+      "meal": "dinner",
+      "description": "えびフィレオ1個・てりやきマックバーガー1個（各1個として仮計上）",
+      "kcal": 874,
+      "protein_g": 25.6,
+      "fat_g": 48.1,
+      "carbohydrate_g": 86.1,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "各通常単品1個と仮定。18日の夕食へ追記し、既存の日合計daily-20261218は同じrecord_idで再計算する。",
+      "updated_at": "2026-12-18T18:14:00.299Z",
+      "recorded_at": "2026-12-18T18:14:00.299Z",
+      "food_items": [
+        {
+          "food": "えびフィレオ1個",
+          "portion_g": null,
+          "kcal": 389,
+          "protein_g": 11.4,
+          "fat_g": 16.8,
+          "carbohydrate_g": 48.7
+        },
+        {
+          "food": "てりやきマックバーガー1個",
+          "portion_g": null,
+          "kcal": 485,
+          "protein_g": 14.2,
+          "fat_g": 31.3,
+          "carbohydrate_g": 37.4
+        }
+      ]
     }
   ],
   "settings": {
