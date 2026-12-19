@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-19T09:12:31.017Z",
+  "updated_at": "2026-12-19T10:19:40.859Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -9402,6 +9402,47 @@
           "protein_g": 0.1,
           "fat_g": 0,
           "carbohydrate_g": 38.07
+        }
+      ]
+    },
+    {
+      "record_id": "meal-2182340f-7736-4ecf-9585-9d05e6ff4b51",
+      "date": "2026-12-19",
+      "kind": "meal",
+      "meal": "dinner",
+      "description": "KFC 和風チキンカツバーガー1個・オリジナルチキン1ピース・生姜香る温辛チキン1ピース（数量・商品解釈仮計上）",
+      "kcal": 897,
+      "protein_g": 50.4,
+      "fat_g": 50.900000000000006,
+      "carbohydrate_g": 59.400000000000006,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "各通常単品1個・チキン各1ピースと仮定。生姜チキンは生姜香る温辛チキンと解釈。2026年11月25日版の公式栄養表を今回公式サイトのリンクから確認。個体・部位差は公式標準値に従う。",
+      "updated_at": "2026-12-19T10:19:35.638Z",
+      "recorded_at": "2026-12-19T10:19:35.638Z",
+      "food_items": [
+        {
+          "food": "KFC 和風チキンカツバーガー1個",
+          "portion_g": 165,
+          "kcal": 426,
+          "protein_g": 16,
+          "fat_g": 22.3,
+          "carbohydrate_g": 40.5
+        },
+        {
+          "food": "KFC オリジナルチキン1ピース",
+          "portion_g": 87,
+          "kcal": 218,
+          "protein_g": 16.5,
+          "fat_g": 12.8,
+          "carbohydrate_g": 9.1
+        },
+        {
+          "food": "KFC 生姜香る温辛チキン1ピース（商品名の解釈・数量仮計上）",
+          "portion_g": 91,
+          "kcal": 253,
+          "protein_g": 17.9,
+          "fat_g": 15.8,
+          "carbohydrate_g": 9.8
         }
       ]
     }
