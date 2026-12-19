@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-19T13:26:28.197Z",
+  "updated_at": "2026-12-19T14:52:18.960Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -9468,6 +9468,31 @@
           "protein_g": 5.1,
           "fat_g": 11.5,
           "carbohydrate_g": 25.6
+        }
+      ]
+    },
+    {
+      "record_id": "meal-d0867613-1dd2-4318-bb75-5db829a80278",
+      "date": "2026-12-19",
+      "kind": "meal",
+      "meal": "snack",
+      "description": "セブンプレミアム カリカリコーン コーンポタージュ58g・1カップ全部",
+      "kcal": 318,
+      "protein_g": 3.4,
+      "fat_g": 19.8,
+      "carbohydrate_g": 32.7,
+      "status": "user_reported",
+      "notes": "本人確認の58g1カップ全量を計上。旧規格65gの成分値を混用しない。",
+      "updated_at": "2026-12-19T14:52:14.726Z",
+      "recorded_at": "2026-12-19T14:52:14.726Z",
+      "food_items": [
+        {
+          "food": "セブンプレミアム カリカリコーン コーンポタージュ58g・1カップ全部",
+          "portion_g": 58,
+          "kcal": 318,
+          "protein_g": 3.4,
+          "fat_g": 19.8,
+          "carbohydrate_g": 32.7
         }
       ]
     }
