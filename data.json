@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-18T18:14:11.332Z",
+  "updated_at": "2026-12-19T05:29:43.168Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -9327,6 +9327,56 @@
           "protein_g": 14.2,
           "fat_g": 31.3,
           "carbohydrate_g": 37.4
+        }
+      ]
+    },
+    {
+      "record_id": "meal-aafc3f2b-c3fa-4fe3-9610-147ebce6db6b",
+      "date": "2026-12-19",
+      "kind": "meal",
+      "meal": "breakfast",
+      "description": "茶々坊 烏龍タピオカティー M・ミルクなし・甘さ控えめ（栄養未確定）",
+      "kcal": null,
+      "protein_g": null,
+      "fat_g": null,
+      "carbohydrate_g": null,
+      "status": "user_reported_nutrition_unconfirmed",
+      "notes": "商品名とMサイズ・ミルクなし・甘さ控えめは本人報告。該当商品の公式栄養表示を確認できず、実容量・タピオカ量・糖量も不明。一般レシピはタピオカ量と加糖量の対応が確認できないため、商品固有の値や量を推測して補わない。",
+      "updated_at": "2026-12-19T05:29:37.362Z",
+      "recorded_at": "2026-12-19T05:29:37.362Z",
+      "food_items": [
+        {
+          "food": "茶々坊 烏龍タピオカティー M・ミルクなし・甘さ控えめ（栄養未確定）",
+          "portion_g": null,
+          "kcal": null,
+          "protein_g": null,
+          "fat_g": null,
+          "carbohydrate_g": null
+        }
+      ]
+    },
+    {
+      "record_id": "meal-c2a2b5a1-eeae-432b-b414-e67d53ef7b8c",
+      "date": "2026-12-19",
+      "kind": "meal",
+      "meal": "lunch",
+      "description": "鶏ささみ200g（油・調味料なし、調理前重量として仮計上）",
+      "kcal": 196,
+      "protein_g": 47.8,
+      "fat_g": 1.6,
+      "carbohydrate_g": 0.2,
+      "status": "user_reported_with_assumed_preparation",
+      "notes": "200gは本人報告。油・たれ・調味料なしは本人確認。加熱前後と筋取りの有無は未指定のため調理前の可食部200gを仮定し、廃棄率は重ねて適用しない。確認済みの生の成分値を2倍。",
+      "updated_at": "2026-12-19T05:29:37.362Z",
+      "recorded_at": "2026-12-19T05:29:37.362Z",
+      "food_items": [
+        {
+          "food": "ささみ200g（調理前の可食部重量として仮計上）",
+          "portion_g": 200,
+          "kcal": 196,
+          "protein_g": 47.8,
+          "fat_g": 1.6,
+          "carbohydrate_g": 0.2
         }
       ]
     }
