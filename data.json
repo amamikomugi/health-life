@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-19T05:29:43.168Z",
+  "updated_at": "2026-12-19T09:12:31.017Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -9335,23 +9335,23 @@
       "date": "2026-12-19",
       "kind": "meal",
       "meal": "breakfast",
-      "description": "茶々坊 烏龍タピオカティー M・ミルクなし・甘さ控えめ（栄養未確定）",
-      "kcal": null,
-      "protein_g": null,
-      "fat_g": null,
-      "carbohydrate_g": null,
-      "status": "user_reported_nutrition_unconfirmed",
-      "notes": "商品名とMサイズ・ミルクなし・甘さ控えめは本人報告。該当商品の公式栄養表示を確認できず、実容量・タピオカ量・糖量も不明。一般レシピはタピオカ量と加糖量の対応が確認できないため、商品固有の値や量を推測して補わない。",
-      "updated_at": "2026-12-19T05:29:37.362Z",
+      "description": "茶々坊 烏龍タピオカティーM・ミルクなし・甘さ控えめ（材料量から概算）",
+      "kcal": 90.9,
+      "protein_g": 0.1,
+      "fat_g": 0,
+      "carbohydrate_g": 22.75,
+      "status": "user_reported_with_estimated_nutrition",
+      "notes": "本人が概算を希望。Mサイズ・ミルクなし・甘さ控えめは本人確認。一般レシピの冷凍タピオカ100g＋砂糖20gを2杯分とする量を参考に、1杯タピオカ50g＋砂糖10gを仮定。茶は無糖茶300gで近似し氷は計上しない。茶々坊の実配合・実使用商品・実容量を確定する値ではない。",
+      "updated_at": "2026-12-19T09:12:24.611Z",
       "recorded_at": "2026-12-19T05:29:37.362Z",
       "food_items": [
         {
-          "food": "茶々坊 烏龍タピオカティー M・ミルクなし・甘さ控えめ（栄養未確定）",
+          "food": "茶々坊 烏龍タピオカティーM・ミルクなし・甘さ控えめ（材料量から概算）",
           "portion_g": null,
-          "kcal": null,
-          "protein_g": null,
-          "fat_g": null,
-          "carbohydrate_g": null
+          "kcal": 90.9,
+          "protein_g": 0.1,
+          "fat_g": 0,
+          "carbohydrate_g": 22.75
         }
       ]
     },
@@ -9377,6 +9377,31 @@
           "protein_g": 47.8,
           "fat_g": 1.6,
           "carbohydrate_g": 0.2
+        }
+      ]
+    },
+    {
+      "record_id": "meal-569cb719-6abd-4a8b-95d6-0a65c4db1ec2",
+      "date": "2026-12-19",
+      "kind": "meal",
+      "meal": "snack",
+      "description": "茶々坊 ピーチタピオカティー・甘さなし（M・ミルクなしと仮定、概算）",
+      "kcal": 154.1,
+      "protein_g": 0.1,
+      "fat_g": 0,
+      "carbohydrate_g": 38.07,
+      "status": "user_reported_with_estimated_nutrition",
+      "notes": "茶々坊・ピーチタピオカティー・甘さなしは本人報告。サイズとミルクは未指定のため朝と同じM・ミルクなしを仮定。一般のピーチアイスティーレシピ（ピーチシロップ1oz）を参考に、加糖ピーチベース30ml＋タピオカ50g＋無糖茶300gを仮定。甘さなしは別途の砂糖や甘味シロップ追加なしとして扱うが、ピーチベースには糖分があるとの仮定。実際が無糖の香り付き茶や別の果汁配合なら再計算が必要。茶々坊の公式値・配合ではない。",
+      "updated_at": "2026-12-19T09:12:24.611Z",
+      "recorded_at": "2026-12-19T09:12:24.611Z",
+      "food_items": [
+        {
+          "food": "茶々坊 ピーチタピオカティー・甘さなし（M・ミルクなしと仮定、概算）",
+          "portion_g": null,
+          "kcal": 154.1,
+          "protein_g": 0.1,
+          "fat_g": 0,
+          "carbohydrate_g": 38.07
         }
       ]
     }
