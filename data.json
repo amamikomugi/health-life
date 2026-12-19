@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-19T10:22:23.059Z",
+  "updated_at": "2026-12-19T13:26:28.197Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -9443,6 +9443,31 @@
           "protein_g": 17.9,
           "fat_g": 15.8,
           "carbohydrate_g": 9.8
+        }
+      ]
+    },
+    {
+      "record_id": "meal-ba3d2aa3-29f3-4388-afcc-01e4abc2f12b",
+      "date": "2026-12-19",
+      "kind": "meal",
+      "meal": "snack",
+      "description": "セブン-イレブン なめらかカスタードのエクレア1個（商品・数量仮計上）",
+      "kcal": 225,
+      "protein_g": 5.1,
+      "fat_g": 11.5,
+      "carbohydrate_g": 25.6,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "通常のなめらかカスタードのエクレア1個として仮計上。別商品や数量の場合は同じrecord_idで訂正する。",
+      "updated_at": "2026-12-19T13:26:23.201Z",
+      "recorded_at": "2026-12-19T13:26:23.201Z",
+      "food_items": [
+        {
+          "food": "セブン-イレブン なめらかカスタードのエクレア1個（商品・数量仮計上）",
+          "portion_g": null,
+          "kcal": 225,
+          "protein_g": 5.1,
+          "fat_g": 11.5,
+          "carbohydrate_g": 25.6
         }
       ]
     }
