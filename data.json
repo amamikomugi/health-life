@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-20T02:15:51.307Z",
+  "updated_at": "2026-12-20T10:51:11.919Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -9585,6 +9585,71 @@
           "carbohydrate_g": 0.4
         }
       ]
+    },
+    {
+      "record_id": "meal-4d159a2b-68aa-43f0-b5f4-2fc864786b0d",
+      "date": "2026-12-20",
+      "kind": "meal",
+      "meal": "dinner",
+      "description": "木綿豆腐150g・れんこん150g・カットエリンギ1パック・豪州産ももステーキ120g・千切りキャベツ・オリーブオイル小さじ1（概算、キャベツ50g・エリンギ90gを仮計上）",
+      "kcal": 466.624,
+      "protein_g": 39.99,
+      "fat_g": 22.83,
+      "carbohydrate_g": 33.98,
+      "status": "user_reported_with_estimated_nutrition",
+      "notes": "確認回答150gは木綿豆腐の重量と解釈。キャベツの量は未確認、栄養計算だけ50gで仮計上。エリンギの実重量は未確認のため90gで概算。牛肉は輸入もも脂身つき・生120gで概算。ご飯は報告がないため追加していない。",
+      "updated_at": "2026-12-20T10:50:57.016Z",
+      "recorded_at": "2026-12-20T10:50:57.016Z",
+      "food_items": [
+        {
+          "food": "木綿豆腐150g",
+          "portion_g": 150,
+          "kcal": 109.5,
+          "protein_g": 10.5,
+          "fat_g": 7.35,
+          "carbohydrate_g": 2.25
+        },
+        {
+          "food": "れんこん150g",
+          "portion_g": 150,
+          "kcal": 99,
+          "protein_g": 2.85,
+          "fat_g": 0.15,
+          "carbohydrate_g": 23.25
+        },
+        {
+          "food": "カットエリンギ1パック（可食部90gとして概算）",
+          "portion_g": 90,
+          "kcal": 27.9,
+          "protein_g": 2.5199999999999996,
+          "fat_g": 0.36,
+          "carbohydrate_g": 5.4
+        },
+        {
+          "food": "豪州産ももステーキ120g（輸入牛もも脂身つき・生で概算）",
+          "portion_g": 120,
+          "kcal": 177.6,
+          "protein_g": 23.52,
+          "fat_g": 10.32,
+          "carbohydrate_g": 0.48
+        },
+        {
+          "food": "千切りキャベツ（50gとして仮計上）",
+          "portion_g": 50,
+          "kcal": 11.5,
+          "protein_g": 0.6,
+          "fat_g": 0.05,
+          "carbohydrate_g": 2.6
+        },
+        {
+          "food": "オリーブオイル小さじ1（5ml・約4.6g）",
+          "portion_g": 4.6,
+          "kcal": 41.123999999999995,
+          "protein_g": 0,
+          "fat_g": 4.6,
+          "carbohydrate_g": 0
+        }
+      ]
     }
   ],
   "settings": {
@@ -9715,7 +9780,7 @@
   "repository": "https://github.com/amamikomugi/health-life",
   "inventory": {
     "started_on": "2026-12-05",
-    "updated_at": "2026-12-20T02:15:44.184Z",
+    "updated_at": "2026-12-20T10:50:57.016Z",
     "items": [
       {
         "name": "inバープロテイン カフェオレ",
@@ -9731,23 +9796,23 @@
         "quantity": null,
         "unit": "ml",
         "status": "needs_confirmation",
-        "updated_at": "2026-12-16T11:33:32.135Z"
+        "updated_at": "2026-12-20T10:50:57.016Z"
       },
       {
         "name": "カットエリンギ",
         "location": "fridge",
-        "quantity": 1,
+        "quantity": 0,
         "unit": "パック",
-        "status": "available",
-        "updated_at": "2026-12-19T10:22:17.391Z"
+        "status": "empty",
+        "updated_at": "2026-12-20T10:50:57.016Z"
       },
       {
         "name": "キャベツ",
         "location": "fridge",
-        "quantity": 0.25,
+        "quantity": null,
         "unit": "玉",
-        "status": "available",
-        "updated_at": "2026-12-09T15:58:00.529Z"
+        "status": "needs_confirmation",
+        "updated_at": "2026-12-20T10:50:57.016Z"
       },
       {
         "name": "くめ納豆",
@@ -9896,10 +9961,10 @@
       {
         "name": "豪州産ももステーキ",
         "location": "fridge",
-        "quantity": 1,
+        "quantity": 0,
         "unit": "パック",
-        "status": "available",
-        "updated_at": "2026-12-19T10:22:17.391Z"
+        "status": "empty",
+        "updated_at": "2026-12-20T10:50:57.016Z"
       },
       {
         "name": "国産若鶏むね肉うす切り",
