@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-19T15:03:17.989Z",
+  "updated_at": "2026-12-20T02:15:51.307Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -9537,6 +9537,54 @@
       "updated_at": "2026-12-19T15:03:17.854Z",
       "recorded_at": "2026-12-19T15:03:17.854Z",
       "day_coverage": "breakfast_lunch_dinner_recorded"
+    },
+    {
+      "record_id": "meal-79758e7b-26e3-4ee2-81a8-ff0069fa55ff",
+      "date": "2026-12-20",
+      "kind": "meal",
+      "meal": "breakfast",
+      "description": "朝食なし（本人報告）",
+      "kcal": 0,
+      "protein_g": 0,
+      "fat_g": 0,
+      "carbohydrate_g": 0,
+      "status": "user_reported",
+      "notes": "本人が朝食なしと明示したため0として保存。未報告の食事を0として補完したものではない。",
+      "updated_at": "2026-12-20T02:15:44.184Z",
+      "recorded_at": "2026-12-20T02:15:44.184Z"
+    },
+    {
+      "record_id": "meal-db6b14d7-2ab6-4e9f-b301-70a427b32035",
+      "date": "2026-12-20",
+      "kind": "meal",
+      "meal": "lunch",
+      "description": "西友・トライアル ロースかつ重1パック（概算）・セブンのチキンバー1本（現行20gタイプとして仮計上）",
+      "kcal": 810,
+      "protein_g": 44.7,
+      "fat_g": 33.8,
+      "carbohydrate_g": 79.80000000000001,
+      "status": "user_reported_with_estimated_nutrition",
+      "notes": "かつ重は本人購入品のラベルがないため別の同名商品ラベル掲載値で概算。チキンバーは現行のたんぱく質20gタイプ1本を仮定。",
+      "updated_at": "2026-12-20T02:15:44.184Z",
+      "recorded_at": "2026-12-20T02:15:44.184Z",
+      "food_items": [
+        {
+          "food": "西友・トライアル ロースかつ重1パック（他の購入品の表示例で概算）",
+          "portion_g": null,
+          "kcal": 712,
+          "protein_g": 24.5,
+          "fat_g": 32,
+          "carbohydrate_g": 79.4
+        },
+        {
+          "food": "セブンプレミアム たんぱく質20gチキンバー1本（スモークペッパー系の現行品として仮計上）",
+          "portion_g": null,
+          "kcal": 98,
+          "protein_g": 20.2,
+          "fat_g": 1.8,
+          "carbohydrate_g": 0.4
+        }
+      ]
     }
   ],
   "settings": {
@@ -9667,7 +9715,7 @@
   "repository": "https://github.com/amamikomugi/health-life",
   "inventory": {
     "started_on": "2026-12-05",
-    "updated_at": "2026-12-19T10:22:17.391Z",
+    "updated_at": "2026-12-20T02:15:44.184Z",
     "items": [
       {
         "name": "inバープロテイン カフェオレ",
@@ -9816,10 +9864,10 @@
       {
         "name": "ロースかつ重",
         "location": "fridge",
-        "quantity": 1,
+        "quantity": 0,
         "unit": "パック",
-        "status": "available",
-        "updated_at": "2026-12-19T10:22:17.391Z"
+        "status": "empty",
+        "updated_at": "2026-12-20T02:15:44.184Z"
       },
       {
         "name": "塩コショウ",
