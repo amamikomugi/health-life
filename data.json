@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-20T15:05:16.516Z",
+  "updated_at": "2026-12-21T07:19:00.827Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -9715,6 +9715,89 @@
       "updated_at": "2026-12-20T15:05:16.366Z",
       "recorded_at": "2026-12-20T15:05:16.366Z",
       "day_coverage": "breakfast_lunch_dinner_recorded"
+    },
+    {
+      "record_id": "meal-669f6c43-c4bd-41f5-bd91-055fe9b7c319",
+      "date": "2026-12-21",
+      "kind": "meal",
+      "meal": "breakfast",
+      "description": "アンビーク・バナナ22g＋無脂肪牛乳200ml（いつもの配合として仮計上）",
+      "kcal": 153,
+      "protein_g": 23.099999999999998,
+      "fat_g": 1,
+      "carbohydrate_g": 13,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "朝の製品・量は直近と同じものを仮定し、確認済みのプロテインの実物ラベルと無脂肪牛乳の商品表示を再利用。",
+      "updated_at": "2026-12-21T07:16:53.174Z",
+      "recorded_at": "2026-12-21T07:16:53.174Z",
+      "food_items": [
+        {
+          "food": "アンビーク ソイプロテイン バナナ風味22g",
+          "portion_g": null,
+          "kcal": 82,
+          "protein_g": 16.4,
+          "fat_g": 0.9,
+          "carbohydrate_g": 2.3
+        },
+        {
+          "food": "みなさまのお墨付き 無脂肪牛乳200ml",
+          "portion_g": null,
+          "kcal": 71,
+          "protein_g": 6.7,
+          "fat_g": 0.1,
+          "carbohydrate_g": 10.7
+        }
+      ]
+    },
+    {
+      "record_id": "meal-448b9b34-456f-414e-b299-6eabb8d3b510",
+      "date": "2026-12-21",
+      "kind": "meal",
+      "meal": "lunch",
+      "description": "BASE BREAD カレー1袋（1個入り・袋数は仮計上）",
+      "kcal": 271,
+      "protein_g": 13.6,
+      "fat_g": 8.3,
+      "carbohydrate_g": 38.5,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "1袋は標準量として仮計上。",
+      "updated_at": "2026-12-21T07:16:53.174Z",
+      "recorded_at": "2026-12-21T07:16:53.174Z",
+      "food_items": [
+        {
+          "food": "BASE BREAD カレー1袋（1個入り・袋数は仮計上）",
+          "portion_g": null,
+          "kcal": 271,
+          "protein_g": 13.6,
+          "fat_g": 8.3,
+          "carbohydrate_g": 38.5
+        }
+      ]
+    },
+    {
+      "record_id": "meal-45014b7c-f4bd-4030-9b33-540ee013eb7d",
+      "date": "2026-12-21",
+      "kind": "meal",
+      "meal": "snack",
+      "description": "たまご醤油納豆 小分け1パック（納豆40g＋たれ10gとして仮計上）",
+      "kcal": 79.5,
+      "protein_g": 6.5,
+      "fat_g": 3.7,
+      "carbohydrate_g": 6.5,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "メーカーと細かな商品仕様、たれ使用量は未指定のため、金のつぶ・納豆40gとたれ10gとして仮計上。",
+      "updated_at": "2026-12-21T07:18:26.646Z",
+      "recorded_at": "2026-12-21T07:18:26.646Z",
+      "food_items": [
+        {
+          "food": "たまご醤油納豆 小分け1パック（納豆40g＋たれ10gとして仮計上）",
+          "portion_g": 50,
+          "kcal": 79.5,
+          "protein_g": 6.5,
+          "fat_g": 3.7,
+          "carbohydrate_g": 6.5
+        }
+      ]
     }
   ],
   "settings": {
@@ -9845,7 +9928,7 @@
   "repository": "https://github.com/amamikomugi/health-life",
   "inventory": {
     "started_on": "2026-12-05",
-    "updated_at": "2026-12-20T10:50:57.016Z",
+    "updated_at": "2026-12-21T07:18:26.646Z",
     "items": [
       {
         "name": "inバープロテイン カフェオレ",
@@ -9914,10 +9997,10 @@
       {
         "name": "たまご醤油納豆（購入パック）",
         "location": "fridge",
-        "quantity": 1,
+        "quantity": null,
         "unit": "パック",
-        "status": "available",
-        "updated_at": "2026-12-19T10:22:17.391Z"
+        "status": "needs_confirmation",
+        "updated_at": "2026-12-21T07:18:26.646Z"
       },
       {
         "name": "にんじん",
