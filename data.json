@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-22T08:14:09.878Z",
+  "updated_at": "2026-12-22T13:28:52.202Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -9993,6 +9993,55 @@
           "protein_g": 3.5,
           "fat_g": 16.5,
           "carbohydrate_g": 29.4
+        }
+      ]
+    },
+    {
+      "record_id": "meal-9033fe60-816b-41d6-a200-937d711670f9",
+      "date": "2026-12-22",
+      "kind": "meal",
+      "meal": "dinner",
+      "description": "ご飯200g・かしわ天2本・さば味噌煮約80g・特大カキフライ3個（惣菜は写真の全量、さば重量は概算）",
+      "kcal": 1194,
+      "protein_g": 52.24,
+      "fat_g": 45.42,
+      "carbohydrate_g": 147.84000000000003,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "かしわ天は1本表示を2本分へ換算。カキフライは包装3個全量の表示なので追加の3倍換算をしない。さばの表示は100g当たりで、本人見積もりの80gに比例換算。ご飯は炊飯後200gとして計算。",
+      "updated_at": "2026-12-22T13:28:50.265Z",
+      "recorded_at": "2026-12-22T13:28:50.265Z",
+      "food_items": [
+        {
+          "food": "ご飯200g（炊飯後）",
+          "portion_g": 200,
+          "kcal": 312,
+          "protein_g": 5,
+          "fat_g": 0.6,
+          "carbohydrate_g": 74.2
+        },
+        {
+          "food": "国産若鶏むね肉のかしわ天2本（写真の1パック全量として計上）",
+          "portion_g": null,
+          "kcal": 348,
+          "protein_g": 21.2,
+          "fat_g": 17.6,
+          "carbohydrate_g": 27.2
+        },
+        {
+          "food": "国産さば味噌煮1切れ（本人見積もり約80g）",
+          "portion_g": 80,
+          "kcal": 156,
+          "protein_g": 13.440000000000001,
+          "fat_g": 5.920000000000001,
+          "carbohydrate_g": 12.240000000000002
+        },
+        {
+          "food": "プレミアム特大カキフライ3個（写真の1包装全量として計上）",
+          "portion_g": null,
+          "kcal": 378,
+          "protein_g": 12.6,
+          "fat_g": 21.3,
+          "carbohydrate_g": 34.2
         }
       ]
     }
