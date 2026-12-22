@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-21T15:01:06.149Z",
+  "updated_at": "2026-12-22T00:59:17.511Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -9904,6 +9904,64 @@
       "updated_at": "2026-12-21T15:01:05.920Z",
       "recorded_at": "2026-12-21T15:01:05.920Z",
       "day_coverage": "breakfast_lunch_dinner_recorded"
+    },
+    {
+      "record_id": "meal-2c4f0be8-18b8-4122-82e6-f4ac3b822951",
+      "date": "2026-12-22",
+      "kind": "meal",
+      "meal": "breakfast",
+      "description": "カロリーメイト ブロック チョコレート味2本",
+      "kcal": 200,
+      "protein_g": 4.35,
+      "fat_g": 11.2,
+      "carbohydrate_g": 20.85,
+      "status": "user_reported",
+      "notes": "ブロックタイプのチョコレート味2本として記録。",
+      "updated_at": "2026-12-22T00:59:12.575Z",
+      "recorded_at": "2026-12-22T00:59:12.575Z",
+      "food_items": [
+        {
+          "food": "カロリーメイト ブロック チョコレート味2本",
+          "portion_g": 40,
+          "kcal": 200,
+          "protein_g": 4.35,
+          "fat_g": 11.2,
+          "carbohydrate_g": 20.85
+        }
+      ]
+    },
+    {
+      "record_id": "meal-a422c45e-b46c-4e4c-b87c-573b5ab1eb23",
+      "date": "2026-12-22",
+      "kind": "meal",
+      "meal": "lunch",
+      "description": "BASE BREAD ピザ1袋＋ストロベリー1袋（袋数は仮計上）",
+      "kcal": 512,
+      "protein_g": 27.4,
+      "fat_g": 16.8,
+      "carbohydrate_g": 68.7,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "ピザとストロベリーは各1袋として仮計上。",
+      "updated_at": "2026-12-22T00:59:12.575Z",
+      "recorded_at": "2026-12-22T00:59:12.575Z",
+      "food_items": [
+        {
+          "food": "BASE BREAD ピザ1袋（仮計上）",
+          "portion_g": null,
+          "kcal": 264,
+          "protein_g": 13.9,
+          "fat_g": 8.3,
+          "carbohydrate_g": 36.2
+        },
+        {
+          "food": "BASE BREAD ストロベリー1袋（仮計上）",
+          "portion_g": null,
+          "kcal": 248,
+          "protein_g": 13.5,
+          "fat_g": 8.5,
+          "carbohydrate_g": 32.5
+        }
+      ]
     }
   ],
   "settings": {
