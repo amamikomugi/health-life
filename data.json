@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-22T00:59:17.511Z",
+  "updated_at": "2026-12-22T08:14:09.878Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -9960,6 +9960,39 @@
           "protein_g": 13.5,
           "fat_g": 8.5,
           "carbohydrate_g": 32.5
+        }
+      ]
+    },
+    {
+      "record_id": "meal-dda932b1-577d-4741-972a-7fb2b6c89a18",
+      "date": "2026-12-22",
+      "kind": "meal",
+      "meal": "snack",
+      "description": "たけのこの里32g・たべっ子水族館50g（たけのこの里は通常味の公式重量換算・概算）",
+      "kcal": 455.03999999999996,
+      "protein_g": 5.996,
+      "fat_g": 26.932000000000002,
+      "carbohydrate_g": 47.16,
+      "status": "user_reported_with_estimated_nutrition",
+      "notes": "食べた重量は本人報告。どちらも通常味として計算。たけのこの里は同じ通常味の別包装の公式100g表示から換算した概算。",
+      "updated_at": "2026-12-22T08:14:08.937Z",
+      "recorded_at": "2026-12-22T08:14:08.937Z",
+      "food_items": [
+        {
+          "food": "たけのこの里32g（通常味・公式100g表示から換算）",
+          "portion_g": 32,
+          "kcal": 175.04,
+          "protein_g": 2.496,
+          "fat_g": 10.432,
+          "carbohydrate_g": 17.76
+        },
+        {
+          "food": "たべっ子水族館50g",
+          "portion_g": 50,
+          "kcal": 280,
+          "protein_g": 3.5,
+          "fat_g": 16.5,
+          "carbohydrate_g": 29.4
         }
       ]
     }
