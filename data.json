@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-22T15:00:50.722Z",
+  "updated_at": "2026-12-23T10:21:11.408Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -10085,6 +10085,97 @@
       "updated_at": "2026-12-22T15:00:50.642Z",
       "recorded_at": "2026-12-22T15:00:50.642Z",
       "day_coverage": "breakfast_lunch_dinner_recorded"
+    },
+    {
+      "record_id": "meal-a14d603a-d4f9-4fad-8471-61c6b9b2914d",
+      "date": "2026-12-23",
+      "kind": "meal",
+      "meal": "breakfast",
+      "description": "アンビーク・バナナ22g＋無脂肪牛乳200ml（いつもの配合として仮計上）",
+      "kcal": 153,
+      "protein_g": 23.099999999999998,
+      "fat_g": 1,
+      "carbohydrate_g": 13,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "いつものプロテイン22g＋無脂肪牛乳200mlとして仮計上。",
+      "updated_at": "2026-12-23T10:20:55.462Z",
+      "recorded_at": "2026-12-23T10:20:55.462Z",
+      "food_items": [
+        {
+          "food": "アンビーク ソイプロテイン バナナ風味22g",
+          "portion_g": null,
+          "kcal": 82,
+          "protein_g": 16.4,
+          "fat_g": 0.9,
+          "carbohydrate_g": 2.3
+        },
+        {
+          "food": "みなさまのお墨付き 無脂肪牛乳200ml",
+          "portion_g": null,
+          "kcal": 71,
+          "protein_g": 6.7,
+          "fat_g": 0.1,
+          "carbohydrate_g": 10.7
+        }
+      ]
+    },
+    {
+      "record_id": "meal-f584f285-fe6a-4b06-a968-14b0ef1e1337",
+      "date": "2026-12-23",
+      "kind": "meal",
+      "meal": "lunch",
+      "description": "BASE BREAD こしあん1袋（袋数は仮計上）",
+      "kcal": 273,
+      "protein_g": 13.7,
+      "fat_g": 6.9,
+      "carbohydrate_g": 41.8,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "こしあん1袋として仮計上し、確認済み同一商品の公式栄養表示を再利用。",
+      "updated_at": "2026-12-23T10:20:55.462Z",
+      "recorded_at": "2026-12-23T10:20:55.462Z",
+      "food_items": [
+        {
+          "food": "BASE BREAD こしあん1袋（袋数は仮計上）",
+          "portion_g": null,
+          "kcal": 273,
+          "protein_g": 13.7,
+          "fat_g": 6.9,
+          "carbohydrate_g": 41.8
+        }
+      ]
+    },
+    {
+      "record_id": "meal-454fc315-05b8-426a-b2d7-b778ac16c522",
+      "date": "2026-12-23",
+      "kind": "meal",
+      "meal": "dinner",
+      "description": "花丸家 牛もつ鍋1包装（うどん入り）＋ご飯200g",
+      "kcal": 620,
+      "protein_g": 20.8,
+      "fat_g": 8.799999999999999,
+      "carbohydrate_g": 117.5,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "牛もつ鍋は写真の1包装全量、汁の残量は未指定のため表示全量で計上。表示にはうどんを含む。ご飯は炊飯後200g。",
+      "updated_at": "2026-12-23T10:20:55.462Z",
+      "recorded_at": "2026-12-23T10:20:55.462Z",
+      "food_items": [
+        {
+          "food": "花丸家 牛もつ鍋1包装（うどん入り）",
+          "portion_g": null,
+          "kcal": 308,
+          "protein_g": 15.8,
+          "fat_g": 8.2,
+          "carbohydrate_g": 43.3
+        },
+        {
+          "food": "ご飯200g（炊飯後）",
+          "portion_g": 200,
+          "kcal": 312,
+          "protein_g": 5,
+          "fat_g": 0.6,
+          "carbohydrate_g": 74.2
+        }
+      ]
     }
   ],
   "settings": {
