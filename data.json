@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-23T15:01:04.775Z",
+  "updated_at": "2026-12-23T15:59:35.026Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -10208,15 +10208,40 @@
       "record_id": "daily-20261223",
       "date": "2026-12-23",
       "kind": "daily_summary",
-      "kcal": 1046,
-      "protein_g": 57.6,
-      "fat_g": 16.7,
-      "carbohydrate_g": 172.3,
+      "kcal": 1389.98,
+      "protein_g": 59.784,
+      "fat_g": 17.792,
+      "carbohydrate_g": 259.114,
       "status": "calculated_from_recorded_meals",
       "notes": "記録済みの食事だけを合計しています。未報告の食事の有無は未確認です。",
-      "updated_at": "2026-12-23T15:01:04.706Z",
+      "updated_at": "2026-12-23T15:59:34.812Z",
       "recorded_at": "2026-12-23T15:01:04.706Z",
       "day_coverage": "breakfast_lunch_dinner_recorded"
+    },
+    {
+      "record_id": "meal-d30f94b9-c9ab-490e-bd08-41787c094214",
+      "date": "2026-12-23",
+      "kind": "meal",
+      "meal": "snack",
+      "description": "柿3個（甘がき、1個全体200g・可食部182gを仮定）",
+      "kcal": 343.98,
+      "protein_g": 2.184,
+      "fat_g": 1.092,
+      "carbohydrate_g": 86.814,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "3個は本人報告。品種・重量・皮の摂取は未指定。前回と同じ甘がき1個全体200g、文科省の廃棄率9%を適用した可食部182gを仮定し、3個の可食部546gで概算。実測重量ではない。",
+      "updated_at": "2026-12-23T15:59:22.040Z",
+      "recorded_at": "2026-12-23T15:59:22.040Z",
+      "food_items": [
+        {
+          "food": "柿3個（甘がき、1個全体200g・可食部182gを仮定）",
+          "portion_g": 546,
+          "kcal": 343.98,
+          "protein_g": 2.184,
+          "fat_g": 1.092,
+          "carbohydrate_g": 86.814
+        }
+      ]
     }
   ],
   "settings": {
