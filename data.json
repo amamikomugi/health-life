@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-24T15:00:59.794Z",
+  "updated_at": "2026-12-24T15:07:29.640Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -10391,6 +10391,31 @@
       "updated_at": "2026-12-24T15:00:59.687Z",
       "recorded_at": "2026-12-24T15:00:59.687Z",
       "day_coverage": "breakfast_lunch_dinner_recorded"
+    },
+    {
+      "record_id": "meal-ac51653f-e0dc-4ae0-b5e4-eb0b8270986d",
+      "date": "2026-12-25",
+      "kind": "meal",
+      "meal": "snack",
+      "description": "カルディ 合鴨ロース燻製150g（確認済みパッケージ表示を再利用）",
+      "kcal": 391.5,
+      "protein_g": 22.65,
+      "fat_g": 31.35,
+      "carbohydrate_g": 4.5,
+      "status": "user_reported_with_reused_package_label",
+      "notes": "日本時間の本日2026年12月25日分として記録。確認済みの同一商品ラベルを再利用。",
+      "updated_at": "2026-12-24T15:07:16.033Z",
+      "recorded_at": "2026-12-24T15:07:16.033Z",
+      "food_items": [
+        {
+          "food": "カルディ 合鴨ロース燻製",
+          "portion_g": 150,
+          "kcal": 391.5,
+          "protein_g": 22.65,
+          "fat_g": 31.35,
+          "carbohydrate_g": 4.5
+        }
+      ]
     }
   ],
   "settings": {
