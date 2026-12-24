@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-23T15:59:35.026Z",
+  "updated_at": "2026-12-24T09:31:54.282Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -10242,6 +10242,113 @@
           "carbohydrate_g": 86.814
         }
       ]
+    },
+    {
+      "record_id": "meal-15cdde17-f12a-4401-9d81-6f341970eee6",
+      "date": "2026-12-24",
+      "kind": "meal",
+      "meal": "breakfast",
+      "description": "アンビーク・バナナ22g＋無脂肪牛乳200ml（いつもの配合として仮計上）",
+      "kcal": 153,
+      "protein_g": 23.099999999999998,
+      "fat_g": 1,
+      "carbohydrate_g": 13,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "いつもの製品・配合を仮定。粉末・牛乳は在庫未登録。",
+      "updated_at": "2026-12-24T09:31:42.277Z",
+      "recorded_at": "2026-12-24T09:31:42.277Z",
+      "food_items": [
+        {
+          "food": "アンビーク ソイプロテイン バナナ風味22g",
+          "portion_g": null,
+          "kcal": 82,
+          "protein_g": 16.4,
+          "fat_g": 0.9,
+          "carbohydrate_g": 2.3
+        },
+        {
+          "food": "みなさまのお墨付き 無脂肪牛乳200ml",
+          "portion_g": null,
+          "kcal": 71,
+          "protein_g": 6.7,
+          "fat_g": 0.1,
+          "carbohydrate_g": 10.7
+        }
+      ]
+    },
+    {
+      "record_id": "meal-be79a905-8b04-4ce2-855f-0a64605db474",
+      "date": "2026-12-24",
+      "kind": "meal",
+      "meal": "lunch",
+      "description": "チョコ2粒（1粒50kcal、PFC推定）",
+      "kcal": 100,
+      "protein_g": 1.2545454545454546,
+      "fat_g": 6.2,
+      "carbohydrate_g": 10.145454545454545,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "商品・重量は未指定。以前の1粒50kcalという本人申告を再利用した概算。",
+      "updated_at": "2026-12-24T09:31:42.277Z",
+      "recorded_at": "2026-12-24T09:31:42.277Z",
+      "food_items": [
+        {
+          "food": "チョコ2粒（前回と同じ1粒約50kcalで仮計上・PFC推定）",
+          "portion_g": null,
+          "kcal": 100,
+          "protein_g": 1.2545454545454546,
+          "fat_g": 6.2,
+          "carbohydrate_g": 10.145454545454545
+        }
+      ]
+    },
+    {
+      "record_id": "meal-8c635149-47c7-41eb-8c30-0b5c841597b5",
+      "date": "2026-12-24",
+      "kind": "meal",
+      "meal": "dinner",
+      "description": "鶏もも皮つき250g・にんじん1本・ぶなしめじ1袋・なす1本（油・調味料なし、野菜量は概算）",
+      "kcal": 562.285,
+      "protein_g": 45.740500000000004,
+      "fat_g": 36.313,
+      "carbohydrate_g": 21.523500000000002,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "油・たれ・調味料は本人がなしと確認。鶏肉は調理前重量、にんじん145.5g・しめじ90g・なす72gの可食部で概算。ご飯は報告がないため追加しない。",
+      "updated_at": "2026-12-24T09:31:42.277Z",
+      "recorded_at": "2026-12-24T09:31:42.277Z",
+      "food_items": [
+        {
+          "food": "鶏もも肉 皮つき250g（調理前・骨なし可食部を仮定）",
+          "portion_g": 250,
+          "kcal": 475,
+          "protein_g": 41.5,
+          "fat_g": 35.5,
+          "carbohydrate_g": 0
+        },
+        {
+          "food": "にんじん1本（皮つき・可食部約145.5g・概算）",
+          "portion_g": 145.5,
+          "kcal": 50.925,
+          "protein_g": 1.0185,
+          "fat_g": 0.29100000000000004,
+          "carbohydrate_g": 13.531500000000001
+        },
+        {
+          "food": "ぶなしめじ1袋（全体100g・可食部90gで概算）",
+          "portion_g": 90,
+          "kcal": 23.4,
+          "protein_g": 2.43,
+          "fat_g": 0.45,
+          "carbohydrate_g": 4.32
+        },
+        {
+          "food": "なす1本（可食部72gとして概算）",
+          "portion_g": 72,
+          "kcal": 12.96,
+          "protein_g": 0.792,
+          "fat_g": 0.072,
+          "carbohydrate_g": 3.672
+        }
+      ]
     }
   ],
   "settings": {
@@ -10372,7 +10479,7 @@
   "repository": "https://github.com/amamikomugi/health-life",
   "inventory": {
     "started_on": "2026-12-05",
-    "updated_at": "2026-12-21T13:45:06.116Z",
+    "updated_at": "2026-12-24T09:31:42.277Z",
     "items": [
       {
         "name": "inバープロテイン カフェオレ",
@@ -10449,10 +10556,10 @@
       {
         "name": "にんじん",
         "location": "fridge",
-        "quantity": 1,
+        "quantity": 0,
         "unit": "本",
-        "status": "available",
-        "updated_at": "2026-12-10T10:06:15.947Z"
+        "status": "empty",
+        "updated_at": "2026-12-24T09:31:42.277Z"
       },
       {
         "name": "ハーブ塩",
