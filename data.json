@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-24T15:07:29.640Z",
+  "updated_at": "2026-12-25T03:32:41.477Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -10414,6 +10414,71 @@
           "protein_g": 22.65,
           "fat_g": 31.35,
           "carbohydrate_g": 4.5
+        }
+      ]
+    },
+    {
+      "record_id": "meal-fe4c0294-2ffa-4f18-b33d-0655eddd92cb",
+      "date": "2026-12-25",
+      "kind": "meal",
+      "meal": "breakfast",
+      "description": "朝食なし（本人報告）",
+      "kcal": 0,
+      "protein_g": 0,
+      "fat_g": 0,
+      "carbohydrate_g": 0,
+      "status": "user_reported_skipped",
+      "notes": "本人が朝なしと報告。未記録ではなく食べなかった朝食0kcalとして保存。",
+      "updated_at": "2026-12-25T03:32:27.467Z",
+      "recorded_at": "2026-12-25T03:32:27.467Z"
+    },
+    {
+      "record_id": "meal-424cca8a-09de-4151-9adb-8a4fcc1f3a2f",
+      "date": "2026-12-25",
+      "kind": "meal",
+      "meal": "lunch",
+      "description": "松のや たっぷりカキフライ（7個）定食・ライス並盛・味噌汁付き（配達、公式標準値で概算）",
+      "kcal": 1071,
+      "protein_g": 20.3,
+      "fat_g": 52.5,
+      "carbohydrate_g": 133.3,
+      "status": "user_reported_with_official_standard_portion_estimate",
+      "notes": "公式表示は店内量目のライスと味噌汁を含む1定食の標準値。写真は配達注文・ライス並盛・味噌汁付きのため、この公式値を全量1食分として概算計上する。持ち帰りのライス量目は店内と異なるが、実重量不明のため推定で加減算しない。ご飯・味噌汁・付属品を重ねて加算しない。",
+      "updated_at": "2026-12-25T03:32:27.467Z",
+      "recorded_at": "2026-12-25T03:32:27.467Z",
+      "food_items": [
+        {
+          "food": "松のや たっぷりカキフライ（7個）定食（ライス並盛・味噌汁込み）",
+          "portion_g": null,
+          "kcal": 1071,
+          "protein_g": 20.3,
+          "fat_g": 52.5,
+          "carbohydrate_g": 133.3
+        }
+      ]
+    },
+    {
+      "record_id": "meal-09c403db-a7fc-43c2-ac43-80caa3f711b9",
+      "date": "2026-12-25",
+      "kind": "meal",
+      "meal": "dinner",
+      "description": "松のや ロースかつ＆海老フライ（2尾）定食・ライス並盛・味噌汁付き（配達、公式標準値で概算）",
+      "kcal": 1247,
+      "protein_g": 38.1,
+      "fat_g": 65.7,
+      "carbohydrate_g": 130.5,
+      "status": "user_reported_with_official_standard_portion_estimate",
+      "notes": "公式表示は店内量目のライスと味噌汁を含む1定食の標準値。写真は配達注文・ライス並盛・味噌汁付きのため、この公式値を全量1食分として概算計上する。持ち帰りのライス量目は店内と異なるが、実重量不明のため推定で加減算しない。ご飯・味噌汁・付属品を重ねて加算しない。",
+      "updated_at": "2026-12-25T03:32:27.467Z",
+      "recorded_at": "2026-12-25T03:32:27.467Z",
+      "food_items": [
+        {
+          "food": "松のや ロースかつ＆海老フライ（2尾）定食（ライス並盛・味噌汁込み）",
+          "portion_g": null,
+          "kcal": 1247,
+          "protein_g": 38.1,
+          "fat_g": 65.7,
+          "carbohydrate_g": 130.5
         }
       ]
     }
