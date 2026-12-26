@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-25T15:03:08.342Z",
+  "updated_at": "2026-12-26T09:31:06.425Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -10523,6 +10523,56 @@
       "updated_at": "2026-12-25T15:03:08.272Z",
       "recorded_at": "2026-12-25T15:03:08.272Z",
       "day_coverage": "breakfast_lunch_dinner_recorded"
+    },
+    {
+      "record_id": "meal-2da20a81-fa18-4961-bee3-8de78651bae2",
+      "date": "2026-12-26",
+      "kind": "meal",
+      "meal": "breakfast",
+      "description": "マクドナルド ハッシュポテト1個（個数は仮計上）",
+      "kcal": 157,
+      "protein_g": 1.4,
+      "fat_g": 10.2,
+      "carbohydrate_g": 14.8,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "本人報告の商品を数量未指定のため単品1個として仮計上。今回確認したマクドナルド公式の可食部1食当たり表示をそのまま採用。報告のないセットの飲み物・追加サイド・ソース等は加算しない。",
+      "updated_at": "2026-12-26T09:30:54.404Z",
+      "recorded_at": "2026-12-26T09:30:54.404Z",
+      "food_items": [
+        {
+          "food": "マクドナルド ハッシュポテト1個",
+          "portion_g": null,
+          "kcal": 157,
+          "protein_g": 1.4,
+          "fat_g": 10.2,
+          "carbohydrate_g": 14.8
+        }
+      ]
+    },
+    {
+      "record_id": "meal-507135cb-afbd-464b-8020-36756dc5c4f0",
+      "date": "2026-12-26",
+      "kind": "meal",
+      "meal": "lunch",
+      "description": "マクドナルド マックグリドル ソーセージエッグ1個（個数は仮計上）",
+      "kcal": 545,
+      "protein_g": 19.8,
+      "fat_g": 32.9,
+      "carbohydrate_g": 41.3,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "本人報告の商品を数量未指定のため単品1個として仮計上。今回確認したマクドナルド公式の可食部1食当たり表示をそのまま採用。報告のないセットの飲み物・追加サイド・ソース等は加算しない。",
+      "updated_at": "2026-12-26T09:30:54.404Z",
+      "recorded_at": "2026-12-26T09:30:54.404Z",
+      "food_items": [
+        {
+          "food": "マクドナルド マックグリドル ソーセージエッグ1個",
+          "portion_g": null,
+          "kcal": 545,
+          "protein_g": 19.8,
+          "fat_g": 32.9,
+          "carbohydrate_g": 41.3
+        }
+      ]
     }
   ],
   "settings": {
