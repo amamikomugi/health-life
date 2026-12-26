@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-26T09:31:06.425Z",
+  "updated_at": "2026-12-26T11:12:00.576Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -10573,6 +10573,55 @@
           "carbohydrate_g": 41.3
         }
       ]
+    },
+    {
+      "record_id": "meal-aa2e5f0a-9dc7-410d-b2df-faad38608e48",
+      "date": "2026-12-26",
+      "kind": "meal",
+      "meal": "dinner",
+      "description": "卵2個・ご飯200g・ごま油大さじ1・プロテイン唐揚げ100g（卵サイズ・商品は仮定、脂質は表示範囲の中間値）",
+      "kcal": 693.8,
+      "protein_g": 34.8,
+      "fat_g": 25.999999999999996,
+      "carbohydrate_g": 83.00000000000001,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "ご飯は炊飯後200g、卵は合計可食部100gで概算。プロテイン唐揚げは以前と同じ通常味と仮定。脂質はラベル範囲2.5〜3.9gの中間値3.2gを概算採用。",
+      "updated_at": "2026-12-26T11:11:51.316Z",
+      "recorded_at": "2026-12-26T11:11:51.316Z",
+      "food_items": [
+        {
+          "food": "卵2個（可食部合計100gとして概算）",
+          "portion_g": 100,
+          "kcal": 142,
+          "protein_g": 12.2,
+          "fat_g": 10.2,
+          "carbohydrate_g": 0.4
+        },
+        {
+          "food": "ご飯200g（炊飯後）",
+          "portion_g": 200,
+          "kcal": 312,
+          "protein_g": 5,
+          "fat_g": 0.6,
+          "carbohydrate_g": 74.2
+        },
+        {
+          "food": "ごま油大さじ1（12g換算）",
+          "portion_g": 12,
+          "kcal": 106.8,
+          "protein_g": 0,
+          "fat_g": 12,
+          "carbohydrate_g": 0
+        },
+        {
+          "food": "by Amazon 味の素 PROTEIN プロテイン唐揚げ100g（通常味と仮定）",
+          "portion_g": 100,
+          "kcal": 133,
+          "protein_g": 17.6,
+          "fat_g": 3.2,
+          "carbohydrate_g": 8.4
+        }
+      ]
     }
   ],
   "settings": {
@@ -10703,7 +10752,7 @@
   "repository": "https://github.com/amamikomugi/health-life",
   "inventory": {
     "started_on": "2026-12-05",
-    "updated_at": "2026-12-24T09:31:42.277Z",
+    "updated_at": "2026-12-26T11:11:51.316Z",
     "items": [
       {
         "name": "inバープロテイン カフェオレ",
@@ -10751,7 +10800,7 @@
         "quantity": null,
         "unit": "ml",
         "status": "needs_confirmation",
-        "updated_at": "2026-12-18T03:17:47.085Z"
+        "updated_at": "2026-12-26T11:11:51.316Z"
       },
       {
         "name": "さつまいも",
@@ -10815,7 +10864,7 @@
         "quantity": null,
         "unit": "g",
         "status": "needs_confirmation",
-        "updated_at": "2026-12-04T17:23:54.247Z"
+        "updated_at": "2026-12-26T11:11:51.316Z"
       },
       {
         "name": "まいたけ",
@@ -10940,10 +10989,10 @@
       {
         "name": "卵",
         "location": "fridge",
-        "quantity": 6,
+        "quantity": 4,
         "unit": "個",
         "status": "available",
-        "updated_at": "2026-12-18T03:17:47.085Z"
+        "updated_at": "2026-12-26T11:11:51.316Z"
       }
     ]
   },
