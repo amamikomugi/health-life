@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-27T04:29:58.147Z",
+  "updated_at": "2026-12-27T04:32:31.255Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -10668,14 +10668,14 @@
       "date": "2026-12-27",
       "kind": "meal",
       "meal": "lunch",
-      "description": "ポークステーキ350g（マロリーと仮定・概算）＋ご飯（量確認待ち）",
-      "kcal": null,
-      "protein_g": null,
-      "fat_g": null,
-      "carbohydrate_g": null,
-      "status": "user_reported_pending_product_and_rice_quantity",
-      "notes": "店名・ご飯の量を確認中。ポークは類似レシピから概算。ご飯が不明のため食事合計・日累計・残量は未確定。",
-      "updated_at": "2026-12-27T04:29:44.949Z",
+      "description": "ポークステーキ350g（マロリーと仮定・類似レシピで概算）＋ご飯200g",
+      "kcal": 1351.5,
+      "protein_g": 66.6,
+      "fat_g": 78.3,
+      "carbohydrate_g": 86.45,
+      "status": "user_reported_with_generic_dish_estimate",
+      "notes": "ご飯200gは本人確認済み、炊飯後重量として計上。店名はマロリーポークステーキと仮定のまま。ポークの栄養値は類似レシピからの推定で、商品の公式値ではない。",
+      "updated_at": "2026-12-27T04:32:21.310Z",
       "recorded_at": "2026-12-27T04:29:44.949Z",
       "food_items": [
         {
@@ -10687,12 +10687,12 @@
           "carbohydrate_g": 12.25
         },
         {
-          "food": "ご飯（量は確認待ち）",
-          "portion_g": null,
-          "kcal": null,
-          "protein_g": null,
-          "fat_g": null,
-          "carbohydrate_g": null
+          "food": "ご飯200g（炊飯後）",
+          "portion_g": 200,
+          "kcal": 312,
+          "protein_g": 5,
+          "fat_g": 0.6,
+          "carbohydrate_g": 74.2
         }
       ]
     }
