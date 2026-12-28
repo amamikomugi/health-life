@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-28T03:19:00.055Z",
+  "updated_at": "2026-12-28T11:17:36.698Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -10784,6 +10784,39 @@
           "protein_g": 1.8,
           "fat_g": 0.3,
           "carbohydrate_g": 47.85
+        }
+      ]
+    },
+    {
+      "record_id": "meal-6b80c57c-5424-4ac2-a358-e6b996103f4d",
+      "date": "2026-12-28",
+      "kind": "meal",
+      "meal": "dinner",
+      "description": "KFC オリジナルチキン4ピース＋ナゲット5個（公式標準値、別添ソースは未計上）",
+      "kcal": 1094,
+      "protein_g": 79.3,
+      "fat_g": 64.6,
+      "carbohydrate_g": 48.2,
+      "status": "user_reported_with_official_standard_portions",
+      "notes": "本人報告の4ピース・5個を使用。公式栄養表2026年11月25日版を今回確認。公式サイトの栄養PDF APIは閲覧ツールで表示できず、確認可能な公式PDFを採用。オリジナルチキンは部位による差を含む標準値。",
+      "updated_at": "2026-12-28T11:17:20.436Z",
+      "recorded_at": "2026-12-28T11:17:20.436Z",
+      "food_items": [
+        {
+          "food": "KFC オリジナルチキン4ピース",
+          "portion_g": 348,
+          "kcal": 872,
+          "protein_g": 66,
+          "fat_g": 51.2,
+          "carbohydrate_g": 36.4
+        },
+        {
+          "food": "KFC ナゲット5個",
+          "portion_g": 94,
+          "kcal": 222,
+          "protein_g": 13.3,
+          "fat_g": 13.4,
+          "carbohydrate_g": 11.8
         }
       ]
     }
