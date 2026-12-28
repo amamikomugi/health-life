@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-27T15:06:05.057Z",
+  "updated_at": "2026-12-28T03:19:00.055Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -10736,6 +10736,56 @@
       "updated_at": "2026-12-27T15:06:04.947Z",
       "recorded_at": "2026-12-27T15:06:04.947Z",
       "day_coverage": "partial_recorded"
+    },
+    {
+      "record_id": "meal-a664d52b-91ef-4d7b-bfe0-f40e0cc56bf0",
+      "date": "2026-12-28",
+      "kind": "meal",
+      "meal": "breakfast",
+      "description": "森永 チョコモナカジャンボ1個（個数は仮計上）",
+      "kcal": 312,
+      "protein_g": 3.4,
+      "fat_g": 17.7,
+      "carbohydrate_g": 34.7,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "1個と仮計上し、現行メーカー公式表示を採用。商品は在庫台帳未登録。",
+      "updated_at": "2026-12-28T03:18:47.044Z",
+      "recorded_at": "2026-12-28T03:18:47.044Z",
+      "food_items": [
+        {
+          "food": "森永 チョコモナカジャンボ1個",
+          "portion_g": null,
+          "kcal": 312,
+          "protein_g": 3.4,
+          "fat_g": 17.7,
+          "carbohydrate_g": 34.7
+        }
+      ]
+    },
+    {
+      "record_id": "meal-58cf36e2-912e-4579-b44f-7da0074bedea",
+      "date": "2026-12-28",
+      "kind": "meal",
+      "meal": "lunch",
+      "description": "さつまいも150g（生の材料重量・追加なし、皮なし可食部を仮定）",
+      "kcal": 189,
+      "protein_g": 1.8,
+      "fat_g": 0.3,
+      "carbohydrate_g": 47.85,
+      "status": "user_reported_with_assumed_portions",
+      "notes": "生の材料重量150g、追加なし。皮なし可食部150gと仮定。在庫の一部150gを使用した履歴を保存し、元の個数と重量の換算は未確定。",
+      "updated_at": "2026-12-28T03:18:47.044Z",
+      "recorded_at": "2026-12-28T03:18:47.044Z",
+      "food_items": [
+        {
+          "food": "さつまいも150g（調理前重量、皮なし可食部と仮定）",
+          "portion_g": 150,
+          "kcal": 189,
+          "protein_g": 1.8,
+          "fat_g": 0.3,
+          "carbohydrate_g": 47.85
+        }
+      ]
     }
   ],
   "settings": {
@@ -10866,7 +10916,7 @@
   "repository": "https://github.com/amamikomugi/health-life",
   "inventory": {
     "started_on": "2026-12-05",
-    "updated_at": "2026-12-26T11:11:51.316Z",
+    "updated_at": "2026-12-28T03:18:47.044Z",
     "items": [
       {
         "name": "inバープロテイン カフェオレ",
@@ -10919,10 +10969,10 @@
       {
         "name": "さつまいも",
         "location": "fridge",
-        "quantity": 1,
+        "quantity": null,
         "unit": "個",
-        "status": "available",
-        "updated_at": "2026-12-04T17:23:54.247Z"
+        "status": "needs_confirmation",
+        "updated_at": "2026-12-28T03:18:47.044Z"
       },
       {
         "name": "しょうゆ",
