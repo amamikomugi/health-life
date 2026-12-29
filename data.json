@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-28T15:07:06.623Z",
+  "updated_at": "2026-12-29T15:04:12.620Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -10357,7 +10357,7 @@
       "steps": 8,
       "status": "synced",
       "source_metric": "steps_total",
-      "fetched_at": "2026-12-28T15:06:29Z"
+      "fetched_at": "2026-12-29T15:03:26Z"
     },
     {
       "record_id": "apple-health-20261224-active-energy",
@@ -10366,7 +10366,7 @@
       "active_kcal": null,
       "status": "not_returned",
       "source_metric": "active_energy_total",
-      "fetched_at": "2026-12-28T15:06:29Z",
+      "fetched_at": "2026-12-29T15:03:26Z",
       "notes": "照会しましたが値が返りませんでした。0として扱いません。"
     },
     {
@@ -10376,7 +10376,7 @@
       "basal_kcal": 1727.165472306082,
       "status": "synced",
       "source_metric": "basal_energy_total",
-      "fetched_at": "2026-12-28T15:06:29Z"
+      "fetched_at": "2026-12-29T15:03:26Z"
     },
     {
       "record_id": "daily-20261224",
@@ -10489,7 +10489,7 @@
       "steps": 1890,
       "status": "synced",
       "source_metric": "steps_total",
-      "fetched_at": "2026-12-28T15:06:29Z"
+      "fetched_at": "2026-12-29T15:03:26Z"
     },
     {
       "record_id": "apple-health-20261225-active-energy",
@@ -10498,7 +10498,7 @@
       "active_kcal": 61.507,
       "status": "synced",
       "source_metric": "active_energy_total",
-      "fetched_at": "2026-12-28T15:06:29Z"
+      "fetched_at": "2026-12-29T15:03:26Z"
     },
     {
       "record_id": "apple-health-20261225-basal-energy",
@@ -10507,7 +10507,7 @@
       "basal_kcal": 1795.0649273809051,
       "status": "synced",
       "source_metric": "basal_energy_total",
-      "fetched_at": "2026-12-28T15:06:29Z"
+      "fetched_at": "2026-12-29T15:03:26Z"
     },
     {
       "record_id": "daily-20261225",
@@ -10629,7 +10629,7 @@
       "steps": 4072,
       "status": "synced",
       "source_metric": "steps_total",
-      "fetched_at": "2026-12-28T15:06:29Z"
+      "fetched_at": "2026-12-29T15:03:26Z"
     },
     {
       "record_id": "apple-health-20261226-active-energy",
@@ -10638,7 +10638,7 @@
       "active_kcal": 126.48900000000003,
       "status": "synced",
       "source_metric": "active_energy_total",
-      "fetched_at": "2026-12-28T15:06:29Z"
+      "fetched_at": "2026-12-29T15:03:26Z"
     },
     {
       "record_id": "apple-health-20261226-basal-energy",
@@ -10647,7 +10647,7 @@
       "basal_kcal": 1804.9968280420385,
       "status": "synced",
       "source_metric": "basal_energy_total",
-      "fetched_at": "2026-12-28T15:06:29Z"
+      "fetched_at": "2026-12-29T15:03:26Z"
     },
     {
       "record_id": "daily-20261226",
@@ -10703,7 +10703,7 @@
       "steps": 22551,
       "status": "synced",
       "source_metric": "steps_total",
-      "fetched_at": "2026-12-28T15:06:29Z"
+      "fetched_at": "2026-12-29T15:03:26Z"
     },
     {
       "record_id": "apple-health-20261227-active-energy",
@@ -10712,7 +10712,7 @@
       "active_kcal": 698.0709999999998,
       "status": "synced",
       "source_metric": "active_energy_total",
-      "fetched_at": "2026-12-28T15:06:29Z"
+      "fetched_at": "2026-12-29T15:03:26Z"
     },
     {
       "record_id": "apple-health-20261227-basal-energy",
@@ -10721,7 +10721,7 @@
       "basal_kcal": 1899.869969125794,
       "status": "synced",
       "source_metric": "basal_energy_total",
-      "fetched_at": "2026-12-28T15:06:29Z"
+      "fetched_at": "2026-12-29T15:03:26Z"
     },
     {
       "record_id": "daily-20261227",
@@ -10825,27 +10825,27 @@
       "date": "2026-12-28",
       "kind": "daily_activity",
       "steps": 3210,
-      "status": "possibly_incomplete",
+      "status": "synced",
       "source_metric": "steps_total",
-      "fetched_at": "2026-12-28T15:06:29Z"
+      "fetched_at": "2026-12-29T15:03:26Z"
     },
     {
       "record_id": "apple-health-20261228-active-energy",
       "date": "2026-12-28",
       "kind": "daily_activity",
       "active_kcal": 124.65700000000002,
-      "status": "possibly_incomplete",
+      "status": "synced",
       "source_metric": "active_energy_total",
-      "fetched_at": "2026-12-28T15:06:29Z"
+      "fetched_at": "2026-12-29T15:03:26Z"
     },
     {
       "record_id": "apple-health-20261228-basal-energy",
       "date": "2026-12-28",
       "kind": "daily_activity",
-      "basal_kcal": 1469.1498911142146,
-      "status": "possibly_incomplete",
+      "basal_kcal": 1801.1268211502656,
+      "status": "synced",
       "source_metric": "basal_energy_total",
-      "fetched_at": "2026-12-28T15:06:29Z"
+      "fetched_at": "2026-12-29T15:03:26Z"
     },
     {
       "record_id": "daily-20261228",
@@ -10860,6 +10860,33 @@
       "updated_at": "2026-12-28T15:07:06.560Z",
       "recorded_at": "2026-12-28T15:07:06.560Z",
       "day_coverage": "breakfast_lunch_dinner_recorded"
+    },
+    {
+      "record_id": "apple-health-20261229-steps",
+      "date": "2026-12-29",
+      "kind": "daily_activity",
+      "steps": 13173,
+      "status": "possibly_incomplete",
+      "source_metric": "steps_total",
+      "fetched_at": "2026-12-29T15:03:26Z"
+    },
+    {
+      "record_id": "apple-health-20261229-active-energy",
+      "date": "2026-12-29",
+      "kind": "daily_activity",
+      "active_kcal": 410.824,
+      "status": "possibly_incomplete",
+      "source_metric": "active_energy_total",
+      "fetched_at": "2026-12-29T15:03:26Z"
+    },
+    {
+      "record_id": "apple-health-20261229-basal-energy",
+      "date": "2026-12-29",
+      "kind": "daily_activity",
+      "basal_kcal": 1663.3040699639498,
+      "status": "possibly_incomplete",
+      "source_metric": "basal_energy_total",
+      "fetched_at": "2026-12-29T15:03:26Z"
     }
   ],
   "settings": {
@@ -10984,8 +11011,8 @@
     }
   },
   "health_sync": {
-    "last_fetched_at": "2026-12-28T15:06:29Z",
-    "last_source_sync_at": "2026-12-28T12:49:51.082Z"
+    "last_fetched_at": "2026-12-29T15:03:26Z",
+    "last_source_sync_at": "2026-12-29T13:43:31.153Z"
   },
   "repository": "https://github.com/amamikomugi/health-life",
   "inventory": {
