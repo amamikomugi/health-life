@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-29T15:04:12.620Z",
+  "updated_at": "2026-12-30T02:31:09.567Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -10887,6 +10887,56 @@
       "status": "possibly_incomplete",
       "source_metric": "basal_energy_total",
       "fetched_at": "2026-12-29T15:03:26Z"
+    },
+    {
+      "record_id": "meal-3a6b2eea-ae11-4ff9-98d1-12d133bf0df4",
+      "date": "2026-12-30",
+      "kind": "meal",
+      "meal": "breakfast",
+      "description": "BASE Pound Cake バナナ1袋",
+      "kcal": 184,
+      "protein_g": 3.6,
+      "fat_g": 10.7,
+      "carbohydrate_g": 19.1,
+      "status": "user_reported_with_assumed_standard_portion",
+      "notes": "BASE BREADのバナナ味ではなく、報告されたパウンドケーキ（バナナ）として登録。1袋を仮計上。",
+      "updated_at": "2026-12-30T02:30:58.131Z",
+      "recorded_at": "2026-12-30T02:30:58.131Z",
+      "food_items": [
+        {
+          "food": "BASE Pound Cake バナナ1袋",
+          "portion_g": null,
+          "kcal": 184,
+          "protein_g": 3.6,
+          "fat_g": 10.7,
+          "carbohydrate_g": 19.1
+        }
+      ]
+    },
+    {
+      "record_id": "meal-54109a01-18d5-48b8-bbb0-e8be90c134ac",
+      "date": "2026-12-30",
+      "kind": "meal",
+      "meal": "lunch",
+      "description": "セブンプレミアム ねぎ味噌ラーメン1カップ",
+      "kcal": 423,
+      "protein_g": 9.4,
+      "fat_g": 17.3,
+      "carbohydrate_g": 58.9,
+      "status": "user_reported_with_assumed_standard_portion",
+      "notes": "本人の確認：カップ麺。チルドの辛ネギ味噌ラーメンや信州味噌ラーメンとは区別。1カップ全体の表示値で仮計上。",
+      "updated_at": "2026-12-30T02:30:58.131Z",
+      "recorded_at": "2026-12-30T02:30:58.131Z",
+      "food_items": [
+        {
+          "food": "セブンプレミアム ねぎ味噌ラーメン1カップ",
+          "portion_g": null,
+          "kcal": 423,
+          "protein_g": 9.4,
+          "fat_g": 17.3,
+          "carbohydrate_g": 58.9
+        }
+      ]
     }
   ],
   "settings": {
