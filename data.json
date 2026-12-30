@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-30T11:13:32.434Z",
+  "updated_at": "2026-12-30T12:07:41.928Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -10943,14 +10943,14 @@
       "date": "2026-12-30",
       "kind": "meal",
       "meal": "dinner",
-      "description": "ご飯200g・卵4個・ごま油大さじ1・オリジン醤油唐揚げ3個・黒酢酢豚とブロッコリーサラダ各バリューパック1つ（惣菜重量未確認）",
-      "kcal": null,
-      "protein_g": null,
-      "fat_g": null,
-      "carbohydrate_g": null,
-      "status": "user_reported_with_partial_unknown_nutrition",
-      "notes": "卵は可食部200g、唐揚げは一般的な1個30g×3で概算。酢豚とサラダの重量・サラダの商品種類が未確認のため、食事全体のカロリー・PFCはnull。既知分小計を食事合計として表示しない。",
-      "updated_at": "2026-12-30T11:13:11.707Z",
+      "description": "ご飯200g・卵4個・ごま油大さじ1・オリジン醤油唐揚げ3個・黒酢酢豚とブロッコリーサラダ各バリューパック1つ（惣菜重量は概算）",
+      "kcal": 1870.6,
+      "protein_g": 73.66,
+      "fat_g": 112.3,
+      "carbohydrate_g": 141.12,
+      "status": "user_reported_with_user_authorized_estimates",
+      "notes": "ユーザーの概算依頼により、黒酢酢豚とサラダを各200gと仮定。サラダは海老とブロッコリーのサラダと仮定。卵4個は可食部200g、醤油唐揚げ3個は合計90gとして引き続き概算。実測・公式パック全体の栄養表示とは区別する。元の食事record_idを訂正し、在庫使用量は元の卵4個・ごま油15mlを保持。",
+      "updated_at": "2026-12-30T12:07:33.659Z",
       "recorded_at": "2026-12-30T11:13:11.707Z",
       "food_items": [
         {
@@ -10986,20 +10986,20 @@
           "carbohydrate_g": 13.32
         },
         {
-          "food": "キッチンオリジン 黒酢酢豚（バリューパック1つ・重量未確認）",
+          "food": "キッチンオリジン 黒酢酢豚（バリューパック1つを200gとして概算）",
           "portion_g": null,
-          "kcal": null,
-          "protein_g": null,
-          "fat_g": null,
-          "carbohydrate_g": null
+          "kcal": 412,
+          "protein_g": 12.4,
+          "fat_g": 18.8,
+          "carbohydrate_g": 47.6
         },
         {
-          "food": "キッチンオリジン ブロッコリーサラダ（バリューパック1つ・種類と重量未確認）",
+          "food": "キッチンオリジン ブロッコリーサラダ（海老入り、バリューパック1つ200gと仮定）",
           "portion_g": null,
-          "kcal": null,
-          "protein_g": null,
-          "fat_g": null,
-          "carbohydrate_g": null
+          "kcal": 520,
+          "protein_g": 19.8,
+          "fat_g": 45.2,
+          "carbohydrate_g": 5.2
         }
       ]
     }
@@ -11132,7 +11132,7 @@
   "repository": "https://github.com/amamikomugi/health-life",
   "inventory": {
     "started_on": "2026-12-05",
-    "updated_at": "2026-12-30T11:13:11.707Z",
+    "updated_at": "2026-12-30T12:07:33.659Z",
     "items": [
       {
         "name": "inバープロテイン カフェオレ",
@@ -11180,7 +11180,7 @@
         "quantity": null,
         "unit": "ml",
         "status": "needs_confirmation",
-        "updated_at": "2026-12-30T11:13:11.707Z"
+        "updated_at": "2026-12-30T12:07:33.659Z"
       },
       {
         "name": "さつまいも",
@@ -11372,7 +11372,7 @@
         "quantity": 0,
         "unit": "個",
         "status": "empty",
-        "updated_at": "2026-12-30T11:13:11.707Z"
+        "updated_at": "2026-12-30T12:07:33.659Z"
       }
     ]
   },
