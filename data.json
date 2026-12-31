@@ -1,6 +1,6 @@
 {
   "title": "あまみこむぎの健康生活",
-  "updated_at": "2026-12-30T15:01:31.434Z",
+  "updated_at": "2026-12-31T01:15:13.172Z",
   "timezone": "Asia/Tokyo",
   "records": [
     {
@@ -11043,6 +11043,31 @@
       "updated_at": "2026-12-30T15:01:31.317Z",
       "recorded_at": "2026-12-30T15:01:31.317Z",
       "day_coverage": "breakfast_lunch_dinner_recorded"
+    },
+    {
+      "record_id": "meal-72bf69f7-e531-4e5c-b387-f3abcb9c822f",
+      "date": "2026-12-31",
+      "kind": "meal",
+      "meal": "lunch",
+      "description": "ミックスサンド1パック（写真の栄養表示）",
+      "kcal": 302,
+      "protein_g": 9.8,
+      "fat_g": 16.8,
+      "carbohydrate_g": 28.5,
+      "status": "user_reported_with_product_label",
+      "notes": "ラベルは1包装当たりの推定値。写真の1パック分として計上。朝食など未報告の食事は登録しない。",
+      "updated_at": "2026-12-31T01:14:58.017Z",
+      "recorded_at": "2026-12-31T01:14:58.017Z",
+      "food_items": [
+        {
+          "food": "ミックスサンド1パック",
+          "portion_g": null,
+          "kcal": 302,
+          "protein_g": 9.8,
+          "fat_g": 16.8,
+          "carbohydrate_g": 28.5
+        }
+      ]
     }
   ],
   "settings": {
